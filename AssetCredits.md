@@ -56,6 +56,14 @@ aerial_asphalt_01, asphalt_02, asphalt_04, bark_debris_01, boulder_01, brick_pav
 
 MakeHuman 기본 인체 메시와 뼈대(CC0 1.0). 손가락을 굽히고 장갑을 씌워 썼습니다.
 
+## 효과음 (ElevenLabs 생성)
+
+효과음의 상당수는 ElevenLabs 효과음 생성(Creator 유료 요금제)으로 만들었습니다. 소리별 지시문과 조건, 함께 쓴 녹음의 출처(CC BY는 반드시 밝혀야 합니다)는 `Docs/Credits/sounds.md`에 있으며 게임과 함께 배포합니다.
+
+- 게임에 넣어 배포할 수 있습니다. ElevenLabs [Creative Terms](https://elevenlabs.io/creative-terms)(2026-12-18) Exhibit 4가 게임에 넣는 것을 허용하고, 유료 요금제는 상업 이용 허락을 포함합니다.
+- 출처 표시는 유료 요금제에서 요구하지 않습니다.
+- 소리 파일만 따로 배포하거나 효과음 묶음으로 내면 안 됩니다.
+
 
 ---
 
@@ -393,11 +401,11 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 
 # 효과음 출처
 
-`Tools/sounds_fetch.py -c`가 만드는 문서입니다. 아래 녹음을 잘라 내고, 깔린 잡음을 줄이고, 높낮이와 크기를 바꾸고, 여러 개를 겹쳐 게임의 효과음(`SourceArt/Audio`)을 만들었습니다. CC BY 녹음은 게임을 배포할 때 만든 사람을 꼭 밝혀야 합니다. 도어락의 전자음, 스치는 총알, 튕기는 총알의 휘파람, 심장 소리, 사람이 부는 신호 휘파람은 녹음 없이 계산으로 만들었습니다. 나무가 넘어갈 때의 바람과 낮은 쿵, 통나무와 가구의 속 울림, 먼 소리의 여운과 폭발이 구르는 소리, 형광등의 지직거림은 계산한 소리를 녹음에 겹쳤습니다.
+`Tools/sounds_fetch.py -c`가 만드는 문서입니다. 아래 녹음을 잘라 내고, 깔린 잡음을 줄이고, 높낮이와 크기를 바꾸고, 여러 개를 겹쳐 게임의 효과음(`SourceArt/Audio`)을 만들었습니다. CC BY 녹음은 게임을 배포할 때 만든 사람을 꼭 밝혀야 합니다. 도어락의 전자음, 스치는 총알, 튕기는 총알의 휘파람, 심장 소리, 사람이 부는 신호 휘파람은 녹음 없이 계산으로 만들었습니다. 나무가 넘어갈 때의 바람과 낮은 쿵, 통나무와 가구의 속 울림, 먼 소리의 여운과 폭발이 구르는 소리, 형광등의 지직거림은 계산한 소리를 녹음에 겹쳤습니다. 다만 아래 "ElevenLabs로 생성한 효과음" 표에 든 이름은 위의 방법 대신 생성한 소리를 씁니다. 사람 목소리(Voice_*)는 녹음을 남기고 생성한 벌을 더했습니다.
 
 ## 권총 녹음 (CC0 1.0)
 
-[The Free Firearm Sound Effects Library](https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media), Still North Media. 녹음: Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney. 라이선스는 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)입니다. 쓴 트랙 30개: A_3, A_33, A_35, A_4, A_42, F_23, F_31, F_47, X_10, X_11, X_12, X_13, X_18, X_19, X_2, X_21, X_22, X_23, X_27, X_28, X_3, X_30, X_32, X_39, X_4, X_41, X_5, X_6, X_7, X_9
+[The Free Firearm Sound Effects Library](https://archive.org/details/the-free-firearm-sound-effects-library-by-still-north-media), Still North Media. 녹음: Ben Jaszczak, Brian Nelson, Kevin Heras, Matthew Nanney. 라이선스는 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)입니다. 쓴 트랙 10개: A_33, A_34, A_35, A_36, F_40, X_21, X_30, X_32, X_39, X_41
 
 ## 한국어 낭독 (CC BY 4.0)
 
@@ -407,167 +415,67 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 
 각 녹음의 라이선스는 Freesound의 그 녹음 페이지에서 확인했습니다. 파일은 연구용 묶음 [FSD50K](https://zenodo.org/records/4060432)에 든 것을 썼습니다(Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Serra, "FSD50K: an Open Dataset of Human-Labeled Sound Events", 2020).
 
-### 만든 사람을 밝혀야 하는 녹음 (CC BY, 263개)
+### 만든 사람을 밝혀야 하는 녹음 (CC BY, 86개)
 
 | 녹음 | 만든 사람 | 라이선스 | 쓴 소리 |
 |---|---|---|---|
 | [woman_Susanne_screams_AA.aiff](https://freesound.org/people/thanvannispen/sounds/9433/) | thanvannispen | CC BY 4.0 | Voice_Female_Scream |
 | [wind.wav](https://freesound.org/people/mattfl/sounds/16799/) | mattfl | CC BY 3.0 | Amb_City_Loop, Amb_Night_Loop, Amb_CityNight_Loop |
-| [Gate_Squeak_02.wav](https://freesound.org/people/Koops/sounds/17872/) | Koops | CC BY 4.0 | City_Sign |
-| [squeak_5.aif](https://freesound.org/people/tim.kahn/sounds/18068/) | tim.kahn | CC BY 4.0 | Ruin_Creak, Rope_Pull |
-| [squeak_7.aif](https://freesound.org/people/tim.kahn/sounds/18070/) | tim.kahn | CC BY 4.0 | Ruin_Creak, Rope_Pull |
-| [fridge oc 1.flac](https://freesound.org/people/clammyhands/sounds/20090/) | clammyhands | CC BY 4.0 | Fridge_Open, Fridge_Close, Cooler_Open, Cooler_Close |
 | [cupboard creak 2.flac](https://freesound.org/people/tim.kahn/sounds/24243/) | tim.kahn | CC BY 4.0 | Tree_Creak |
-| [cupboard creak 3.flac](https://freesound.org/people/tim.kahn/sounds/24244/) | tim.kahn | CC BY 4.0 | Axe_Stick, Plank_Pry, Plank_Fall |
-| [cupboard creak 4.flac](https://freesound.org/people/tim.kahn/sounds/24245/) | tim.kahn | CC BY 4.0 | Wardrobe_Open, Axe_Stick, Plank_Pry, Plank_Fall |
-| [cupboard creak 5.flac](https://freesound.org/people/tim.kahn/sounds/24246/) | tim.kahn | CC BY 4.0 | Wardrobe_Open |
-| [cupboard creak 6.flac](https://freesound.org/people/tim.kahn/sounds/24247/) | tim.kahn | CC BY 4.0 | Plank_Pry |
-| [cupboard creak 7.flac](https://freesound.org/people/tim.kahn/sounds/24248/) | tim.kahn | CC BY 4.0 | Axe_Stick, Tree_Creak |
-| [20061030.pigeon.wings.ms.02.flac](https://freesound.org/people/dobroide/sounds/24641/) | dobroide | CC BY 4.0 | City_Wings |
-| [20061030.pigeon.wings.ms.03.flac](https://freesound.org/people/dobroide/sounds/24642/) | dobroide | CC BY 4.0 | City_Wings |
-| [gym-duffle bag open and close.wav](https://freesound.org/people/FreqMan/sounds/25860/) | FreqMan | CC BY 4.0 | Rummage_Cloth, Rummage |
+| [cupboard creak 7.flac](https://freesound.org/people/tim.kahn/sounds/24248/) | tim.kahn | CC BY 4.0 | Tree_Creak |
+| [gym-duffle bag open and close.wav](https://freesound.org/people/FreqMan/sounds/25860/) | FreqMan | CC BY 4.0 | Rummage |
 | [yahoo ! 3.wav](https://freesound.org/people/UncleSigmund/sounds/31000/) | UncleSigmund | CC BY 4.0 | Voice_Female_Warn |
-| [metal gate 07.aif](https://freesound.org/people/ThenCameNow/sounds/31236/) | ThenCameNow | CC BY 4.0 | Far_Metal, City_Sign |
-| [20071101.toolbox.02.wav](https://freesound.org/people/dobroide/sounds/43436/) | dobroide | CC BY 4.0 | Rummage_Metal |
-| [20071101.toolbox.05.wav](https://freesound.org/people/dobroide/sounds/43437/) | dobroide | CC BY 4.0 | Rummage_Metal, Rummage |
-| [20071101.toolbox.08.wav](https://freesound.org/people/dobroide/sounds/43438/) | dobroide | CC BY 4.0 | Rummage_Metal, Rummage |
-| [Unlocking Security Door.wav](https://freesound.org/people/digifishmusic/sounds/43707/) | digifishmusic | CC BY 4.0 | Keypad_Motor, Bolt_Slide, Padlock_Open, Padlock_Close, Pry_Snap |
-| [male-fight01.ogg](https://freesound.org/people/Erdie/sounds/44261/) | Erdie | CC BY 4.0 | Voice_Male_Shout, Far_Voice |
+| [20071101.toolbox.05.wav](https://freesound.org/people/dobroide/sounds/43437/) | dobroide | CC BY 4.0 | Rummage |
+| [20071101.toolbox.08.wav](https://freesound.org/people/dobroide/sounds/43438/) | dobroide | CC BY 4.0 | Rummage |
+| [Unlocking Security Door.wav](https://freesound.org/people/digifishmusic/sounds/43707/) | digifishmusic | CC BY 4.0 | Padlock_Close |
+| [male-fight01.ogg](https://freesound.org/people/Erdie/sounds/44261/) | Erdie | CC BY 4.0 | Voice_Male_Shout |
 | [20071229.cooing.wav](https://freesound.org/people/dobroide/sounds/45922/) | dobroide | CC BY 4.0 | City_Pigeon |
-| [shaggyhowl2.wav](https://freesound.org/people/NoiseCollector/sounds/55156/) | NoiseCollector | CC BY 3.0 | Far_Howl |
-| [shaggyhowl3.wav](https://freesound.org/people/NoiseCollector/sounds/55157/) | NoiseCollector | CC BY 3.0 | Far_Howl |
 | [Cricket No 127.wav](https://freesound.org/people/digifishmusic/sounds/57324/) | digifishmusic | CC BY 4.0 | Amb_Night_Loop, Amb_CityNight_Loop |
-| [Grince Plac MiLg Md-Lo.aif](https://freesound.org/people/beskhu/sounds/70381/) | beskhu | CC BY 4.0 | Pry_Creak |
 | [Grunts.wav](https://freesound.org/people/bennychico11/sounds/80438/) | bennychico11 | CC BY 4.0 | Voice_Male_Death |
 | [Night Crickets at Bosque Del Apache.wav](https://freesound.org/people/sunsinger/sounds/80842/) | sunsinger | CC BY 3.0 | Amb_Night_Loop |
-| [Doorslam3.flac](https://freesound.org/people/bennstir/sounds/81280/) | bennstir | CC BY 4.0 | Door_Glass_Slam |
-| [hammer_16strikes.flac](https://freesound.org/people/ignotus/sounds/84416/) | ignotus | CC BY 4.0 | Pickaxe_Stone |
-| [hammer_1strike.flac](https://freesound.org/people/ignotus/sounds/84417/) | ignotus | CC BY 4.0 | Stone_Crack, Stone_Split |
-| [hammer_2thuds.flac](https://freesound.org/people/ignotus/sounds/84418/) | ignotus | CC BY 4.0 | Stone_Crack, Stone_Split |
-| [hammer_3pulse.flac](https://freesound.org/people/ignotus/sounds/84419/) | ignotus | CC BY 4.0 | Stone_Crack, Stone_Split |
-| [turning stubborn lock.wav](https://freesound.org/people/Wrylytucker/sounds/85128/) | Wrylytucker | CC BY 3.0 | Lock_Turn |
-| [Rust Handle 3.aif](https://freesound.org/people/MWLANDI/sounds/85869/) | MWLANDI | CC BY 3.0 | Door_Glass_Open, Door_Glass_Close, Door_Locked_Steel |
-| [metal_clink.mp3](https://freesound.org/people/Dave_Girtsman/sounds/88661/) | Dave_Girtsman | CC BY 4.0 | Pick_Metal |
-| [WoodSmashAndFall_04.wav](https://freesound.org/people/zimbot/sounds/89391/) | zimbot | CC BY 4.0 | Furniture_Break |
-| [COKE CANS CRUSH C617 001.wav](https://freesound.org/people/sandyrb/sounds/93165/) | sandyrb | CC BY 4.0 | Can_Open |
-| [COKE CANS CRUSH C617 002.wav](https://freesound.org/people/sandyrb/sounds/93166/) | sandyrb | CC BY 4.0 | Can_Open |
-| [Concrete block hitting the ground.flac](https://freesound.org/people/CGEffex/sounds/93959/) | CGEffex | CC BY 4.0 | Drop_Stone, Hit_Stone, Pickaxe_Stone, Stone_Crack, Stone_Split, City_Rubble |
-| [Trying to start a pushmower.flac](https://freesound.org/people/CGEffex/sounds/93965/) | CGEffex | CC BY 3.0 | Generator_Pull, Generator_Start |
 | [Heavy Breath.wav](https://freesound.org/people/samule44/sounds/96023/) | samule44 | CC BY 4.0 | Breath_Male_Loop, Voice_Male_Breath |
-| [locking and unlocking the door.wav](https://freesound.org/people/Tomlija/sounds/98944/) | Tomlija | CC BY 3.0 | Key_Insert, Key_Turn |
-| [metal door close.wav](https://freesound.org/people/Tomlija/sounds/98946/) | Tomlija | CC BY 3.0 | Door_Break_Steel, Door_Kick_Steel, Door_Hit_Steel, Door_Give_Steel |
-| [Pigeons taking off.wav](https://freesound.org/people/Glaneur%20de%20sons/sounds/104954/) | Glaneur de sons | CC BY 4.0 | City_Wings |
-| [200 pounds stepping on a glass object.aif](https://freesound.org/people/Tomlija/sounds/106881/) | Tomlija | CC BY 3.0 | Glass_Step, Foot_Glass_Walk, Foot_Glass_Run |
-| [Nearby explosion with debris.wav](https://freesound.org/people/juskiddink/sounds/108641/) | juskiddink | CC BY 4.0 | Far_Explosion, Far_Barrage |
-| [DOOR Bathroom Wood INT open close hard far MG.wav](https://freesound.org/people/matucha/sounds/114509/) | matucha | CC BY 4.0 | Door_Wood_Open, Ruin_Door |
-| [DOOR Bathroom Wood INT open close medium far MG.wav](https://freesound.org/people/matucha/sounds/114510/) | matucha | CC BY 4.0 | Door_Wood_Open, Door_Wood_Close |
-| [DOOR Apartment Wood INT open close hard far MG.wav](https://freesound.org/people/matucha/sounds/114512/) | matucha | CC BY 4.0 | Door_Wood_Open, Door_Wood_Slam |
+| [200 pounds stepping on a glass object.aif](https://freesound.org/people/Tomlija/sounds/106881/) | Tomlija | CC BY 3.0 | Glass_Step |
+| [Nearby explosion with debris.wav](https://freesound.org/people/juskiddink/sounds/108641/) | juskiddink | CC BY 4.0 | Far_Explosion |
 | [wooden_cabinet_door_closing.wav](https://freesound.org/people/joedeshon/sounds/117643/) | joedeshon | CC BY 4.0 | Cabinet_Close |
-| [dog barks](https://freesound.org/people/saphe/sounds/119420/) | saphe | CC BY 4.0 | Far_Dog |
-| [10_Screen_Door_Slam_outside.wav](https://freesound.org/people/tomtenney/sounds/126573/) | tomtenney | CC BY 4.0 | Door_Alu_Slam |
 | [Tree Rustle 3.aif](https://freesound.org/people/le_abbaye_Noirlac/sounds/129427/) | le_abbaye_Noirlac | CC BY 3.0 | Tree_Fall |
-| [Tree Rustle 1.aif](https://freesound.org/people/le_abbaye_Noirlac/sounds/129429/) | le_abbaye_Noirlac | CC BY 3.0 | Tree_Crash, Tree_Land |
-| [Tearing_rotten_wood_4.wav](https://freesound.org/people/AlienXXX/sounds/132399/) | AlienXXX | CC BY 4.0 | Tree_Crack, Tree_Fall |
-| [Tearing_rotten_wood_6a.wav](https://freesound.org/people/AlienXXX/sounds/132408/) | AlienXXX | CC BY 4.0 | Tree_Crack, Tree_Fall, Tree_Crash, Tree_Land |
-| [Tearing_rotten_wood_5a.wav](https://freesound.org/people/AlienXXX/sounds/132410/) | AlienXXX | CC BY 4.0 | Tree_Crack, Tree_Fall, Tree_Crash, Tree_Land |
-| [Tearing_rotten_wood_5.wav](https://freesound.org/people/AlienXXX/sounds/132411/) | AlienXXX | CC BY 4.0 | Tree_Crack |
-| [sliding_door_opening.wav](https://freesound.org/people/joedeshon/sounds/134715/) | joedeshon | CC BY 4.0 | Door_Slide_Close |
-| [CHAIN_DOOR_SQUEAK_OPEN_001.wav](https://freesound.org/people/JoelAudio/sounds/135448/) | JoelAudio | CC BY 4.0 | City_Sign |
-| [Creaking Wooden Door - 0002](https://freesound.org/people/DWOBoyle/sounds/137143/) | DWOBoyle | CC BY 4.0 | Axe_Stick, Plank_Pry |
-| [ScreenDoor_Closes.wav](https://freesound.org/people/Tdude9000/sounds/138304/) | Tdude9000 | CC BY 3.0 | Door_Alu_Slam |
-| [crow.wav](https://freesound.org/people/UncleSigmund/sounds/138344/) | UncleSigmund | CC BY 4.0 | City_Magpie |
-| [sh_Man_Running_Footsteps_On_Carpet.wav](https://freesound.org/people/shall555/sounds/140219/) | shall555 | CC BY 4.0 | Foot_Carpet_Run |
+| [Tearing_rotten_wood_4.wav](https://freesound.org/people/AlienXXX/sounds/132399/) | AlienXXX | CC BY 4.0 | Tree_Fall |
+| [Tearing_rotten_wood_6a.wav](https://freesound.org/people/AlienXXX/sounds/132408/) | AlienXXX | CC BY 4.0 | Tree_Fall |
+| [Tearing_rotten_wood_5a.wav](https://freesound.org/people/AlienXXX/sounds/132410/) | AlienXXX | CC BY 4.0 | Tree_Fall |
 | [Door-Garage_Door-Close-04.wav](https://freesound.org/people/DWOBoyle/sounds/144241/) | DWOBoyle | CC BY 4.0 | Shutter_Close, Shutter_Hit |
 | [creaky 04.wav](https://freesound.org/people/tim.kahn/sounds/144445/) | tim.kahn | CC BY 4.0 | Tree_Creak, Tree_Fall |
-| [creaky 02.wav](https://freesound.org/people/tim.kahn/sounds/144447/) | tim.kahn | CC BY 4.0 | Tree_Creak, Tree_Fall, Plank_Pry, Plank_Fall |
-| [Door-Pantry-Squeak-09.wav](https://freesound.org/people/DWOBoyle/sounds/151597/) | DWOBoyle | CC BY 4.0 | Door_Creak, Pry_Creak |
-| [cabbage 02.wav](https://freesound.org/people/tim.kahn/sounds/151833/) | tim.kahn | CC BY 4.0 | Hit_Body_Cut |
-| [cabbage 06.wav](https://freesound.org/people/tim.kahn/sounds/151837/) | tim.kahn | CC BY 4.0 | Hit_Body_Cut |
+| [creaky 02.wav](https://freesound.org/people/tim.kahn/sounds/144447/) | tim.kahn | CC BY 4.0 | Tree_Creak, Tree_Fall |
 | [Drawer-Wooden-Empty-Close-04.wav](https://freesound.org/people/DWOBoyle/sounds/152303/) | DWOBoyle | CC BY 4.0 | Drawer_Close |
-| [Garage door screeching.wav](https://freesound.org/people/KeyKrusher/sounds/152730/) | KeyKrusher | CC BY 4.0 | Shutter_Open, Shutter_Close, Shutter_Hit, City_Shutter |
-| [Footsteps-Step_Ladder-Metal-02.wav](https://freesound.org/people/DWOBoyle/sounds/152792/) | DWOBoyle | CC BY 4.0 | Foot_Metal_Walk, Foot_Metal_Run |
-| [Footsteps-Step_Ladder-Metal-07-Down.wav](https://freesound.org/people/DWOBoyle/sounds/152795/) | DWOBoyle | CC BY 4.0 | Foot_Metal_Walk |
-| [Footsteps-Step_Ladder-Metal-06-Up.wav](https://freesound.org/people/DWOBoyle/sounds/152796/) | DWOBoyle | CC BY 4.0 | Foot_Metal_Walk, Foot_Metal_Run |
-| [Opening a small metal box with keys](https://freesound.org/people/lawnjelly/sounds/156892/) | lawnjelly | CC BY 3.0 | Door_Break_Steel, Mailbox_Open, Mailbox_Close |
-| [Campfire Crackle 2](https://freesound.org/people/rbirdwise/sounds/157186/) | rbirdwise | CC BY 3.0 | Fire_Catch, Fire_Crackle |
-| [Chopping Wood_02.wav](https://freesound.org/people/CGEffex/sounds/158972/) | CGEffex | CC BY 4.0 | Axe_Wood, Axe_Branch, Wood_Split |
-| [Chopping Wood_01.wav](https://freesound.org/people/CGEffex/sounds/158973/) | CGEffex | CC BY 4.0 | Axe_Wood, Axe_Branch, Axe_Stick, Log_Split |
-| [Dog_howl_02.wav](https://freesound.org/people/CGEffex/sounds/158975/) | CGEffex | CC BY 4.0 | Far_Dog |
-| [Distant_gunfire_01.wav](https://freesound.org/people/CGEffex/sounds/158979/) | CGEffex | CC BY 4.0 | Pistol_Far, Far_Gunfire |
-| [Shell_9mm_luger_06.wav](https://freesound.org/people/CGEffex/sounds/159002/) | CGEffex | CC BY 4.0 | Casing_Hard |
-| [Shell_9mm_luger_07.wav](https://freesound.org/people/CGEffex/sounds/159004/) | CGEffex | CC BY 4.0 | Casing_Hard, Casing_Wood, Casing_Soft |
-| [Shell_9mm_luger_04.wav](https://freesound.org/people/CGEffex/sounds/159005/) | CGEffex | CC BY 4.0 | Casing_Hard, Casing_Wood |
-| [Shell_9mm_luger_09.wav](https://freesound.org/people/CGEffex/sounds/159007/) | CGEffex | CC BY 4.0 | Casing_Hard, Casing_Wood, Casing_Soft |
-| [Shell_9mm_luger_03.wav](https://freesound.org/people/CGEffex/sounds/159008/) | CGEffex | CC BY 4.0 | Casing_Hard, Casing_Wood, Casing_Soft |
-| [Metal tools pliers handling and dropping](https://freesound.org/people/jorickhoofd/sounds/160076/) | jorickhoofd | CC BY 4.0 | Pick_Metal, Drop_Metal |
-| [door_slam.wav](https://freesound.org/people/primeval_polypod/sounds/160612/) | primeval_polypod | CC BY 3.0 | Door_Break_Steel |
-| [Metal Tool Drag1.aif](https://freesound.org/people/timgormly/sounds/170962/) | timgormly | CC BY 4.0 | Drag_Metal_Loop, Barricade_Jolt |
-| [bodyslam_into_wall.aiff](https://freesound.org/people/nothayama/sounds/172507/) | nothayama | CC BY 4.0 | Tree_Crack, Tree_Crash, Tree_Land, Plank_Break, Furniture_Hit, Furniture_Break, Barricade_Jolt |
-| [MITSUBISHI IMIEV electric car HATCHBACK lever int.wav](https://freesound.org/people/jakobthiesen/sounds/174826/) | jakobthiesen | CC BY 3.0 | Trunk_Close |
-| [MITSUBISHI IMIEV electric car HATCHBACK close.wav](https://freesound.org/people/jakobthiesen/sounds/174837/) | jakobthiesen | CC BY 3.0 | Trunk_Close |
+| [Garage door screeching.wav](https://freesound.org/people/KeyKrusher/sounds/152730/) | KeyKrusher | CC BY 4.0 | Shutter_Open, Shutter_Close, Shutter_Hit |
+| [Chopping Wood_02.wav](https://freesound.org/people/CGEffex/sounds/158972/) | CGEffex | CC BY 4.0 | Axe_Branch |
+| [Chopping Wood_01.wav](https://freesound.org/people/CGEffex/sounds/158973/) | CGEffex | CC BY 4.0 | Axe_Branch |
+| [Distant_gunfire_01.wav](https://freesound.org/people/CGEffex/sounds/158979/) | CGEffex | CC BY 4.0 | Pistol_Far |
+| [Shell_9mm_luger_06.wav](https://freesound.org/people/CGEffex/sounds/159002/) | CGEffex | CC BY 4.0 | Revolver_RoundTouch |
+| [Shell_9mm_luger_07.wav](https://freesound.org/people/CGEffex/sounds/159004/) | CGEffex | CC BY 4.0 | Revolver_RoundTouch |
+| [Shell_9mm_luger_04.wav](https://freesound.org/people/CGEffex/sounds/159005/) | CGEffex | CC BY 4.0 | Revolver_RoundTouch |
 | [Various Bag Zippers 1 (48KHz).wav](https://freesound.org/people/DeeSpair/sounds/177227/) | DeeSpair | CC BY 3.0 | Bag_Close |
-| [Kicking in a glass door](https://freesound.org/people/jorickhoofd/sounds/178582/) | jorickhoofd | CC BY 4.0 | Door_Glass_Slam |
-| [Breaking wood](https://freesound.org/people/jorickhoofd/sounds/178658/) | jorickhoofd | CC BY 4.0 | Door_Break_Wood, Axe_Wood, Axe_Branch, Tree_Crack, Tree_Fall, Tree_Crash, Tree_Land, Tree_Limb, Log_Split, Door_Hit_Wood, Door_Give_Wood, Plank_Fall |
-| [SNARE6.wav](https://freesound.org/people/Snapper4298/sounds/179186/) | Snapper4298 | CC BY 4.0 | Pick_Plastic, Drop_Plastic |
-| [Moving plate shards](https://freesound.org/people/jorickhoofd/sounds/179267/) | jorickhoofd | CC BY 4.0 | Glass_Step, Foot_Glass_Walk, Foot_Glass_Run |
-| [bang.wav](https://freesound.org/people/UncleSigmund/sounds/179998/) | UncleSigmund | CC BY 4.0 | Door_Kick_Wood, Ruin_Knock |
+| [Breaking wood](https://freesound.org/people/jorickhoofd/sounds/178658/) | jorickhoofd | CC BY 4.0 | Axe_Branch, Tree_Fall |
+| [Moving plate shards](https://freesound.org/people/jorickhoofd/sounds/179267/) | jorickhoofd | CC BY 4.0 | Glass_Step |
 | [Short scared scream 2](https://freesound.org/people/jorickhoofd/sounds/180341/) | jorickhoofd | CC BY 4.0 | Voice_Male_Scream |
 | [Short scared scream 3](https://freesound.org/people/jorickhoofd/sounds/180344/) | jorickhoofd | CC BY 4.0 | Voice_Male_Scream |
-| [Parking Garage - Metal Door - Hinge Squeak](https://freesound.org/people/sndadv/sounds/187281/) | sndadv | CC BY 4.0 | City_Sign |
-| [Parking Garage - Metal Door - Knock & Bang](https://freesound.org/people/sndadv/sounds/187284/) | sndadv | CC BY 4.0 | Door_Kick_Steel, Door_Give_Steel |
 | [OuchPain.flac](https://freesound.org/people/qubodup/sounds/188057/) | qubodup | CC BY 4.0 | Voice_Male_Hurt, Voice_Male_Death |
-| [crawling-broken-glass008.aif](https://freesound.org/people/Adrian_Gomar/sounds/188518/) | Adrian_Gomar | CC BY 3.0 | Glass_Step, Foot_Glass_Walk, Foot_Glass_Run |
-| [crawling-broken-glass012.aif](https://freesound.org/people/Adrian_Gomar/sounds/188524/) | Adrian_Gomar | CC BY 3.0 | Glass_Step, Foot_Glass_Walk, Foot_Glass_Run |
-| [Hit on wood - 2](https://freesound.org/people/Aiwha/sounds/190020/) | Aiwha | CC BY 4.0 | Hit_Wood, Casing_Wood, Bullet_Wood |
-| [Hit on wood - 6](https://freesound.org/people/Aiwha/sounds/190024/) | Aiwha | CC BY 4.0 | Hit_Wood, Door_Hit_Wood |
-| [Hits on wood](https://freesound.org/people/Aiwha/sounds/190027/) | Aiwha | CC BY 4.0 | Door_Knock_Wood |
-| [SlidingDoorOpen.flac](https://freesound.org/people/qubodup/sounds/192062/) | qubodup | CC BY 4.0 | Door_Slide_Open, Door_Slide_Close |
-| [Small tin tap 4.wav](https://freesound.org/people/SDLx/sounds/194647/) | SDLx | CC BY 3.0 | Pick_Metal, Furniture_Hit, Barricade_Jolt |
-| [Small tin tap 7.wav](https://freesound.org/people/SDLx/sounds/194650/) | SDLx | CC BY 3.0 | Pick_Metal |
-| [door_latch_open.wav](https://freesound.org/people/beerbelly38/sounds/197306/) | beerbelly38 | CC BY 4.0 | Door_Glass_Open, Door_Glass_Close |
-| [KnifeDraw_001.wav](https://freesound.org/people/JakeEwings/sounds/199893/) | JakeEwings | CC BY 3.0 | Pistol_Draw, Pistol_Holster |
-| [Impacts_Splatter_Pineapple_001.wav](https://freesound.org/people/duckduckpony/sounds/204026/) | duckduckpony | CC BY 4.0 | Hit_Body_Cut, Bullet_Body |
-| [glass-hit.flac](https://freesound.org/people/Craxic/sounds/204118/) | Craxic | CC BY 4.0 | Hit_Glass, Bullet_Glass |
+| [crawling-broken-glass008.aif](https://freesound.org/people/Adrian_Gomar/sounds/188518/) | Adrian_Gomar | CC BY 3.0 | Glass_Step |
+| [crawling-broken-glass012.aif](https://freesound.org/people/Adrian_Gomar/sounds/188524/) | Adrian_Gomar | CC BY 3.0 | Glass_Step |
+| [SlidingDoorOpen.flac](https://freesound.org/people/qubodup/sounds/192062/) | qubodup | CC BY 4.0 | Door_Slide_Open |
 | [yelling2.wav](https://freesound.org/people/SamKolber/sounds/205740/) | SamKolber | CC BY 3.0 | Voice_Male_Warn |
-| [sw_MalibuOverheadLightSwitch.wav](https://freesound.org/people/jppi_Stu/sounds/206007/) | jppi_Stu | CC BY 3.0 | Breaker_Trip, Breaker_Reset |
-| [Knocking_iron_door5.mp3](https://freesound.org/people/Taira%20Komori/sounds/211497/) | Taira Komori | CC BY 4.0 | Door_Knock_Steel |
-| [Knocking_iron_door4.mp3](https://freesound.org/people/Taira%20Komori/sounds/211498/) | Taira Komori | CC BY 4.0 | Door_Knock_Steel |
-| [Knocking_iron_door3.mp3](https://freesound.org/people/Taira%20Komori/sounds/211503/) | Taira Komori | CC BY 4.0 | Door_Knock_Steel |
-| [Cutting_cabbage.mp3](https://freesound.org/people/Taira%20Komori/sounds/211701/) | Taira Komori | CC BY 4.0 | Hit_Body_Cut |
-| [Cupboard1_O.mp3](https://freesound.org/people/Taira%20Komori/sounds/211902/) | Taira Komori | CC BY 4.0 | Cabinet_Open, Wardrobe_Open |
 | [Slide_door_O.mp3](https://freesound.org/people/Taira%20Komori/sounds/211911/) | Taira Komori | CC BY 4.0 | Door_Slide_Open |
-| [car_trunk_C.mp3](https://freesound.org/people/Taira%20Komori/sounds/211915/) | Taira Komori | CC BY 4.0 | Trunk_Open, Trunk_Close |
-| [breaking_branch01.mp3](https://freesound.org/people/Taira%20Komori/sounds/212829/) | Taira Komori | CC BY 4.0 | Branch_Snap |
 | [crow01.mp3](https://freesound.org/people/Taira%20Komori/sounds/213133/) | Taira Komori | CC BY 4.0 | City_Crow |
 | [crow03.mp3](https://freesound.org/people/Taira%20Komori/sounds/213137/) | Taira Komori | CC BY 4.0 | City_Crow |
 | [crow02.mp3](https://freesound.org/people/Taira%20Komori/sounds/213138/) | Taira Komori | CC BY 4.0 | City_Crow |
-| [Letter Box](https://freesound.org/people/qubodup/sounds/216571/) | qubodup | CC BY 4.0 | Mailbox_Close |
-| [Light Metal Gate Close](https://freesound.org/people/qubodup/sounds/219587/) | qubodup | CC BY 4.0 | Door_Alu_Slam, Shutter_Close, Shutter_Hit |
-| [door open close inside 07.wav](https://freesound.org/people/klankbeeld/sounds/220146/) | klankbeeld | CC BY 4.0 | Door_Wood_Open |
-| [Uniball Pen Tapping on Paper on Glass.wav](https://freesound.org/people/hasbrouck/sounds/221750/) | hasbrouck | CC BY 4.0 | Ui_Tick, Ui_Move, Ui_Open |
+| [Light Metal Gate Close](https://freesound.org/people/qubodup/sounds/219587/) | qubodup | CC BY 4.0 | Shutter_Close, Shutter_Hit |
 | [Out of Breath](https://freesound.org/people/Miniscozzie/sounds/231383/) | Miniscozzie | CC BY 3.0 | Voice_Male_Death |
-| [Heavy Impacts](https://freesound.org/people/RICHERlandTV/sounds/232358/) | RICHERlandTV | CC BY 4.0 | Drop_Heavy, Tree_Crack, Tree_Crash, Tree_Land, Log_Drop, Body_Fall |
 | [pain: ouch](https://freesound.org/people/AmeAngelofSin/sounds/234039/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Hurt |
-| [Knife Hitting Radiator 3.wav](https://freesound.org/people/riddzy/sounds/234606/) | riddzy | CC BY 3.0 | Ruin_Knock |
-| [Knife Hitting Radiator 2.wav](https://freesound.org/people/riddzy/sounds/234607/) | riddzy | CC BY 3.0 | Ruin_Knock |
-| [Knife Hitting Radiator 4.wav](https://freesound.org/people/riddzy/sounds/234609/) | riddzy | CC BY 3.0 | Ruin_Knock |
 | [Disposable Lighter 1](https://freesound.org/people/Poyekhali/sounds/238853/) | Poyekhali | CC BY 3.0 | Lighter |
-| [strip off duct tape](https://freesound.org/people/lebaston100/sounds/240608/) | lebaston100 | CC BY 4.0 | Tape, Splint |
-| [Wood_Chop_01.wav](https://freesound.org/people/dheming/sounds/240980/) | dheming | CC BY 4.0 | Axe_Wood, Axe_Chop, Axe_Stick, Wood_Split, Log_Split |
 | [Wood_Chop_03.wav](https://freesound.org/people/dheming/sounds/240984/) | dheming | CC BY 4.0 | Axe_Branch |
-| [SmashingResonance.wav](https://freesound.org/people/zimbot/sounds/244492/) | zimbot | CC BY 4.0 | Tree_Crack, Tree_Crash, Tree_Land, Plank_Break, Furniture_Break |
 | [Ey - shouting](https://freesound.org/people/vikuserro/sounds/246304/) | vikuserro | CC BY 4.0 | Voice_Male_Warn |
 | [Corbeau 5.wav](https://freesound.org/people/trouxel/sounds/250811/) | trouxel | CC BY 3.0 | City_Crow |
 | [Corbeau 6.wav](https://freesound.org/people/trouxel/sounds/250812/) | trouxel | CC BY 3.0 | City_Crow |
-| [BigFire1.wav](https://freesound.org/people/kwahmah_02/sounds/255333/) | kwahmah_02 | CC BY 3.0 | Fire_Catch, Fire_Crackle |
-| [Door handle spring](https://freesound.org/people/Jagadamba/sounds/257050/) | Jagadamba | CC BY 4.0 | Door_Glass_Open, Door_Glass_Close |
-| [Snapping sticks and branches 03](https://freesound.org/people/Jagadamba/sounds/257094/) | Jagadamba | CC BY 4.0 | Branch_Snap |
-| [Snapping sticks and branches 09](https://freesound.org/people/Jagadamba/sounds/257101/) | Jagadamba | CC BY 4.0 | Branch_Snap |
-| [Falling logs 01](https://freesound.org/people/Jagadamba/sounds/258042/) | Jagadamba | CC BY 4.0 | Furniture_Break, Barricade_Jolt |
-| [Putting coat on and off with zippers.wav](https://freesound.org/people/ryanconway/sounds/260743/) | ryanconway | CC BY 4.0 | Zip, Bag_Open, Bag_Close, Wear_Cloth, Bandage |
+| [Putting coat on and off with zippers.wav](https://freesound.org/people/ryanconway/sounds/260743/) | ryanconway | CC BY 4.0 | Bag_Close |
 | [garage_door_electric_open_inside.wav](https://freesound.org/people/magedu/sounds/261087/) | magedu | CC BY 4.0 | Shutter_Hit |
-| [Cobra_Helicopter_Flyover_Ext.wav](https://freesound.org/people/Cell31_Sound_Productions/sounds/263458/) | Cell31_Sound_Productions | CC BY 4.0 | Far_Heli |
-| [Cloth Rip](https://freesound.org/people/Dpoggioli/sounds/263541/) | Dpoggioli | CC BY 4.0 | Bandage |
 | [Scream_Male_03.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270474/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Scream |
 | [Breath_Scared_02.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270506/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Flee |
 | [Breath_Scared_00.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270508/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Flee |
@@ -575,511 +483,558 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [Breath_Scared_06.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270510/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Flee |
 | [Breath_Scared_05.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270511/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Flee |
 | [Breath_Scared_04.wav](https://freesound.org/people/LittleRobotSoundFactory/sounds/270512/) | LittleRobotSoundFactory | CC BY 4.0 | Voice_Male_Flee |
-| [hammer_on_metal_plate_02.wav](https://freesound.org/people/magedu/sounds/273975/) | magedu | CC BY 4.0 | Hit_Steel |
-| [cokecan22.wav](https://freesound.org/people/kwahmah_02/sounds/276506/) | kwahmah_02 | CC BY 3.0 | Pick_Metal, Drop_Metal, Can_Open |
-| [Breaking Stick 2](https://freesound.org/people/wchrapcynski/sounds/278875/) | wchrapcynski | CC BY 4.0 | Branch_Snap |
-| [Glas_Window_Drop_Slices_On_Floor_01.clip.wav](https://freesound.org/people/TheSoundcatcher/sounds/315646/) | TheSoundcatcher | CC BY 4.0 | Glass_Break_Big |
-| [metal_locker.wav](https://freesound.org/people/Peacewaves/sounds/317334/) | Peacewaves | CC BY 4.0 | Door_Break_Steel, Mailbox_Open |
-| [Tapping, Window, Single, A.wav](https://freesound.org/people/InspectorJ/sounds/318929/) | InspectorJ | CC BY 4.0 | Door_Glass_Close, Door_Glass_Slam, Door_Knock_Glass, Hit_Glass, Door_Pound_Glass, Door_Kick_Glass |
-| [Axe Chopping.wav](https://freesound.org/people/yadronoff/sounds/320376/) | yadronoff | CC BY 4.0 | Axe_Wood, Axe_Chop, Axe_Branch, Axe_Stick, Wood_Split, Log_Split |
+| [Axe Chopping.wav](https://freesound.org/people/yadronoff/sounds/320376/) | yadronoff | CC BY 4.0 | Axe_Branch |
 | [wind indoors 001 150823_0735.wav](https://freesound.org/people/klankbeeld/sounds/320693/) | klankbeeld | CC BY 4.0 | Amb_City_Loop, Amb_CityNight_Loop, Amb_Ruin_Loop |
-| [Rooivalk Fly-over](https://freesound.org/people/SoundLover16/sounds/322599/) | SoundLover16 | CC BY 4.0 | Far_Heli |
-| [Battle Cry 3](https://freesound.org/people/LiamG_SFX/sounds/323081/) | LiamG_SFX | CC BY 4.0 | Voice_Male_Shout, Far_Voice |
-| [Battle Cry 6](https://freesound.org/people/LiamG_SFX/sounds/323084/) | LiamG_SFX | CC BY 4.0 | Voice_Male_Shout, Far_Voice |
+| [Battle Cry 3](https://freesound.org/people/LiamG_SFX/sounds/323081/) | LiamG_SFX | CC BY 4.0 | Voice_Male_Shout |
+| [Battle Cry 6](https://freesound.org/people/LiamG_SFX/sounds/323084/) | LiamG_SFX | CC BY 4.0 | Voice_Male_Shout |
 | [reed-grass in wind 02.wav](https://freesound.org/people/klankbeeld/sounds/323629/) | klankbeeld | CC BY 4.0 | Amb_City_Loop |
-| [alarma_spark.wav](https://freesound.org/people/comountaller/sounds/325894/) | comountaller | CC BY 3.0 | Far_Alarm |
-| [Locker Door Bashing](https://freesound.org/people/Czarcazas/sounds/330799/) | Czarcazas | CC BY 3.0 | Door_Alu_Slam |
 | [Surprised Woman ogg](https://freesound.org/people/silversatyr/sounds/333267/) | silversatyr | CC BY 4.0 | Voice_Female_Startle |
-| [Camera lens servo](https://freesound.org/people/humanoide9000/sounds/336556/) | humanoide9000 | CC BY 4.0 | Keypad_Motor |
-| [BS_Hit_5.wav](https://freesound.org/people/eardeer/sounds/337360/) | eardeer | CC BY 4.0 | Hit_Metal, Bullet_Metal |
-| [SimpleCarpetFootsteps.wav](https://freesound.org/people/kingof_thelab/sounds/340225/) | kingof_thelab | CC BY 3.0 | Foot_Carpet_Walk, Foot_Carpet_Run |
-| [CarAlarm_stereo_bip.wav](https://freesound.org/people/passAirmangrace/sounds/340898/) | passAirmangrace | CC BY 3.0 | Far_Alarm |
-| [Women being grabbed](https://freesound.org/people/AmeAngelofSin/sounds/345045/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Hurt, Voice_Female_Grunt, Voice_Female_Startle, Voice_Female_Scream, Far_Voice |
+| [Women being grabbed](https://freesound.org/people/AmeAngelofSin/sounds/345045/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Hurt, Voice_Female_Grunt, Voice_Female_Startle, Voice_Female_Scream |
 | [dying female](https://freesound.org/people/AmeAngelofSin/sounds/345049/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Hurt, Voice_Female_Grunt, Voice_Female_Death, Voice_Female_Startle, Voice_Female_Warn, Voice_Female_Shout, Voice_Female_Scream, Voice_Female_Flee, Voice_Female_Cough |
-| [Door Squeak, Normal, E.wav](https://freesound.org/people/InspectorJ/sounds/346211/) | InspectorJ | CC BY 4.0 | Door_Creak, Ruin_Door |
-| [Door Squeak, Normal, D.wav](https://freesound.org/people/InspectorJ/sounds/346212/) | InspectorJ | CC BY 4.0 | Door_Creak, Ruin_Door |
-| [helicopter.L.wav](https://freesound.org/people/nhaudio/sounds/346372/) | nhaudio | CC BY 4.0 | Far_Heli |
-| [Window tap with loose glass](https://freesound.org/people/johnaudiotech/sounds/346715/) | johnaudiotech | CC BY 4.0 | Door_Glass_Open, Door_Glass_Close, Door_Knock_Glass, Door_Pound_Glass, Door_Kick_Glass |
-| [Floor Squeak Mid-Side_Wooden Floor.wav](https://freesound.org/people/msantoro11/sounds/351122/) | msantoro11 | CC BY 4.0 | Ruin_Creak, Rope_Pull |
-| [Snapping, Wooden Fence, H.wav](https://freesound.org/people/InspectorJ/sounds/352182/) | InspectorJ | CC BY 4.0 | Door_Break_Wood, Bullet_Wood |
-| [Snapping, Wooden Fence, F.wav](https://freesound.org/people/InspectorJ/sounds/352184/) | InspectorJ | CC BY 4.0 | Door_Give_Wood |
-| [Snapping, Wooden Fence, W.wav](https://freesound.org/people/InspectorJ/sounds/352188/) | InspectorJ | CC BY 4.0 | Door_Break_Wood, Tree_Crack, Tree_Crash, Tree_Land, Tree_Limb, Wood_Split, Plank_Break, Furniture_Break |
-| [Snapping, Wooden Fence, U.wav](https://freesound.org/people/InspectorJ/sounds/352190/) | InspectorJ | CC BY 4.0 | Door_Give_Wood, Plank_Fall |
-| [Snapping, Wooden Fence, Y.wav](https://freesound.org/people/InspectorJ/sounds/352192/) | InspectorJ | CC BY 4.0 | Door_Break_Wood, Bullet_Wood |
-| [Snapping, Wooden Fence, N.wav](https://freesound.org/people/InspectorJ/sounds/352194/) | InspectorJ | CC BY 4.0 | Pry_Snap |
-| [Snapping, Wooden Fence, P.wav](https://freesound.org/people/InspectorJ/sounds/352200/) | InspectorJ | CC BY 4.0 | Door_Break_Wood, Pry_Snap, Bullet_Wood |
-| [Snapping, Wooden Fence, O.wav](https://freesound.org/people/InspectorJ/sounds/352201/) | InspectorJ | CC BY 4.0 | Door_Break_Wood, Bullet_Wood |
 | [batlle shouts: Come over, this way, hey, over here](https://freesound.org/people/AmeAngelofSin/sounds/362665/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Warn |
-| [Someone knocking at the front door](https://freesound.org/people/pfranzen/sounds/364678/) | pfranzen | CC BY 4.0 | Door_Hit_Steel |
-| [Someone POUNDING on your front door](https://freesound.org/people/pfranzen/sounds/364680/) | pfranzen | CC BY 4.0 | Door_Hit_Steel |
-| [Glass Hit (12).wav](https://freesound.org/people/JohanDeecke/sounds/368324/) | JohanDeecke | CC BY 3.0 | Bullet_Glass |
-| [Glass Hit (14).wav](https://freesound.org/people/JohanDeecke/sounds/368330/) | JohanDeecke | CC BY 3.0 | Bullet_Glass |
-| [Glass Hit (23).wav](https://freesound.org/people/JohanDeecke/sounds/368350/) | JohanDeecke | CC BY 3.0 | Bullet_Glass |
-| [Glass Hit (7).wav](https://freesound.org/people/JohanDeecke/sounds/368356/) | JohanDeecke | CC BY 3.0 | Hit_Glass |
-| [Metal Door Groaning](https://freesound.org/people/Mafon2/sounds/379803/) | Mafon2 | CC BY 4.0 | Door_Break_Steel, Door_Give_Steel, Ruin_Groan |
 | [Man Screaming III](https://freesound.org/people/iplanella/sounds/381944/) | iplanella | CC BY 3.0 | Voice_Male_Scream |
-| [Tools metal metalic rummage looking search toolbox 2.wav](https://freesound.org/people/MattRuthSound/sounds/383116/) | MattRuthSound | CC BY 4.0 | Rummage_Metal |
 | [Sharp_Cough_Irritant.wav](https://freesound.org/people/TyLean/sounds/385829/) | TyLean | CC BY 3.0 | Voice_Female_Cough |
-| [beerhiss1.wav](https://freesound.org/people/deleted_user_228014/sounds/387239/) | deleted_user_228014 | CC BY 3.0 | Can_Open |
-| [Distent gunshot](https://freesound.org/people/CosmicEmbers/sounds/387477/) | CosmicEmbers | CC BY 3.0 | Pistol_Far, Far_Gunfire |
-| [Dart-Thud-1](https://freesound.org/people/CosmicEmbers/sounds/387478/) | CosmicEmbers | CC BY 3.0 | Hit_Plaster |
-| [Dart Thud 3](https://freesound.org/people/CosmicEmbers/sounds/387479/) | CosmicEmbers | CC BY 3.0 | Hit_Plaster |
-| [Face Slap](https://freesound.org/people/Jagadamba/sounds/387705/) | Jagadamba | CC BY 4.0 | Bullet_Body |
-| [Slap 8](https://freesound.org/people/Jagadamba/sounds/387749/) | Jagadamba | CC BY 4.0 | Bullet_Body |
-| [Slap 10](https://freesound.org/people/Jagadamba/sounds/387753/) | Jagadamba | CC BY 4.0 | Hit_Body_Blunt, Bullet_Body |
-| [Slap 11](https://freesound.org/people/Jagadamba/sounds/387756/) | Jagadamba | CC BY 4.0 | Hit_Body_Blunt, Bullet_Body |
-| [Bamboo Swing, A1.wav](https://freesound.org/people/InspectorJ/sounds/394415/) | InspectorJ | CC BY 4.0 | Swing_Light |
-| [Bamboo Swing, A3.wav](https://freesound.org/people/InspectorJ/sounds/394416/) | InspectorJ | CC BY 4.0 | Swing_Light, Swing_Heavy |
-| [Bamboo Swing, B2.wav](https://freesound.org/people/InspectorJ/sounds/394436/) | InspectorJ | CC BY 4.0 | Swing_Light, Swing_Heavy |
-| [Bamboo Swing, A7.wav](https://freesound.org/people/InspectorJ/sounds/394440/) | InspectorJ | CC BY 4.0 | Swing_Light, Swing_Heavy |
-| [Bamboo Swing, B11.wav](https://freesound.org/people/InspectorJ/sounds/394443/) | InspectorJ | CC BY 4.0 | Swing_Light, Swing_Heavy |
-| [Bamboo Swing, C7.wav](https://freesound.org/people/InspectorJ/sounds/394448/) | InspectorJ | CC BY 4.0 | Swing_Light, Swing_Heavy |
-| [Drips_moderate.wav](https://freesound.org/people/zimbot/sounds/395181/) | zimbot | CC BY 4.0 | Amb_Drip_Loop |
-| [Rapping on a light metal door](https://freesound.org/people/pfranzen/sounds/396280/) | pfranzen | CC BY 4.0 | Door_Knock_Steel |
-| [Bump against metal plate 01 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/396940/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop, Far_Metal, City_Shutter, City_Sign |
-| [GARDEN GATE](https://freesound.org/people/PMBROWNE/sounds/399677/) | PMBROWNE | CC BY 4.0 | Door_Alu_Open |
+| [Distent gunshot](https://freesound.org/people/CosmicEmbers/sounds/387477/) | CosmicEmbers | CC BY 3.0 | Pistol_Far |
+| [Bump against metal plate 01 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/396940/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop |
 | [Crickets](https://freesound.org/people/harrietniamh/sounds/400097/) | harrietniamh | CC BY 4.0 | Amb_Night_Loop, Amb_CityNight_Loop, Amb_RuinNight_Loop |
-| [Bump against metal plate 02 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/400832/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop, Far_Metal, City_Shutter, City_Sign |
-| [Zip.wav](https://freesound.org/people/aboxinghelena/sounds/401139/) | aboxinghelena | CC BY 4.0 | Zip, Bag_Close |
-| [Warcry Yarghh! - British Male](https://freesound.org/people/theuncertainman/sounds/402645/) | theuncertainman | CC BY 4.0 | Voice_Male_Shout, Far_Voice |
-| [Bump against metal plate 03 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/403313/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop, Far_Metal, City_Shutter, City_Sign |
-| [Door_Hinge03.flac](https://freesound.org/people/corpocracy/sounds/403353/) | corpocracy | CC BY 3.0 | Door_Creak, Ruin_Door |
-| [Hammering Nails, Close, A.wav](https://freesound.org/people/InspectorJ/sounds/406048/) | InspectorJ | CC BY 4.0 | Hammer_Nail |
-| [Eating.aif](https://freesound.org/people/SilverIllusionist/sounds/411170/) | SilverIllusionist | CC BY 4.0 | Eat_Crunch |
-| [Eating An Apple 03.wav](https://freesound.org/people/omgbong/sounds/411595/) | omgbong | CC BY 4.0 | Eat_Crunch |
-| [Eating An Apple 02.wav](https://freesound.org/people/omgbong/sounds/411596/) | omgbong | CC BY 4.0 | Eat_Crunch |
-| [Eating An Apple 01.wav](https://freesound.org/people/omgbong/sounds/411597/) | omgbong | CC BY 4.0 | Eat_Crunch |
-| [Door, Wooden, Close, A (H6 MS).wav](https://freesound.org/people/InspectorJ/sounds/411789/) | InspectorJ | CC BY 4.0 | Door_Wood_Close, Ruin_Door |
-| [Chewing, Carrot, A.wav](https://freesound.org/people/InspectorJ/sounds/412068/) | InspectorJ | CC BY 4.0 | Eat_Crunch |
-| [Grassy thud](https://freesound.org/people/Coolshows101sound/sounds/412125/) | Coolshows101sound | CC BY 4.0 | Hit_Dirt, Casing_Soft, Bullet_Dirt, Bullet_Body |
+| [Bump against metal plate 02 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/400832/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop |
+| [Zip.wav](https://freesound.org/people/aboxinghelena/sounds/401139/) | aboxinghelena | CC BY 4.0 | Bag_Close |
+| [Warcry Yarghh! - British Male](https://freesound.org/people/theuncertainman/sounds/402645/) | theuncertainman | CC BY 4.0 | Voice_Male_Shout |
+| [Bump against metal plate 03 170704_1197.wav](https://freesound.org/people/klankbeeld/sounds/403313/) | klankbeeld | CC BY 4.0 | Shutter_Hit, Amb_City_Loop |
 | [knife_drop_01.wav](https://freesound.org/people/smokevhstapes/sounds/412389/) | smokevhstapes | CC BY 4.0 | Pick_Break |
 | [Male gasp](https://freesound.org/people/pfranzen/sounds/416510/) | pfranzen | CC BY 4.0 | Voice_Male_Startle |
-| [Digging, Ice, Hammer, C.wav](https://freesound.org/people/InspectorJ/sounds/420876/) | InspectorJ | CC BY 4.0 | Drop_Stone, Hit_Concrete, Hit_Stone, Bullet_Concrete, Ricochet |
-| [Digging, Ice, Hammer, B.wav](https://freesound.org/people/InspectorJ/sounds/420877/) | InspectorJ | CC BY 4.0 | Pick_Stone, Drop_Stone, Hit_Concrete, Hit_Stone, Bullet_Concrete, Ricochet |
-| [Digging, Ice, Hammer, A.wav](https://freesound.org/people/InspectorJ/sounds/420878/) | InspectorJ | CC BY 4.0 | Drop_Stone, Hit_Concrete, Hit_Stone, Bullet_Concrete |
-| [Designed Fire - Swooshes - Bursts, evolving](https://freesound.org/people/GregorQuendel/sounds/421879/) | GregorQuendel | CC BY 3.0 | Fire_Catch |
-| [Car Alarm, Distant, A.wav](https://freesound.org/people/InspectorJ/sounds/422051/) | InspectorJ | CC BY 4.0 | Far_Alarm |
-| [Plastic - Effects - Elements - Creaking 04](https://freesound.org/people/GregorQuendel/sounds/422151/) | GregorQuendel | CC BY 4.0 | Door_Break_Steel, Pry_Creak, Door_Give_Steel |
-| [Key gets pulled out of a metal lock](https://freesound.org/people/crazymonke9/sounds/423823/) | crazymonke9 | CC BY 4.0 | Key_Insert |
-| [Explosion In The Air](https://freesound.org/people/miksmusic/sounds/424317/) | miksmusic | CC BY 3.0 | Far_Explosion, Far_Barrage |
-| [props duct tape using short pulls mono 8040.wav](https://freesound.org/people/Soundholder/sounds/425641/) | Soundholder | CC BY 3.0 | Tape, Splint |
-| [Chipping Large Ice Block 2.wav](https://freesound.org/people/kev_durr/sounds/426204/) | kev_durr | CC BY 4.0 | Stone_Crack, Stone_Split |
-| [Chipping large Ice Block 1.wav](https://freesound.org/people/kev_durr/sounds/426205/) | kev_durr | CC BY 4.0 | Stone_Crack, Stone_Split |
-| [heavy impact 1.wav](https://freesound.org/people/aropson/sounds/429169/) | aropson | CC BY 3.0 | Hit_Plaster |
-| [Barking dog far away](https://freesound.org/people/dersuperanton/sounds/433697/) | dersuperanton | CC BY 4.0 | Far_Dog |
-| [Glass Smash 11](https://freesound.org/people/MysteryPancake/sounds/434438/) | MysteryPancake | CC BY 4.0 | Glass_Break_Small, Ruin_Glass |
-| [Glass Smash 13](https://freesound.org/people/MysteryPancake/sounds/434444/) | MysteryPancake | CC BY 4.0 | Glass_Break_Small, Ruin_Glass |
+| [Explosion In The Air](https://freesound.org/people/miksmusic/sounds/424317/) | miksmusic | CC BY 3.0 | Far_Explosion |
 | [Drawer opening and closing](https://freesound.org/people/dersuperanton/sounds/434458/) | dersuperanton | CC BY 4.0 | Drawer_Close |
-| [Putting a glass on a table](https://freesound.org/people/dersuperanton/sounds/434464/) | dersuperanton | CC BY 4.0 | Pick_Glass, Drop_Glass, Ruin_Glass |
-| [Duct Tape](https://freesound.org/people/dersuperanton/sounds/434470/) | dersuperanton | CC BY 4.0 | Tape, Splint |
-| [Sand Rattle](https://freesound.org/people/dersuperanton/sounds/434473/) | dersuperanton | CC BY 4.0 | Hit_Dirt, Bullet_Dirt |
-| [Cup on Table](https://freesound.org/people/dersuperanton/sounds/435557/) | dersuperanton | CC BY 4.0 | Drop_Glass, Ruin_Glass |
 
-### 자유롭게 쓸 수 있는 녹음 (CC0, 401개)
+### 자유롭게 쓸 수 있는 녹음 (CC0, 87개)
 
 | 녹음 | 만든 사람 | 라이선스 | 쓴 소리 |
 |---|---|---|---|
-| [WoodSaw1.wav](https://freesound.org/people/Pingel/sounds/9886/) | Pingel | CC0 1.0 | Saw_Wood, Saw_Loop |
-| [freezer close.WAV](https://freesound.org/people/samplecat/sounds/11582/) | samplecat | CC0 1.0 | Fridge_Close, Cooler_Open |
 | [female deep breathing.aif](https://freesound.org/people/Walter_Odington/sounds/18631/) | Walter_Odington | CC0 1.0 | Voice_Female_Death |
-| [water_into_plastic_bucket_slower.wav](https://freesound.org/people/elonen/sounds/21070/) | elonen | CC0 1.0 | Jug_Loop |
 | [wind1.wav](https://freesound.org/people/eliasheuninck/sounds/29530/) | eliasheuninck | CC0 1.0 | Amb_City_Loop |
-| [Step 1.wav](https://freesound.org/people/carrigsound/sounds/32635/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 12.wav](https://freesound.org/people/carrigsound/sounds/32638/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 2.wav](https://freesound.org/people/carrigsound/sounds/32639/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 5.wav](https://freesound.org/people/carrigsound/sounds/32642/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 6.wav](https://freesound.org/people/carrigsound/sounds/32643/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 7.wav](https://freesound.org/people/carrigsound/sounds/32644/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [Step 9.wav](https://freesound.org/people/carrigsound/sounds/32646/) | carrigsound | CC0 1.0 | Foot_Tile_Walk |
-| [bagasjeromhondaaccord90noe1.wav](https://freesound.org/people/Abyssmal/sounds/35115/) | Abyssmal | CC0 1.0 | Trunk_Open |
-| [DoorClose2cs.wav](https://freesound.org/people/csproductions/sounds/36821/) | csproductions | CC0 1.0 | Door_Wood_Close |
-| [DoorClose4cs.wav](https://freesound.org/people/csproductions/sounds/36823/) | csproductions | CC0 1.0 | Door_Wood_Close |
-| [DoorSlamCS.wav](https://freesound.org/people/csproductions/sounds/36828/) | csproductions | CC0 1.0 | Door_Steel_Slam, Door_Kick_Steel |
-| [3 waterdrops.wav](https://freesound.org/people/jaava73/sounds/42978/) | jaava73 | CC0 1.0 | Water_Drip, Stopper_In |
-| [Screen Door Opening and Closing.mp3](https://freesound.org/people/snardin42/sounds/45643/) | snardin42 | CC0 1.0 | Door_Alu_Open, Door_Alu_Close |
-| [Metal Door Slam_SoundSmith.wav](https://freesound.org/people/Lunardrive/sounds/48980/) | Lunardrive | CC0 1.0 | Door_Kick_Steel, Door_Hit_Steel |
-| [clothes into rucksack and zip up 002.WAV](https://freesound.org/people/uwesoundboiz/sounds/60381/) | uwesoundboiz | CC0 1.0 | Rummage_Cloth, Rummage, Pick_Plastic, Pick_Metal, Pick_Cloth, Drop_Cloth, Pick_Glass, Pick_Wood, Pick_Stone, Pick_Heavy, Bag_Open, Bag_Close, Wear_Cloth, Swing_Light, Hit_Cloth, Hit_Body_Blunt, Bandage, Splint, Log_Lift, Body_Fall, Ui_Move, Ui_Drop, Rope_Pull |
-| [somerset fire 1](https://freesound.org/people/mauxuam/sounds/70895/) | mauxuam | CC0 1.0 | Fire_Loop |
-| [Ship groans in harbour.wav](https://freesound.org/people/jakobhandersen/sounds/73257/) | jakobhandersen | CC0 1.0 | Ruin_Groan |
+| [clothes into rucksack and zip up 002.WAV](https://freesound.org/people/uwesoundboiz/sounds/60381/) | uwesoundboiz | CC0 1.0 | Rummage, Bag_Close |
 | [cupboardclose.wav](https://freesound.org/people/j1987/sounds/79386/) | j1987 | CC0 1.0 | Cabinet_Close |
-| [wood_hit.wav](https://freesound.org/people/j1987/sounds/79391/) | j1987 | CC0 1.0 | Hit_Wood, Bullet_Wood, Door_Hit_Wood |
-| [stick snap.wav](https://freesound.org/people/payattention/sounds/82802/) | payattention | CC0 1.0 | Branch_Snap |
-| [Screen Door Closing.wav](https://freesound.org/people/InishBushka/sounds/89739/) | InishBushka | CC0 1.0 | Door_Alu_Close |
-| [bin 1.aif](https://freesound.org/people/zinzan_101/sounds/91040/) | zinzan_101 | CC0 1.0 | Pick_Plastic, Drop_Plastic |
-| [Skinnjacka.wav](https://freesound.org/people/Ryding/sounds/97167/) | Ryding | CC0 1.0 | Wear_Cloth, Pistol_Draw, Pistol_Holster |
-| [Wood_Scraping_Close_1.aif](https://freesound.org/people/RutgerMuller/sounds/104008/) | RutgerMuller | CC0 1.0 | Log_Lift, Wood_Shave |
-| [Wooden Door Squeaking Short 2.aif](https://freesound.org/people/RutgerMuller/sounds/104098/) | RutgerMuller | CC0 1.0 | Pry_Creak, Ruin_Groan |
-| [Metal Radiator Tapped.aif](https://freesound.org/people/RutgerMuller/sounds/104370/) | RutgerMuller | CC0 1.0 | Ruin_Knock |
-| [leafpilehit.wav](https://freesound.org/people/j1987/sounds/106130/) | j1987 | CC0 1.0 | Tree_Crash, Tree_Land |
-| [Big Dresser.wav](https://freesound.org/people/bsmacbride/sounds/108516/) | bsmacbride | CC0 1.0 | Wardrobe_Close |
-| [wood breaking.aiff](https://freesound.org/people/SoundCollectah/sounds/109359/) | SoundCollectah | CC0 1.0 | Pry_Snap |
-| [wind_howling_01.wav](https://freesound.org/people/Fasolt/sounds/113173/) | Fasolt | CC0 1.0 | Amb_Room_Loop, Amb_Ruin_Loop, Amb_RuinNight_Loop |
-| [wind_howling_03.wav](https://freesound.org/people/Fasolt/sounds/113175/) | Fasolt | CC0 1.0 | Amb_Room_Loop, Amb_Ruin_Loop, Amb_RuinNight_Loop |
-| [wind_howling_04.wav](https://freesound.org/people/Fasolt/sounds/113176/) | Fasolt | CC0 1.0 | Amb_Room_Loop, Amb_Ruin_Loop, Amb_RuinNight_Loop |
-| [click.wav](https://freesound.org/people/satrebor/sounds/113218/) | satrebor | CC0 1.0 | Keypad_Press |
-| [basset_hound-howl.mp3](https://freesound.org/people/mpfeiffer/sounds/115423/) | mpfeiffer | CC0 1.0 | Far_Howl |
-| [MrM_OldAutoFocus_Nikon2020.wav](https://freesound.org/people/mrmccormack/sounds/116608/) | mrmccormack | CC0 1.0 | Keypad_Motor |
-| [Bottles Clinking.aif](https://freesound.org/people/MegaPenguin13/sounds/118199/) | MegaPenguin13 | CC0 1.0 | Cooler_Close |
-| [Footsteps on Wooden Floor.aif](https://freesound.org/people/ftpalad/sounds/119914/) | ftpalad | CC0 1.0 | Foot_Wood_Walk |
-| [cupboard-twang1.aif](https://freesound.org/people/alienistcog/sounds/124430/) | alienistcog | CC0 1.0 | Furniture_Hit, Barricade_Jolt |
-| [cupboard-twang2.aif](https://freesound.org/people/alienistcog/sounds/124431/) | alienistcog | CC0 1.0 | Furniture_Hit, Barricade_Jolt |
-| [wood stove latch.wav](https://freesound.org/people/adeluc4/sounds/125343/) | adeluc4 | CC0 1.0 | Bolt_Slide, Pick_Break, Padlock_Open, Padlock_Close |
+| [wind_howling_01.wav](https://freesound.org/people/Fasolt/sounds/113173/) | Fasolt | CC0 1.0 | Amb_Ruin_Loop, Amb_RuinNight_Loop |
+| [wind_howling_03.wav](https://freesound.org/people/Fasolt/sounds/113175/) | Fasolt | CC0 1.0 | Amb_Ruin_Loop, Amb_RuinNight_Loop |
+| [wind_howling_04.wav](https://freesound.org/people/Fasolt/sounds/113176/) | Fasolt | CC0 1.0 | Amb_Ruin_Loop, Amb_RuinNight_Loop |
+| [wood stove latch.wav](https://freesound.org/people/adeluc4/sounds/125343/) | adeluc4 | CC0 1.0 | Pick_Break, Padlock_Close |
 | [Door creak 2.wav](https://freesound.org/people/Ryding/sounds/125956/) | Ryding | CC0 1.0 | Tree_Creak, Tree_Fall |
-| [Glass-Hit.wav](https://freesound.org/people/romulofs/sounds/127543/) | romulofs | CC0 1.0 | Bullet_Glass |
-| [Unlock and Lock the Front door.wav](https://freesound.org/people/DiArchangeli/sounds/128178/) | DiArchangeli | CC0 1.0 | Keypad_Motor, Lock_Turn |
-| [thump (on carpet)](https://freesound.org/people/animationIsaac/sounds/133282/) | animationIsaac | CC0 1.0 | Drop_Paper, Drop_Cloth, Bag_Close, Hit_Cloth, Hit_Body_Blunt, Hit_Body_Cut, Pistol_Holster, Casing_Soft, Bullet_Body |
+| [thump (on carpet)](https://freesound.org/people/animationIsaac/sounds/133282/) | animationIsaac | CC0 1.0 | Bag_Close |
 | [CricketFallEveningNov2011.wav](https://freesound.org/people/kvgarlic/sounds/134772/) | kvgarlic | CC0 1.0 | Amb_Night_Loop |
-| [Drain glug.wav](https://freesound.org/people/majorasflask/sounds/137028/) | majorasflask | CC0 1.0 | Stopper_Out |
-| [Crack_of_branch.wav](https://freesound.org/people/deleted_user_2104797/sounds/144890/) | deleted_user_2104797 | CC0 1.0 | Branch_Snap |
-| [box crash.mp3](https://freesound.org/people/animationIsaac/sounds/149899/) | animationIsaac | CC0 1.0 | Tree_Crash, Plank_Break, Furniture_Hit, Furniture_Break, Barricade_Jolt |
-| [Muffled Distant Explosion](https://freesound.org/people/NenadSimic/sounds/149966/) | NenadSimic | CC0 1.0 | Far_Explosion, Far_Barrage |
-| [caralarm.wav](https://freesound.org/people/soundingoffagain/sounds/150981/) | soundingoffagain | CC0 1.0 | Far_Alarm |
+| [Muffled Distant Explosion](https://freesound.org/people/NenadSimic/sounds/149966/) | NenadSimic | CC0 1.0 | Far_Explosion |
 | [Female Breathing Heavily (2)](https://freesound.org/people/OwlStorm/sounds/151215/) | OwlStorm | CC0 1.0 | Voice_Female_Death, Breath_Female_Loop, Voice_Female_Breath |
-| [garbage bag](https://freesound.org/people/dianser72/sounds/152983/) | dianser72 | CC0 1.0 | City_Flap, Amb_Ruin_Loop |
-| [Light Hollow Wooden Door Open Close.wav](https://freesound.org/people/SpliceSound/sounds/153558/) | SpliceSound | CC0 1.0 | Door_Wood_Open, Ruin_Door |
-| [Glass Breaking_1-2.aif](https://freesound.org/people/lucaslara/sounds/154466/) | lucaslara | CC0 1.0 | Glass_Step, Foot_Glass_Walk, Foot_Glass_Run |
-| [Dog Extended Howl.wav](https://freesound.org/people/Jace/sounds/155315/) | Jace | CC0 1.0 | Far_Howl |
-| [Hand-crank Generator (slow)](https://freesound.org/people/epichero/sounds/155390/) | epichero | CC0 1.0 | Pedal_Loop |
-| [IMPACT_GLASS_BIG_WINDOW_PANE_SMASH_HAMMER_LOUD_NTG3_H4N_20120513.wav](https://freesound.org/people/samueljustice00/sounds/155620/) | samueljustice00 | CC0 1.0 | Glass_Break_Big |
-| [breaking_small_window.wav](https://freesound.org/people/MikaF/sounds/163364/) | MikaF | CC0 1.0 | Glass_Break_Small |
-| [Thud_metallic_1.wav](https://freesound.org/people/deleted_user_2104797/sounds/164220/) | deleted_user_2104797 | CC0 1.0 | Pry_Snap, Drop_Metal |
-| [Crack of branch 3.wav](https://freesound.org/people/deleted_user_2104797/sounds/164472/) | deleted_user_2104797 | CC0 1.0 | Tree_Crack, Tree_Crash, Tree_Land, Tree_Limb, Wood_Split |
-| [Creak_floorboard 01.wav](https://freesound.org/people/deleted_user_2104797/sounds/164494/) | deleted_user_2104797 | CC0 1.0 | Ruin_Creak |
-| [Door open and close.wav](https://freesound.org/people/deleted_user_2104797/sounds/164524/) | deleted_user_2104797 | CC0 1.0 | Wardrobe_Close |
-| [Door impact 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/164566/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood, Door_Kick_Wood |
-| [Door impact 8.wav](https://freesound.org/people/deleted_user_2104797/sounds/164567/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood |
-| [Door impact 7.wav](https://freesound.org/people/deleted_user_2104797/sounds/164568/) | deleted_user_2104797 | CC0 1.0 | Door_Kick_Wood |
-| [Door impact 6.wav](https://freesound.org/people/deleted_user_2104797/sounds/164569/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood |
-| [Door impact 9.wav](https://freesound.org/people/deleted_user_2104797/sounds/164571/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood |
-| [Thump 2.wav](https://freesound.org/people/deleted_user_2104797/sounds/164584/) | deleted_user_2104797 | CC0 1.0 | Drop_Heavy |
-| [Thump 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/164585/) | deleted_user_2104797 | CC0 1.0 | Drop_Heavy |
-| [Lock rattle 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/164649/) | deleted_user_2104797 | CC0 1.0 | Pick_Click, Padlock_Open, Padlock_Close |
-| [Door_slam_2.wav](https://freesound.org/people/deleted_user_2104797/sounds/164663/) | deleted_user_2104797 | CC0 1.0 | Door_Wood_Slam |
-| [stonecrushing](https://freesound.org/people/rucisko/sounds/164747/) | rucisko | CC0 1.0 | Stone_Crumble, Stone_Split, City_Rubble |
-| [Slap_003.wav](https://freesound.org/people/jamesabels/sounds/166971/) | jamesabels | CC0 1.0 | Hit_Body_Blunt |
+| [garbage bag](https://freesound.org/people/dianser72/sounds/152983/) | dianser72 | CC0 1.0 | Amb_Ruin_Loop |
+| [Glass Breaking_1-2.aif](https://freesound.org/people/lucaslara/sounds/154466/) | lucaslara | CC0 1.0 | Glass_Step |
+| [Lock rattle 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/164649/) | deleted_user_2104797 | CC0 1.0 | Padlock_Close |
 | [surprise_gasps.wav](https://freesound.org/people/esperar/sounds/171942/) | esperar | CC0 1.0 | Voice_Male_Startle |
-| [008.wav](https://freesound.org/people/gevaroy/sounds/173580/) | gevaroy | CC0 1.0 | Glass_Break_Big |
-| [023.wav](https://freesound.org/people/gevaroy/sounds/173595/) | gevaroy | CC0 1.0 | Glass_Break_Big |
-| [012.wav](https://freesound.org/people/gevaroy/sounds/173604/) | gevaroy | CC0 1.0 | Glass_Break_Big |
-| [011.wav](https://freesound.org/people/gevaroy/sounds/173605/) | gevaroy | CC0 1.0 | Glass_Break_Big |
-| [010.wav](https://freesound.org/people/gevaroy/sounds/173606/) | gevaroy | CC0 1.0 | Glass_Break_Big |
-| [plasticsack.wav](https://freesound.org/people/j1987/sounds/178846/) | j1987 | CC0 1.0 | Rummage_Plastic, Rummage, Pick_Plastic |
+| [plasticsack.wav](https://freesound.org/people/j1987/sounds/178846/) | j1987 | CC0 1.0 | Rummage |
 | [Shocked gasp.wav](https://freesound.org/people/GentlemanWalrus/sounds/180005/) | GentlemanWalrus | CC0 1.0 | Voice_Male_Startle |
-| [Rummaging through Luggage](https://freesound.org/people/DapperDaniel/sounds/180686/) | DapperDaniel | CC0 1.0 | Rummage_Cloth, Rummage |
-| [opening_door_using_keys.wav](https://freesound.org/people/l4red0/sounds/181160/) | l4red0 | CC0 1.0 | Key_Insert |
-| [gen_off.wav](https://freesound.org/people/simplen00b/sounds/182328/) | simplen00b | CC0 1.0 | Generator_Stop |
-| [Wood Crack 5](https://freesound.org/people/utsuru/sounds/183450/) | utsuru | CC0 1.0 | Tree_Crack, Tree_Fall, Tree_Crash, Tree_Land, Plank_Pry, Plank_Break, Furniture_Break, Door_Give_Wood, Plank_Fall |
-| [Wood Crack 4](https://freesound.org/people/utsuru/sounds/183451/) | utsuru | CC0 1.0 | Door_Break_Wood, Tree_Crack, Tree_Crash, Plank_Break, Furniture_Break, Door_Give_Wood |
-| [Wood Crack 1](https://freesound.org/people/utsuru/sounds/183453/) | utsuru | CC0 1.0 | Pry_Snap, Bullet_Wood, Tree_Crack, Tree_Crash, Tree_Land, Tree_Limb, Log_Split, Plank_Break, Furniture_Break, Door_Give_Wood |
-| [Emptying the Bath Gurgle](https://freesound.org/people/swiftoid/sounds/184304/) | swiftoid | CC0 1.0 | Water_Drain_Loop, Water_Drain_End |
+| [Rummaging through Luggage](https://freesound.org/people/DapperDaniel/sounds/180686/) | DapperDaniel | CC0 1.0 | Rummage |
+| [Wood Crack 5](https://freesound.org/people/utsuru/sounds/183450/) | utsuru | CC0 1.0 | Tree_Fall |
 | [Yo YO yo yO](https://freesound.org/people/unfa/sounds/184432/) | unfa | CC0 1.0 | Voice_Male_Warn, Voice_Female_Warn |
-| [BodyFall.wav](https://freesound.org/people/000600/sounds/187136/) | 000600 | CC0 1.0 | Drop_Cloth, Hit_Cloth, Hit_Body_Blunt, Hit_Body_Cut, Pistol_Holster, Bullet_Body, Body_Fall |
-| [Wooden chair, slide scrape on wood floor.wav](https://freesound.org/people/SpliceSound/sounds/188204/) | SpliceSound | CC0 1.0 | Drag_Wood_Loop, Drag_Metal_Loop, Barricade_Jolt |
-| [Key Locking and Unlocking Door](https://freesound.org/people/qubodup/sounds/192057/) | qubodup | CC0 1.0 | Keypad_Motor, Key_Turn |
 | [autoslidingdoors01.aiff](https://freesound.org/people/klangfabrik/sounds/195905/) | klangfabrik | CC0 1.0 | Door_Auto_Open, Door_Auto_Close |
 | [autoslidingdoors02.aiff](https://freesound.org/people/klangfabrik/sounds/195906/) | klangfabrik | CC0 1.0 | Door_Auto_Open, Door_Auto_Close |
-| [barking across street.wav](https://freesound.org/people/Yuval/sounds/196127/) | Yuval | CC0 1.0 | Far_Dog |
-| [phonedrop.mp3](https://freesound.org/people/Gear-Richie/sounds/197472/) | Gear-Richie | CC0 1.0 | Drop_Plastic |
-| [footsteps staircase carpet](https://freesound.org/people/Yuval/sounds/205749/) | Yuval | CC0 1.0 | Foot_Carpet_Walk, Foot_Carpet_Run |
-| [pigeon_take_off](https://freesound.org/people/sinewave1kHz/sounds/207387/) | sinewave1kHz | CC0 1.0 | City_Wings |
-| [Thump.wav](https://freesound.org/people/Macif/sounds/207824/) | Macif | CC0 1.0 | Drop_Paper |
-| [dogsiren.wav](https://freesound.org/people/luckylittleraven/sounds/208651/) | luckylittleraven | CC0 1.0 | Far_Howl |
-| [20131120_locker_ZoomH1XY.wav](https://freesound.org/people/Soundscape_Leuphana/sounds/208766/) | Soundscape_Leuphana | CC0 1.0 | Mailbox_Close |
 | [Scream, female x2](https://freesound.org/people/peridactyloptrix/sounds/208893/) | peridactyloptrix | CC0 1.0 | Voice_Female_Scream |
-| [Fruit Impact 1](https://freesound.org/people/OwlStorm/sounds/209012/) | OwlStorm | CC0 1.0 | Hit_Dirt |
-| [fridge door.wav](https://freesound.org/people/jackjames_tomknevitt/sounds/209533/) | jackjames_tomknevitt | CC0 1.0 | Fridge_Open, Fridge_Close, Cooler_Close |
-| [20131203_Closing Locker _ZoomH2nXY.wav](https://freesound.org/people/Soundscape_Leuphana/sounds/209656/) | Soundscape_Leuphana | CC0 1.0 | Door_Alu_Open, Mailbox_Close |
-| [Metal Boom](https://freesound.org/people/Johnnyfarmer/sounds/209772/) | Johnnyfarmer | CC0 1.0 | Door_Break_Steel, Door_Kick_Steel, Door_Hit_Steel, Door_Give_Steel, Far_Metal |
-| [foley_knocking.wav](https://freesound.org/people/Sclolex/sounds/210535/) | Sclolex | CC0 1.0 | Door_Glass_Open, Door_Knock_Glass |
-| [foley_hardKnocking.wav](https://freesound.org/people/Sclolex/sounds/210536/) | Sclolex | CC0 1.0 | Door_Glass_Close, Door_Glass_Slam, Door_Knock_Glass, Hit_Glass, Door_Kick_Glass |
-| [PageRustle](https://freesound.org/people/Tomoyo%20Ichijouji/sounds/211246/) | Tomoyo Ichijouji | CC0 1.0 | Ui_Open, Ui_Close |
-| [fridge, open, close.wav](https://freesound.org/people/monotraum/sounds/212956/) | monotraum | CC0 1.0 | Fridge_Close |
-| [ToiletCupboardDoor.wav](https://freesound.org/people/chewiesmissus/sounds/213399/) | chewiesmissus | CC0 1.0 | Cabinet_Open |
 | [cheapCabinetDoor.wav](https://freesound.org/people/kikuchiyo/sounds/214194/) | kikuchiyo | CC0 1.0 | Cabinet_Close |
-| [The Big Squeak (13) So Week B](https://freesound.org/people/Fantozzi/sounds/214885/) | Fantozzi | CC0 1.0 | Pry_Creak, Ruin_Groan |
-| [CardboardBoxes_04.wav](https://freesound.org/people/TheWAVLab/sounds/215472/) | TheWAVLab | CC0 1.0 | Pick_Heavy, Drop_Heavy |
-| [CardboardBoxes_03.wav](https://freesound.org/people/TheWAVLab/sounds/215473/) | TheWAVLab | CC0 1.0 | Drop_Paper, Pick_Heavy, Drop_Heavy |
-| [somerset fire 2](https://freesound.org/people/mauxuam/sounds/216829/) | mauxuam | CC0 1.0 | Fire_Loop |
-| [Tapping Plastic1.wav](https://freesound.org/people/18hiltc/sounds/217390/) | 18hiltc | CC0 1.0 | Keypad_Cover, Keypad_Press, Pick_Plastic, Drop_Plastic, Bottle_Cap, Furniture_Hit, Barricade_Jolt |
 | [Woman, female, coughing, sniffing.wav](https://freesound.org/people/SpliceSound/sounds/218306/) | SpliceSound | CC0 1.0 | Voice_Female_Cough |
 | [human grunts 2](https://freesound.org/people/Halgrimm/sounds/218894/) | Halgrimm | CC0 1.0 | Voice_Male_Grunt |
 | [human grunts 3](https://freesound.org/people/Halgrimm/sounds/218895/) | Halgrimm | CC0 1.0 | Voice_Male_Grunt |
-| [Bath With Gurgle 02.wav](https://freesound.org/people/JarredGibb/sounds/219473/) | JarredGibb | CC0 1.0 | Water_Drain_End |
-| [Bath With Gurgle 01.wav](https://freesound.org/people/JarredGibb/sounds/219474/) | JarredGibb | CC0 1.0 | Water_Drain_End |
 | [oneshout.wav](https://freesound.org/people/Ellenskellington/sounds/220307/) | Ellenskellington | CC0 1.0 | Voice_Female_Scream |
 | [Man frightened yelling.wav](https://freesound.org/people/EricSueiro/sounds/220818/) | EricSueiro | CC0 1.0 | Voice_Male_Scream |
-| [pull-start-idleup.wav](https://freesound.org/people/gthall/sounds/222808/) | gthall | CC0 1.0 | Generator_Start, Generator_Loop, Generator_Stop |
-| [drain gurgle 02.aiff](https://freesound.org/people/Kneedless/sounds/222879/) | Kneedless | CC0 1.0 | Water_Cough |
-| [Duct Tape 3](https://freesound.org/people/_natiKatz/sounds/223373/) | _natiKatz | CC0 1.0 | Tape |
 | [surprised gasps.wav](https://freesound.org/people/Reitanna/sounds/232472/) | Reitanna | CC0 1.0 | Voice_Female_Startle |
-| [Key In Door.mp3](https://freesound.org/people/bmusic92/sounds/232918/) | bmusic92 | CC0 1.0 | Key_Insert |
 | [Close drawer](https://freesound.org/people/jankooiker/sounds/237936/) | jankooiker | CC0 1.0 | Drawer_Close |
 | [grunt2.wav](https://freesound.org/people/Reitanna/sounds/242622/) | Reitanna | CC0 1.0 | Voice_Female_Grunt |
 | [grunt.wav](https://freesound.org/people/Reitanna/sounds/242623/) | Reitanna | CC0 1.0 | Voice_Female_Grunt |
-| [click.wav](https://freesound.org/people/Reitanna/sounds/242866/) | Reitanna | CC0 1.0 | Flashlight_Click, Generator_Stop, Plug_In, Plug_Out |
 | [Bang/Explosion Metallic](https://freesound.org/people/Werra/sounds/244394/) | Werra | CC0 1.0 | Far_Explosion |
-| [Wing Flap (Flag Flapping) 4a](https://freesound.org/people/ani_music/sounds/244976/) | ani_music | CC0 1.0 | City_Flap |
-| [Wing Flap (Flag Flapping) 3a](https://freesound.org/people/ani_music/sounds/244977/) | ani_music | CC0 1.0 | City_Flap |
-| [Wing Flap (Flag Flapping) 2a](https://freesound.org/people/ani_music/sounds/244978/) | ani_music | CC0 1.0 | City_Flap |
-| [Wing Flap (Flag Flapping) 1a](https://freesound.org/people/ani_music/sounds/244979/) | ani_music | CC0 1.0 | City_Flap |
-| [floorboards creaking](https://freesound.org/people/stondi/sounds/248258/) | stondi | CC0 1.0 | Ruin_Creak |
-| [SplittingWood.wav](https://freesound.org/people/MHockett/sounds/249158/) | MHockett | CC0 1.0 | Wood_Split |
-| [Battlecry.wav](https://freesound.org/people/spookymodem/sounds/249807/) | spookymodem | CC0 1.0 | Voice_Male_Shout, Far_Voice |
+| [Battlecry.wav](https://freesound.org/people/spookymodem/sounds/249807/) | spookymodem | CC0 1.0 | Voice_Male_Shout |
 | [Corbeau 2.wav](https://freesound.org/people/trouxel/sounds/250094/) | trouxel | CC0 1.0 | City_Crow |
 | [Corbeau 1.wav](https://freesound.org/people/trouxel/sounds/250095/) | trouxel | CC0 1.0 | City_Crow |
-| [Tapping on Desk](https://freesound.org/people/Hephaestus/sounds/250139/) | Hephaestus | CC0 1.0 | Ui_Move, Ui_Drop, Ui_Open, Ui_Close, Ui_Error |
-| [Door pounding - increasing intensity](https://freesound.org/people/jhumbucker/sounds/250539/) | jhumbucker | CC0 1.0 | Door_Pound_Wood, Door_Kick_Wood, Door_Hit_Wood, Door_Give_Wood, Barricade_Jolt |
-| [Wine bottles clinking on a concrete floor](https://freesound.org/people/jmayoff/sounds/253337/) | jmayoff | CC0 1.0 | Drop_Glass |
-| [Beer bottles clinking inside a box](https://freesound.org/people/jmayoff/sounds/253338/) | jmayoff | CC0 1.0 | Cooler_Open, Cooler_Close |
 | [Male Grunts](https://freesound.org/people/Kodack/sounds/256603/) | Kodack | CC0 1.0 | Voice_Male_Hurt, Voice_Male_Grunt, Voice_Male_Death, Voice_Male_Startle, Voice_Male_Warn, Voice_Male_Shout, Voice_Male_Scream, Voice_Male_Flee, Voice_Male_Cough |
-| [Setting Pan Down.wav](https://freesound.org/people/Kane53126/sounds/257937/) | Kane53126 | CC0 1.0 | Drop_Metal |
-| [small metal object fall](https://freesound.org/people/nicktermer/sounds/259553/) | nicktermer | CC0 1.0 | Door_Break_Steel, Pick_Break, Door_Give_Steel |
-| [Glass Bottles rattle and chink](https://freesound.org/people/LampEight/sounds/259671/) | LampEight | CC0 1.0 | Cooler_Open, Cooler_Close |
-| [Wooden Door opening and closing with key](https://freesound.org/people/kd_jack/sounds/261465/) | kd_jack | CC0 1.0 | Key_Turn |
-| [Gym Lights Powering Up](https://freesound.org/people/OBXJohn/sounds/262510/) | OBXJohn | CC0 1.0 | Amb_Tube_Loop |
-| [freezer door opening and closing.wav](https://freesound.org/people/sethlind/sounds/265000/) | sethlind | CC0 1.0 | Fridge_Open, Cooler_Open, Cooler_Close |
-| [refrigerator door opening and closing.wav](https://freesound.org/people/sethlind/sounds/265024/) | sethlind | CC0 1.0 | Fridge_Open, Fridge_Close, Cooler_Close |
+| [small metal object fall](https://freesound.org/people/nicktermer/sounds/259553/) | nicktermer | CC0 1.0 | Pick_Break |
 | [Male breathing](https://freesound.org/people/Iwiploppenisse/sounds/268869/) | Iwiploppenisse | CC0 1.0 | Voice_Male_Death |
-| [carpet_11a_sneakers_walk.wav](https://freesound.org/people/sturmankin/sounds/271925/) | sturmankin | CC0 1.0 | Foot_Carpet_Walk, Foot_Carpet_Run |
-| [Thrown Object](https://freesound.org/people/Bexhillcollege/sounds/272065/) | Bexhillcollege | CC0 1.0 | Drop_Plastic |
-| [lino_11c_sneakers_run.wav](https://freesound.org/people/sturmankin/sounds/272547/) | sturmankin | CC0 1.0 | Foot_Lino_Walk, Foot_Lino_Run |
-| [lino_13c_sportshoes_run.wav](https://freesound.org/people/sturmankin/sounds/272549/) | sturmankin | CC0 1.0 | Foot_Lino_Walk |
-| [lino_10c_startassneakers_run.wav](https://freesound.org/people/sturmankin/sounds/272554/) | sturmankin | CC0 1.0 | Foot_Lino_Walk |
-| [paving_10c_startassneakers_run.wav](https://freesound.org/people/sturmankin/sounds/273113/) | sturmankin | CC0 1.0 | Foot_Stair |
-| [paving_11c_sneakers_run.wav](https://freesound.org/people/sturmankin/sounds/273115/) | sturmankin | CC0 1.0 | Foot_Tile_Run, Foot_Glass_Walk, Foot_Glass_Run |
-| [wood_10b_startassneakers_shuffle.wav](https://freesound.org/people/sturmankin/sounds/273384/) | sturmankin | CC0 1.0 | Foot_Stair |
-| [wood_11c_sneakers_run.wav](https://freesound.org/people/sturmankin/sounds/273406/) | sturmankin | CC0 1.0 | Foot_Wood_Run |
 | [Big door creak.wav](https://freesound.org/people/jemburyturner/sounds/273466/) | jemburyturner | CC0 1.0 | Tree_Creak |
 | [Male Yawn Yawning Stretch Stretching Lifting Grunt](https://freesound.org/people/benniknop/sounds/317845/) | benniknop | CC0 1.0 | Voice_Male_Death |
 | [pigeon.wav](https://freesound.org/people/squashy555/sounds/319512/) | squashy555 | CC0 1.0 | City_Pigeon |
-| [Bathtub Submerge.wav](https://freesound.org/people/Glitchedtones/sounds/322391/) | Glitchedtones | CC0 1.0 | Water_Slosh |
-| [Cabinet door](https://freesound.org/people/zehmx/sounds/322862/) | zehmx | CC0 1.0 | Door_Alu_Open, Door_Alu_Close, Door_Pound_Glass, Door_Kick_Glass |
-| [Shutting car hatchback door inside garage (2003 Subaru Forester)](https://freesound.org/people/jedspear/sounds/322923/) | jedspear | CC0 1.0 | Trunk_Close |
-| [Bell better mic  off axis2.wav](https://freesound.org/people/jameswrowles/sounds/323238/) | jameswrowles | CC0 1.0 | Far_Alarm |
-| [Door of flat close int block of flats.wav](https://freesound.org/people/deleted_user_2104797/sounds/324503/) | deleted_user_2104797 | CC0 1.0 | Door_Steel_Open, Door_Steel_Close, Door_Locked_Steel, Door_Pound_Steel, Door_Kick_Steel, Door_Hit_Steel |
-| [Door int close.wav](https://freesound.org/people/deleted_user_2104797/sounds/324504/) | deleted_user_2104797 | CC0 1.0 | Door_Steel_Close |
-| [Door open close int flat hard 2.wav](https://freesound.org/people/deleted_user_2104797/sounds/324508/) | deleted_user_2104797 | CC0 1.0 | Door_Steel_Open, Door_Steel_Slam, Door_Break_Steel, Door_Give_Steel |
-| [Door open close int flat hard 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/324509/) | deleted_user_2104797 | CC0 1.0 | Door_Steel_Open, Door_Steel_Slam |
 | [Wind_Heulen_Wind howling_2.mp3](https://freesound.org/people/Jeffreys2/sounds/327771/) | Jeffreys2 | CC0 1.0 | Ruin_Whistle |
-| [Door office slam 1.wav](https://freesound.org/people/deleted_user_2104797/sounds/330276/) | deleted_user_2104797 | CC0 1.0 | Door_Steel_Slam |
-| [big thud2.wav](https://freesound.org/people/Reitanna/sounds/332668/) | Reitanna | CC0 1.0 | Drop_Heavy |
-| [Eating Crisps](https://freesound.org/people/WasabiWielder/sounds/334209/) | WasabiWielder | CC0 1.0 | Eat_Crunch |
-| [Metal Shed Door Close 1](https://freesound.org/people/Yoyodaman234/sounds/334683/) | Yoyodaman234 | CC0 1.0 | Door_Alu_Close, Plug_In |
-| [bullet shells - single - consolidated.wav](https://freesound.org/people/Anthousai/sounds/337233/) | Anthousai | CC0 1.0 | Casing_Hard |
 | [werderchile_tired-breath.wav](https://freesound.org/people/WerderChile/sounds/339182/) | WerderChile | CC0 1.0 | Voice_Male_Death |
-| [Surround_Sound_Speaker_Turn_On.wav](https://freesound.org/people/mickyman5000/sounds/340084/) | mickyman5000 | CC0 1.0 | Keypad_Press, Flashlight_Click |
-| [Steel_On_Steel_Impacts_Many.wav](https://freesound.org/people/mickyman5000/sounds/340493/) | mickyman5000 | CC0 1.0 | Bullet_Metal, Ricochet |
-| [Steel_Sheet_Hitting.wav](https://freesound.org/people/mickyman5000/sounds/340494/) | mickyman5000 | CC0 1.0 | Door_Break_Steel, Hit_Steel, Bullet_Metal, Door_Hit_Steel |
-| [Metallic_Barrel_Hits_Various.wav](https://freesound.org/people/mickyman5000/sounds/340496/) | mickyman5000 | CC0 1.0 | Hit_Metal |
-| [Metallic_Chain_Dropping_Onto_Wood.wav](https://freesound.org/people/mickyman5000/sounds/340534/) | mickyman5000 | CC0 1.0 | Door_Break_Steel |
-| [Metallic_Tapping.wav](https://freesound.org/people/mickyman5000/sounds/340564/) | mickyman5000 | CC0 1.0 | Hit_Metal |
-| [Hollow_Thuds_Many.wav](https://freesound.org/people/mickyman5000/sounds/340567/) | mickyman5000 | CC0 1.0 | Hit_Plaster |
-| [Metallic_Rattle_Heavy_2.wav](https://freesound.org/people/mickyman5000/sounds/340574/) | mickyman5000 | CC0 1.0 | Door_Break_Steel, Door_Give_Steel |
-| [Repeated_Metal_Rattles.wav](https://freesound.org/people/mickyman5000/sounds/340576/) | mickyman5000 | CC0 1.0 | Hit_Steel |
-| [Steel_Disk_Bang_Multiple.wav](https://freesound.org/people/mickyman5000/sounds/340583/) | mickyman5000 | CC0 1.0 | Hit_Metal, Bullet_Metal |
-| [breaking glass](https://freesound.org/people/hifijohn/sounds/341070/) | hifijohn | CC0 1.0 | Glass_Break_Small |
-| [ACWaterDropping.wav](https://freesound.org/people/theatertech455/sounds/343168/) | theatertech455 | CC0 1.0 | Water_Drip |
 | [oh GAAAAAAAAAAAWD!!.wav](https://freesound.org/people/Reitanna/sounds/343872/) | Reitanna | CC0 1.0 | Voice_Female_Shout |
 | [breath HUUUAH.wav](https://freesound.org/people/Reitanna/sounds/343909/) | Reitanna | CC0 1.0 | Voice_Female_Shout |
-| [RAAAAAAAAAW!!!.wav](https://freesound.org/people/Reitanna/sounds/343955/) | Reitanna | CC0 1.0 | Voice_Female_Shout, Far_Voice |
+| [RAAAAAAAAAW!!!.wav](https://freesound.org/people/Reitanna/sounds/343955/) | Reitanna | CC0 1.0 | Voice_Female_Shout |
 | [YEAOH!.wav](https://freesound.org/people/Reitanna/sounds/343957/) | Reitanna | CC0 1.0 | Voice_Female_Warn |
 | [cracky ah.wav](https://freesound.org/people/Reitanna/sounds/344028/) | Reitanna | CC0 1.0 | Voice_Female_Shout |
-| [Opening_Car_Trunk.wav](https://freesound.org/people/vcspran/sounds/344602/) | vcspran | CC0 1.0 | Trunk_Open, Mailbox_Open |
-| [Cottage Door Handles - Assorted Opening, Rattling and Closing](https://freesound.org/people/EpicWizard/sounds/345312/) | EpicWizard | CC0 1.0 | Door_Locked_Steel, Door_Locked_Wood, Door_Pound_Steel, Door_Kick_Steel, Door_Kick_Glass, Door_Hit_Steel, Door_Hit_Wood, Door_Give_Steel |
-| [Body fall_04.wav](https://freesound.org/people/deleted_user_2104797/sounds/346692/) | deleted_user_2104797 | CC0 1.0 | Drop_Cloth, Hit_Cloth, Hit_Body_Blunt, Hit_Body_Cut, Pistol_Holster, Body_Fall |
-| [Body fall_02.wav](https://freesound.org/people/deleted_user_2104797/sounds/346694/) | deleted_user_2104797 | CC0 1.0 | Drop_Cloth, Hit_Body_Blunt, Hit_Body_Cut, Pistol_Holster, Body_Fall |
-| [Body fall_01.wav](https://freesound.org/people/deleted_user_2104797/sounds/346695/) | deleted_user_2104797 | CC0 1.0 | Drop_Paper, Hit_Cloth, Hit_Body_Blunt, Body_Fall |
-| [Open and close kitchen drawer.wav](https://freesound.org/people/ZoraGr/sounds/347788/) | ZoraGr | CC0 1.0 | Drawer_Open, Drawer_Close |
-| [Water Flowing Through Close Rapids 4](https://freesound.org/people/Yoyodaman234/sounds/349063/) | Yoyodaman234 | CC0 1.0 | Amb_Brook_Loop |
-| [Clatter wood_04.wav](https://freesound.org/people/deleted_user_2104797/sounds/349263/) | deleted_user_2104797 | CC0 1.0 | Log_Drop |
-| [Clatter wood_03.wav](https://freesound.org/people/deleted_user_2104797/sounds/349264/) | deleted_user_2104797 | CC0 1.0 | Wood_Split, Log_Drop |
-| [Clatter wood_02.wav](https://freesound.org/people/deleted_user_2104797/sounds/349265/) | deleted_user_2104797 | CC0 1.0 | Wood_Split, Wood_Drop, Plank_Place, Plank_Break, Plank_Fall |
-| [Clatter wood_01.wav](https://freesound.org/people/deleted_user_2104797/sounds/349266/) | deleted_user_2104797 | CC0 1.0 | Log_Drop |
-| [Clatter wood_08.wav](https://freesound.org/people/deleted_user_2104797/sounds/349267/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood, Log_Split, Wood_Drop, Plank_Break, Furniture_Break, Plank_Fall |
-| [Clatter wood_07.wav](https://freesound.org/people/deleted_user_2104797/sounds/349268/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood, Drop_Wood, Pick_Heavy, Wood_Drop, Plank_Place, Plank_Break, Furniture_Break, Plank_Fall |
-| [Clatter wood_06.wav](https://freesound.org/people/deleted_user_2104797/sounds/349269/) | deleted_user_2104797 | CC0 1.0 | Pick_Wood, Drop_Wood, Wood_Drop, Plank_Place, Plank_Pry, Plank_Fall |
-| [Clatter wood_05.wav](https://freesound.org/people/deleted_user_2104797/sounds/349270/) | deleted_user_2104797 | CC0 1.0 | Log_Drop |
-| [Clatter wood_10.wav](https://freesound.org/people/deleted_user_2104797/sounds/349271/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood, Wood_Drop, Plank_Break, Furniture_Break, Plank_Fall |
-| [Clatter wood_09.wav](https://freesound.org/people/deleted_user_2104797/sounds/349272/) | deleted_user_2104797 | CC0 1.0 | Wood_Drop, Plank_Place, Plank_Fall |
-| [Clatter wood_11.wav](https://freesound.org/people/deleted_user_2104797/sounds/349273/) | deleted_user_2104797 | CC0 1.0 | Door_Break_Wood, Wood_Drop, Furniture_Break, Plank_Fall |
-| [Knocking_03.wav](https://freesound.org/people/deleted_user_2104797/sounds/349285/) | deleted_user_2104797 | CC0 1.0 | Door_Knock_Wood |
-| [Knocking_01.wav](https://freesound.org/people/deleted_user_2104797/sounds/349287/) | deleted_user_2104797 | CC0 1.0 | Door_Knock_Wood |
-| [Knocking_20.wav](https://freesound.org/people/deleted_user_2104797/sounds/349309/) | deleted_user_2104797 | CC0 1.0 | Door_Pound_Wood |
-| [Faucet Turned on and off](https://freesound.org/people/josepharaoh99/sounds/352714/) | josepharaoh99 | CC0 1.0 | Water_Tap_Loop |
-| [Analog Stopwatch Winding](https://freesound.org/people/Kinoton/sounds/353108/) | Kinoton | CC0 1.0 | Plug_In, Plug_Out, Screw_Turn |
-| [Boiling Water, Bubble, Saucepan](https://freesound.org/people/Kinoton/sounds/353111/) | Kinoton | CC0 1.0 | Water_Boil_Loop |
-| [Seven branches are breaking (short), close up, H6.wav](https://freesound.org/people/Bini_trns/sounds/354095/) | Bini_trns | CC0 1.0 | Tree_Crack, Tree_Fall, Tree_Crash, Tree_Land, Branch_Snap, Tree_Limb |
-| [rip of a rotten bough, close up, H6.wav](https://freesound.org/people/Bini_trns/sounds/354097/) | Bini_trns | CC0 1.0 | Pry_Creak, Axe_Wood, Plank_Pry, Door_Hit_Wood, Plank_Fall |
-| [splitting an old tree trunk, close up, one single crack, H6.wav](https://freesound.org/people/Bini_trns/sounds/354104/) | Bini_trns | CC0 1.0 | Pry_Creak |
-| [Water_creek_fast_SilverFalls_May2016.aiff](https://freesound.org/people/marcuspun/sounds/361309/) | marcuspun | CC0 1.0 | Amb_Weir_Loop |
-| [Wooden_Drawer_open_close_1 (of 2)](https://freesound.org/people/Rudmer_Rotteveel/sounds/364106/) | Rudmer_Rotteveel | CC0 1.0 | Drawer_Open, Drawer_Close |
-| [Rattling door](https://freesound.org/people/alegemaate/sounds/364682/) | alegemaate | CC0 1.0 | Door_Locked_Wood, Door_Pound_Wood, Door_Kick_Wood, Door_Give_Wood |
-| [Sliding doors](https://freesound.org/people/Magnesus/sounds/368084/) | Magnesus | CC0 1.0 | Door_Slide_Open, Door_Slide_Close |
-| [VSH-04-fist-thump-concrete wall-short.wav](https://freesound.org/people/newagesoup/sounds/369073/) | newagesoup | CC0 1.0 | Hit_Concrete, Bullet_Concrete |
-| [VSH-06-fist-slam-concrete wall-dry.wav](https://freesound.org/people/newagesoup/sounds/369079/) | newagesoup | CC0 1.0 | Hit_Concrete, Bullet_Concrete |
-| [VSH-48-plastic-crack-bright-slam-short.wav](https://freesound.org/people/newagesoup/sounds/369092/) | newagesoup | CC0 1.0 | Drop_Plastic |
-| [VSH-14-fist-slam-concrete wall-short.wav](https://freesound.org/people/newagesoup/sounds/369109/) | newagesoup | CC0 1.0 | Hit_Concrete, Bullet_Concrete |
-| [VSH-13-fist-thump-metal pipe-short.wav](https://freesound.org/people/newagesoup/sounds/369110/) | newagesoup | CC0 1.0 | Hit_Steel |
-| [Stone dropping to ground_northern87](https://freesound.org/people/northern87/sounds/369981/) | northern87 | CC0 1.0 | Door_Break_Steel, Hit_Concrete, Hit_Plaster, Bullet_Concrete, Pickaxe_Stone, Stone_Crack, Stone_Crumble, Stone_Split, Door_Give_Steel, City_Rubble, Ruin_Dust |
-| [door_rattle_04.mp3](https://freesound.org/people/smokevhstapes/sounds/370732/) | smokevhstapes | CC0 1.0 | Door_Locked_Wood |
-| [Footsteps on tile.wav](https://freesound.org/people/theshuggie/sounds/371015/) | theshuggie | CC0 1.0 | Foot_Tile_Walk |
-| [Footsteps on carpet.wav](https://freesound.org/people/theshuggie/sounds/371017/) | theshuggie | CC0 1.0 | Foot_Carpet_Run |
-| [Tapping on touchscreen.wav](https://freesound.org/people/theshuggie/sounds/371027/) | theshuggie | CC0 1.0 | Keypad_Press |
-| [B7_drawer.mp3](https://freesound.org/people/Iamgiorgio/sounds/371300/) | Iamgiorgio | CC0 1.0 | Drawer_Open, Drawer_Close |
-| [fire alarm beeping in the morning](https://freesound.org/people/PostYourOwnBalls/sounds/372087/) | PostYourOwnBalls | CC0 1.0 | Ruin_Beep |
-| [Sliding glass door open and close, big & smooth](https://freesound.org/people/goblinjack/sounds/376407/) | goblinjack | CC0 1.0 | Door_Glass_Open, Door_Slide_Open, Door_Slide_Close |
-| [pressing plastic bottle.wav](https://freesound.org/people/13GPanska_Langerova_Lucie/sounds/378295/) | 13GPanska_Langerova_Lucie | CC0 1.0 | Rummage_Plastic, Rummage |
-| [destruction_chopping wood.wav](https://freesound.org/people/13GPanska_Langerova_Lucie/sounds/378296/) | 13GPanska_Langerova_Lucie | CC0 1.0 | Wood_Split |
-| [pouring bucket](https://freesound.org/people/13F_Panska_Koprivikova_Klara/sounds/378317/) | 13F_Panska_Koprivikova_Klara | CC0 1.0 | Water_Dump |
-| [20170101 Slide Glass Door 01](https://freesound.org/people/kijjaz/sounds/378865/) | kijjaz | CC0 1.0 | Door_Slide_Close |
-| [Shelling_walnut.wav](https://freesound.org/people/13FPanska_Cerny_Jan/sounds/379010/) | 13FPanska_Cerny_Jan | CC0 1.0 | Wood_Shave |
+| [Open and close kitchen drawer.wav](https://freesound.org/people/ZoraGr/sounds/347788/) | ZoraGr | CC0 1.0 | Drawer_Close |
+| [Seven branches are breaking (short), close up, H6.wav](https://freesound.org/people/Bini_trns/sounds/354095/) | Bini_trns | CC0 1.0 | Tree_Fall |
+| [Wooden_Drawer_open_close_1 (of 2)](https://freesound.org/people/Rudmer_Rotteveel/sounds/364106/) | Rudmer_Rotteveel | CC0 1.0 | Drawer_Close |
+| [Sliding doors](https://freesound.org/people/Magnesus/sounds/368084/) | Magnesus | CC0 1.0 | Door_Slide_Open |
+| [B7_drawer.mp3](https://freesound.org/people/Iamgiorgio/sounds/371300/) | Iamgiorgio | CC0 1.0 | Drawer_Close |
+| [Sliding glass door open and close, big & smooth](https://freesound.org/people/goblinjack/sounds/376407/) | goblinjack | CC0 1.0 | Door_Slide_Open |
+| [pressing plastic bottle.wav](https://freesound.org/people/13GPanska_Langerova_Lucie/sounds/378295/) | 13GPanska_Langerova_Lucie | CC0 1.0 | Rummage |
 | [Man Coughing Sick Cough](https://freesound.org/people/deleted_user_7146007/sounds/383781/) | deleted_user_7146007 | CC0 1.0 | Voice_Male_Cough |
 | [Man Coughing Into Hands Sick Cough](https://freesound.org/people/deleted_user_7146007/sounds/383782/) | deleted_user_7146007 | CC0 1.0 | Voice_Male_Cough |
 | [Man Coughing Cough](https://freesound.org/people/deleted_user_7146007/sounds/383783/) | deleted_user_7146007 | CC0 1.0 | Voice_Male_Cough |
 | [Opening Old Garage Door](https://freesound.org/people/deleted_user_7146007/sounds/383828/) | deleted_user_7146007 | CC0 1.0 | Shutter_Open |
-| [Rabbit Thump on Soil](https://freesound.org/people/kessir/sounds/386007/) | kessir | CC0 1.0 | Hit_Dirt, Casing_Soft, Bullet_Dirt, Bullet_Body |
-| [Ratchet - Vlc - Tighten 4](https://freesound.org/people/ldezem/sounds/386202/) | ldezem | CC0 1.0 | Pick_Click |
-| [Ratchet - Vlc - Tighten 1](https://freesound.org/people/ldezem/sounds/386203/) | ldezem | CC0 1.0 | Pick_Click |
-| [Ratchet - Stahlwille - Tighten 4](https://freesound.org/people/ldezem/sounds/386205/) | ldezem | CC0 1.0 | Pick_Click, Pick_Break |
-| [Steel - Angle iron drop small](https://freesound.org/people/ldezem/sounds/386214/) | ldezem | CC0 1.0 | Pry_Snap, Drop_Metal |
-| [Steel - Angle iron drop big](https://freesound.org/people/ldezem/sounds/386215/) | ldezem | CC0 1.0 | Drop_Metal |
-| [Steel - Combination drop short](https://freesound.org/people/ldezem/sounds/386218/) | ldezem | CC0 1.0 | Pry_Snap |
-| [Steel - Drop to forge](https://freesound.org/people/ldezem/sounds/386219/) | ldezem | CC0 1.0 | Drop_Metal |
-| [Wood - Chopping 4](https://freesound.org/people/ldezem/sounds/386222/) | ldezem | CC0 1.0 | Hit_Wood, Log_Split, Furniture_Hit, Door_Hit_Wood |
-| [Wood - Chopping 1](https://freesound.org/people/ldezem/sounds/386223/) | ldezem | CC0 1.0 | Bullet_Wood, Wood_Split |
-| [Wood - Chopping 1 snappy](https://freesound.org/people/ldezem/sounds/386224/) | ldezem | CC0 1.0 | Hit_Wood, Bullet_Wood, Log_Split, Furniture_Hit |
-| [Wood - Steel on Wood 1](https://freesound.org/people/ldezem/sounds/386226/) | ldezem | CC0 1.0 | Hit_Wood, Hammer_Nail, Furniture_Hit, Door_Hit_Wood |
-| [Water + plastic bottle, sloshing 2](https://freesound.org/people/giddster/sounds/386433/) | giddster | CC0 1.0 | Pick_Plastic, Drink |
-| [Water + plastic bottle, sloshing 1](https://freesound.org/people/giddster/sounds/386434/) | giddster | CC0 1.0 | Drop_Plastic, Drink |
-| [Water + platsic bottle, sloshing 4](https://freesound.org/people/giddster/sounds/386435/) | giddster | CC0 1.0 | Pick_Plastic, Drop_Plastic, Drink |
-| [Door (cabinet) opening and closing](https://freesound.org/people/giddster/sounds/386445/) | giddster | CC0 1.0 | Cabinet_Open, Cabinet_Close, Wardrobe_Open, Wardrobe_Close |
-| [Zip Unzip.wav](https://freesound.org/people/bbrocer/sounds/388477/) | bbrocer | CC0 1.0 | Zip |
-| [Zip Unzip bigger bag.wav](https://freesound.org/people/bbrocer/sounds/388478/) | bbrocer | CC0 1.0 | Zip, Bag_Open |
-| [caja1.wav](https://freesound.org/people/suzenako/sounds/388558/) | suzenako | CC0 1.0 | Pick_Heavy |
-| [Bathtub_Wave_2.wav](https://freesound.org/people/SilentStrikeZ/sounds/389620/) | SilentStrikeZ | CC0 1.0 | Water_Slosh |
-| [Bathtub_Wave_1.wav](https://freesound.org/people/SilentStrikeZ/sounds/389621/) | SilentStrikeZ | CC0 1.0 | Water_Slosh |
-| [Bathtub_LongWaves_1.wav](https://freesound.org/people/SilentStrikeZ/sounds/389622/) | SilentStrikeZ | CC0 1.0 | Water_Spill_Loop, Water_Slosh |
-| [Eating; chewy; close.wav](https://freesound.org/people/TylerAM/sounds/389654/) | TylerAM | CC0 1.0 | Eat_Soft |
-| [Closet Door Shut.wav](https://freesound.org/people/Shamewap/sounds/389674/) | Shamewap | CC0 1.0 | Wardrobe_Close |
-| [Tiny Hammer on Stone.wav](https://freesound.org/people/Shamewap/sounds/389692/) | Shamewap | CC0 1.0 | Pick_Stone, Drop_Stone, Hit_Concrete, Hit_Stone, Bullet_Concrete |
-| [Sink Dripping; Near.wav](https://freesound.org/people/Shamewap/sounds/389693/) | Shamewap | CC0 1.0 | Amb_Drip_Loop |
-| [Plastic Bottle Scrunch 170427_1460.wav](https://freesound.org/people/megashroom/sounds/390171/) | megashroom | CC0 1.0 | Bottle_Cap |
-| [Plastic Bottle Scrunch 170427_1461.wav](https://freesound.org/people/megashroom/sounds/390175/) | megashroom | CC0 1.0 | Bottle_Cap |
-| [RockScrape03.wav](https://freesound.org/people/nickyg11p/sounds/390858/) | nickyg11p | CC0 1.0 | Pick_Stone |
-| [Candy bag crinkle.wav](https://freesound.org/people/Voicebox/sounds/391128/) | Voicebox | CC0 1.0 | Rummage_Plastic, Pick_Plastic |
-| [Gallon Bottle Pouring into Sink 170504_1506.wav](https://freesound.org/people/megashroom/sounds/391489/) | megashroom | CC0 1.0 | Pour_Fuel |
-| [Plastic Bottle Scrunch 170504_1502.wav](https://freesound.org/people/megashroom/sounds/391500/) | megashroom | CC0 1.0 | Bottle_Cap |
-| [METAL SFX & FOLEY, Metal scrapes on sand paper .wav](https://freesound.org/people/Alexbuk/sounds/391752/) | Alexbuk | CC0 1.0 | Bolt_Slide |
+| [Ratchet - Stahlwille - Tighten 4](https://freesound.org/people/ldezem/sounds/386205/) | ldezem | CC0 1.0 | Pick_Break |
+| [Door (cabinet) opening and closing](https://freesound.org/people/giddster/sounds/386445/) | giddster | CC0 1.0 | Cabinet_Close |
 | [METAL SFX & FOLEY, Fast light metal scrapes on sand paper.wav](https://freesound.org/people/Alexbuk/sounds/391767/) | Alexbuk | CC0 1.0 | Pick_Scrape |
 | [METAL SFX & FOLEY, Long light Screeching metal scrapes on stone.wav](https://freesound.org/people/Alexbuk/sounds/392055/) | Alexbuk | CC0 1.0 | Pick_Scrape |
-| [ChewingGum.wav](https://freesound.org/people/vsipereck/sounds/392154/) | vsipereck | CC0 1.0 | Eat_Soft |
-| [golpealvidrio](https://freesound.org/people/lucho0880/sounds/392782/) | lucho0880 | CC0 1.0 | Door_Glass_Close, Door_Glass_Slam, Cooler_Open, Cooler_Close, Hit_Glass, Door_Kick_Glass |
-| [Bubble, murmur of small stream in Sweden, Spring (01)](https://freesound.org/people/dankri2/sounds/394304/) | dankri2 | CC0 1.0 | Amb_Brook_Loop |
-| [Scary old rusty gate squeaking](https://freesound.org/people/ihitokage/sounds/394673/) | ihitokage | CC0 1.0 | City_Sign |
-| [ClothingEquip.mp3](https://freesound.org/people/SoundEffEcks/sounds/396429/) | SoundEffEcks | CC0 1.0 | Rummage_Cloth, Rummage, Pick_Cloth, Wear_Cloth, Pistol_Draw, Pistol_Holster, Bandage, Splint |
-| [Knife scrape](https://freesound.org/people/Caitlin_100/sounds/398396/) | Caitlin_100 | CC0 1.0 | Wood_Shave |
-| [Tablets being shaken in a tub](https://freesound.org/people/Caitlin_100/sounds/398407/) | Caitlin_100 | CC0 1.0 | Pills |
-| [paper - crumple 02.wav](https://freesound.org/people/Anthousai/sounds/398897/) | Anthousai | CC0 1.0 | Rummage_Paper, Pick_Paper, Drop_Paper |
-| [paper - crumple 01.wav](https://freesound.org/people/Anthousai/sounds/398898/) | Anthousai | CC0 1.0 | Rummage_Paper, Rummage, Pick_Paper, Drop_Paper |
-| [KitchenFaucetOnWashingOff.flac](https://freesound.org/people/bobgon55/sounds/398960/) | bobgon55 | CC0 1.0 | Water_Cough |
-| [soda - can - crunch 04.wav](https://freesound.org/people/Anthousai/sounds/398981/) | Anthousai | CC0 1.0 | Can_Open |
-| [soda - can - crunch 03.wav](https://freesound.org/people/Anthousai/sounds/398982/) | Anthousai | CC0 1.0 | Can_Open |
-| [soda - can - crunch 02.wav](https://freesound.org/people/Anthousai/sounds/398983/) | Anthousai | CC0 1.0 | Can_Open |
-| [soda - can - crunch 01.wav](https://freesound.org/people/Anthousai/sounds/398984/) | Anthousai | CC0 1.0 | Can_Open |
-| [soda - can - crunch 05.wav](https://freesound.org/people/Anthousai/sounds/398988/) | Anthousai | CC0 1.0 | Can_Open |
-| [Filling Bathtub with Water](https://freesound.org/people/WolffVisuals/sounds/399584/) | WolffVisuals | CC0 1.0 | Water_Fill_Loop |
+| [ClothingEquip.mp3](https://freesound.org/people/SoundEffEcks/sounds/396429/) | SoundEffEcks | CC0 1.0 | Rummage |
+| [paper - crumple 01.wav](https://freesound.org/people/Anthousai/sounds/398898/) | Anthousai | CC0 1.0 | Rummage |
 | [Male grunt.MP3](https://freesound.org/people/SoundsForHim/sounds/399626/) | SoundsForHim | CC0 1.0 | Voice_Male_Hurt, Voice_Male_Death |
-| [Wood panel small snap crack prise](https://freesound.org/people/LampEight/sounds/400653/) | LampEight | CC0 1.0 | Pry_Snap, Bullet_Wood, Axe_Wood, Axe_Chop, Axe_Branch, Axe_Stick, Tree_Crack, Wood_Split, Plank_Pry, Plank_Break, Door_Hit_Wood, Plank_Fall |
-| [metallic thumps.wav](https://freesound.org/people/eardeer/sounds/400866/) | eardeer | CC0 1.0 | Door_Break_Steel, Door_Kick_Steel, Door_Hit_Steel, Door_Give_Steel |
-| [Knocking Interior Room Door.wav](https://freesound.org/people/yitibit/sounds/402443/) | yitibit | CC0 1.0 | Door_Knock_Wood |
-| [Door closing.wav](https://freesound.org/people/cosmodust/sounds/402523/) | cosmodust | CC0 1.0 | Door_Wood_Close |
-| [Shutter_Open_Close.wav](https://freesound.org/people/LamaMakesMusic/sounds/403546/) | LamaMakesMusic | CC0 1.0 | Shutter_Open, Shutter_Close, Shutter_Hit, City_Shutter |
-| [Glass Clink.wav](https://freesound.org/people/Trainscough5407/sounds/404477/) | Trainscough5407 | CC0 1.0 | Pick_Glass, Bullet_Glass |
-| [WoodType_1_Footstep_Sneakers.wav](https://freesound.org/people/monte32/sounds/405114/) | monte32 | CC0 1.0 | Foot_Wood_Walk |
-| [Paper Crumble.wav](https://freesound.org/people/tbsounddesigns/sounds/405320/) | tbsounddesigns | CC0 1.0 | Rummage_Paper, Pick_Paper, Drop_Paper |
-| [found matress hit.wav](https://freesound.org/people/apinasaundi/sounds/405705/) | apinasaundi | CC0 1.0 | Drop_Heavy, Hit_Cloth, Hit_Body_Blunt |
-| [sizzle4-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405753/) | davidh4976 | CC0 1.0 | Fire_Hiss |
-| [sizzle3-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405754/) | davidh4976 | CC0 1.0 | Fire_Hiss |
-| [sizzle2-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405755/) | davidh4976 | CC0 1.0 | Fire_Hiss |
-| [sizzle1-water-into-hot-pan.wav](https://freesound.org/people/davidh4976/sounds/405756/) | davidh4976 | CC0 1.0 | Fire_Hiss |
-| [door metal big heavy close kinda slam thud echo offmic.wav](https://freesound.org/people/kyles/sounds/406197/) | kyles | CC0 1.0 | Shutter_Hit, Far_Metal |
-| [hit - wooden 04.wav](https://freesound.org/people/Anthousai/sounds/406270/) | Anthousai | CC0 1.0 | Drop_Wood, Tree_Limb, Log_Drop, Log_Lift, Plank_Place, Plank_Pry, Furniture_Hit |
-| [hit - wooden 03.wav](https://freesound.org/people/Anthousai/sounds/406271/) | Anthousai | CC0 1.0 | Drop_Wood, Tree_Limb, Log_Drop, Log_Lift, Plank_Place, Plank_Pry, Plank_Fall |
-| [hit - wooden 02.wav](https://freesound.org/people/Anthousai/sounds/406272/) | Anthousai | CC0 1.0 | Drop_Wood, Tree_Limb |
-| [hit - wooden 01.wav](https://freesound.org/people/Anthousai/sounds/406273/) | Anthousai | CC0 1.0 | Drop_Wood, Hit_Wood, Tree_Limb, Log_Drop, Log_Lift, Plank_Place, Plank_Pry, Plank_Fall |
-| [hit - wooden 08.wav](https://freesound.org/people/Anthousai/sounds/406274/) | Anthousai | CC0 1.0 | Pick_Wood, Splint, Axe_Stick, Plank_Place |
-| [hit - wooden 07.wav](https://freesound.org/people/Anthousai/sounds/406275/) | Anthousai | CC0 1.0 | Pick_Wood, Drop_Wood, Splint, Log_Drop, Log_Lift, Plank_Place, Plank_Fall |
-| [hit - wooden 06.wav](https://freesound.org/people/Anthousai/sounds/406276/) | Anthousai | CC0 1.0 | Drop_Wood |
-| [hit - wooden 05.wav](https://freesound.org/people/Anthousai/sounds/406277/) | Anthousai | CC0 1.0 | Pick_Wood, Drop_Wood, Splint, Wood_Drop, Plank_Place, Plank_Fall |
-| [hit - wooden 09.wav](https://freesound.org/people/Anthousai/sounds/406278/) | Anthousai | CC0 1.0 | Pick_Wood, Drop_Wood, Splint |
-| [hit - wooden spoon - dropped onto counter 04.wav](https://freesound.org/people/Anthousai/sounds/406285/) | Anthousai | CC0 1.0 | Pick_Wood, Splint |
-| [Bathroom door slam open with handle_harder hit.wav](https://freesound.org/people/tlcolbe/sounds/406628/) | tlcolbe | CC0 1.0 | Door_Wood_Slam |
-| [Bathroom door slam open_medium hit.wav](https://freesound.org/people/tlcolbe/sounds/406632/) | tlcolbe | CC0 1.0 | Door_Wood_Slam |
-| [Blowing Out Candle_harsh.wav](https://freesound.org/people/tlcolbe/sounds/406643/) | tlcolbe | CC0 1.0 | Fire_Blow |
-| [Blowing Out Candle_bigger breath.wav](https://freesound.org/people/tlcolbe/sounds/406645/) | tlcolbe | CC0 1.0 | Fire_Blow |
-| [Blowing Out Candle_more airy.wav](https://freesound.org/people/tlcolbe/sounds/406648/) | tlcolbe | CC0 1.0 | Fire_Blow |
-| [Pill bottles open, pour out, close_quieter.wav](https://freesound.org/people/tlcolbe/sounds/406660/) | tlcolbe | CC0 1.0 | Pills |
-| [39.2.Crackling.wav](https://freesound.org/people/miguelab1998/sounds/408612/) | miguelab1998 | CC0 1.0 | Axe_Branch, Tree_Fall, Tree_Crash, Tree_Land, Tree_Limb, Log_Drop, Log_Lift |
-| [old drawer.wav](https://freesound.org/people/hmilleo/sounds/412549/) | hmilleo | CC0 1.0 | Drawer_Open |
-| [Banging on a door.MP3](https://freesound.org/people/SoundsForHim/sounds/412857/) | SoundsForHim | CC0 1.0 | Door_Pound_Steel |
-| [Opening/Closing drawer #2.MP3](https://freesound.org/people/SoundsForHim/sounds/413025/) | SoundsForHim | CC0 1.0 | Drawer_Open |
-| [Opening/Closing Drawer #1.MP3](https://freesound.org/people/SoundsForHim/sounds/413026/) | SoundsForHim | CC0 1.0 | Drawer_Open |
-| [Opening/closing sliding closet doors #2.MP3](https://freesound.org/people/SoundsForHim/sounds/413027/) | SoundsForHim | CC0 1.0 | Wardrobe_Close |
-| [Opening/closing sliding closet doors #1.MP3](https://freesound.org/people/SoundsForHim/sounds/413028/) | SoundsForHim | CC0 1.0 | Wardrobe_Open, Wardrobe_Close |
-| [Faucet 1](https://freesound.org/people/Timmeh515/sounds/413283/) | Timmeh515 | CC0 1.0 | Tap_Turn |
-| [Fist Hitting Hand](https://freesound.org/people/Timmeh515/sounds/413292/) | Timmeh515 | CC0 1.0 | Hit_Body_Blunt |
-| [Faucet 2](https://freesound.org/people/Timmeh515/sounds/413295/) | Timmeh515 | CC0 1.0 | Tap_Turn |
-| [Refrigerator Hum](https://freesound.org/people/p0lter/sounds/413566/) | p0lter | CC0 1.0 | Amb_Fridge_Loop |
-| [Scrape - palette knife](https://freesound.org/people/are_the/sounds/413720/) | are_the | CC0 1.0 | Wood_Shave |
-| [Click](https://freesound.org/people/michorvath/sounds/414763/) | michorvath | CC0 1.0 | Keypad_Cover, Keypad_Press, Pick_Plastic, Flashlight_Click, Generator_Stop, Plug_In, Plug_Out, Screw_Turn |
-| [metal bang.mp3](https://freesound.org/people/Link-Boy/sounds/414848/) | Link-Boy | CC0 1.0 | Door_Steel_Slam, Door_Break_Steel, Door_Kick_Steel, Door_Hit_Steel, Door_Give_Steel |
-| [Water splash, emptying a bucket 1](https://freesound.org/people/wormer2/sounds/415668/) | wormer2 | CC0 1.0 | Water_Dump |
-| [Empty Beer Bottles Clinking, Clanking.wav](https://freesound.org/people/Fugeni/sounds/416288/) | Fugeni | CC0 1.0 | Cooler_Open, Cooler_Close, Pick_Glass |
-| [Water splash, emptying a bucket 6](https://freesound.org/people/wormer2/sounds/417752/) | wormer2 | CC0 1.0 | Water_Dump |
-| [Spring loaded release](https://freesound.org/people/KieranKeegan/sounds/418229/) | KieranKeegan | CC0 1.0 | Keypad_Cover, Pick_Break |
-| [Fire_Wood_Crackle_Dry.WAV](https://freesound.org/people/29chaza/sounds/418274/) | 29chaza | CC0 1.0 | Fire_Loop |
-| [clean wet gulps.wav](https://freesound.org/people/Wizage/sounds/418853/) | Wizage | CC0 1.0 | Drink |
-| [Chopping wood.wav](https://freesound.org/people/14FPanskaSilovsky_Petr/sounds/419928/) | 14FPanskaSilovsky_Petr | CC0 1.0 | Axe_Chop, Axe_Stick, Wood_Split |
-| [01_hammering_the_nail.wav](https://freesound.org/people/14F_Panska_Dittrichova_Diana/sounds/420105/) | 14F_Panska_Dittrichova_Diana | CC0 1.0 | Hammer_Nail |
-| [Footstep_Metal_1.wav](https://freesound.org/people/GiocoSound/sounds/421134/) | GiocoSound | CC0 1.0 | Foot_Metal_Walk, Foot_Metal_Run |
-| [Jump_Metal_1.wav](https://freesound.org/people/GiocoSound/sounds/421141/) | GiocoSound | CC0 1.0 | Foot_Metal_Run |
-| [Footstep_Metal_Crouch_1.wav](https://freesound.org/people/GiocoSound/sounds/421147/) | GiocoSound | CC0 1.0 | Foot_Metal_Walk |
-| [Bathroom door shut inside.flac](https://freesound.org/people/vacuumfan7072/sounds/421477/) | vacuumfan7072 | CC0 1.0 | Door_Wood_Close |
-| [Back door slam.flac](https://freesound.org/people/vacuumfan7072/sounds/421478/) | vacuumfan7072 | CC0 1.0 | Door_Wood_Slam |
-| [Front door slam.flac](https://freesound.org/people/vacuumfan7072/sounds/421487/) | vacuumfan7072 | CC0 1.0 | Door_Wood_Slam |
-| [Swinging staff whoosh (strong) 01.wav](https://freesound.org/people/Nightflame/sounds/422506/) | Nightflame | CC0 1.0 | Swing_Heavy |
-| [Swinging staff whoosh (strong) 07.wav](https://freesound.org/people/Nightflame/sounds/422507/) | Nightflame | CC0 1.0 | Swing_Heavy |
-| [Swinging staff whoosh (strong) 06.wav](https://freesound.org/people/Nightflame/sounds/422511/) | Nightflame | CC0 1.0 | Swing_Heavy |
-| [Swinging staff whoosh (strong) 10.wav](https://freesound.org/people/Nightflame/sounds/422512/) | Nightflame | CC0 1.0 | Swing_Heavy |
-| [Swinging staff whoosh (strong) 04.wav](https://freesound.org/people/Nightflame/sounds/422513/) | Nightflame | CC0 1.0 | Swing_Heavy |
-| [SFX Event: Door Bang Two](https://freesound.org/people/trullilulli/sounds/422639/) | trullilulli | CC0 1.0 | Door_Knock_Steel |
+| [Wood panel small snap crack prise](https://freesound.org/people/LampEight/sounds/400653/) | LampEight | CC0 1.0 | Axe_Branch |
+| [Shutter_Open_Close.wav](https://freesound.org/people/LamaMakesMusic/sounds/403546/) | LamaMakesMusic | CC0 1.0 | Shutter_Open, Shutter_Close, Shutter_Hit |
+| [door metal big heavy close kinda slam thud echo offmic.wav](https://freesound.org/people/kyles/sounds/406197/) | kyles | CC0 1.0 | Shutter_Hit |
+| [39.2.Crackling.wav](https://freesound.org/people/miguelab1998/sounds/408612/) | miguelab1998 | CC0 1.0 | Axe_Branch, Tree_Fall |
+| [Spring loaded release](https://freesound.org/people/KieranKeegan/sounds/418229/) | KieranKeegan | CC0 1.0 | Pick_Break |
 | [WindWhistleReverb2.wav](https://freesound.org/people/ciaranm758/sounds/422863/) | ciaranm758 | CC0 1.0 | Ruin_Whistle, Amb_Ruin_Loop |
 | [WindWhistleReverb.wav](https://freesound.org/people/ciaranm758/sounds/422864/) | ciaranm758 | CC0 1.0 | Ruin_Whistle, Amb_Ruin_Loop |
 | [WindWhistle2.wav](https://freesound.org/people/ciaranm758/sounds/422865/) | ciaranm758 | CC0 1.0 | Ruin_Whistle, Amb_RuinNight_Loop |
 | [WindWhistle1.wav](https://freesound.org/people/ciaranm758/sounds/422866/) | ciaranm758 | CC0 1.0 | Ruin_Whistle, Amb_Ruin_Loop, Amb_RuinNight_Loop |
-| [pouring water 1.wav](https://freesound.org/people/swordofkings128/sounds/423488/) | swordofkings128 | CC0 1.0 | Pour_Water |
-| [Zipper.m4a](https://freesound.org/people/Margaridsg/sounds/425064/) | Margaridsg | CC0 1.0 | Zip, Bag_Open |
-| [Fridge Door Closing](https://freesound.org/people/pbharri/sounds/426363/) | pbharri | CC0 1.0 | Fridge_Close |
-| [Door close close distance.wav](https://freesound.org/people/MootMcnoodles/sounds/426585/) | MootMcnoodles | CC0 1.0 | Door_Steel_Close |
-| [Door close medium distance.wav](https://freesound.org/people/MootMcnoodles/sounds/426586/) | MootMcnoodles | CC0 1.0 | Door_Steel_Close |
 | [ISQUEIRO .wav](https://freesound.org/people/konum013/sounds/426797/) | konum013 | CC0 1.0 | Lighter |
-| [fridge open shut](https://freesound.org/people/dr19/sounds/427089/) | dr19 | CC0 1.0 | Fridge_Open, Fridge_Close |
-| [CABINET OPEN.wav](https://freesound.org/people/tmrobin1/sounds/427296/) | tmrobin1 | CC0 1.0 | Cabinet_Open, Wardrobe_Open |
 | [CABINET CLOSE.wav](https://freesound.org/people/tmrobin1/sounds/427297/) | tmrobin1 | CC0 1.0 | Cabinet_Close |
-| [DRAWER CLOSE.wav](https://freesound.org/people/tmrobin1/sounds/427300/) | tmrobin1 | CC0 1.0 | Keypad_Cover |
-| [DRAWER CLOSE 2.wav](https://freesound.org/people/tmrobin1/sounds/427301/) | tmrobin1 | CC0 1.0 | Keypad_Cover |
-| [Glass Tap](https://freesound.org/people/zembacraftworks/sounds/427389/) | zembacraftworks | CC0 1.0 | Pick_Glass, Drop_Glass, Ruin_Glass |
-| [Spring Loaded Metal Door Creak Open Close 02](https://freesound.org/people/leonelmail/sounds/429130/) | leonelmail | CC0 1.0 | Door_Creak, Ruin_Door |
-| [Crumpling Newspaper.aif](https://freesound.org/people/settings/sounds/429508/) | settings | CC0 1.0 | Rummage_Paper, Pick_Paper, Drop_Paper |
 | [18-Encendedor.wav](https://freesound.org/people/citeyo1/sounds/430523/) | citeyo1 | CC0 1.0 | Lighter |
-| [sound ziploc plastic bag open and close - homemade.wav](https://freesound.org/people/buzzatsea/sounds/431220/) | buzzatsea | CC0 1.0 | Rummage_Plastic |
-| [Distant shotgun 1.wav](https://freesound.org/people/moosegravy/sounds/431822/) | moosegravy | CC0 1.0 | Pistol_Far, Far_Gunfire |
+| [Distant shotgun 1.wav](https://freesound.org/people/moosegravy/sounds/431822/) | moosegravy | CC0 1.0 | Pistol_Far |
 | [Very distant shot2.wav](https://freesound.org/people/moosegravy/sounds/431827/) | moosegravy | CC0 1.0 | Pistol_Far |
 | [Very distant shot.wav](https://freesound.org/people/moosegravy/sounds/431828/) | moosegravy | CC0 1.0 | Pistol_Far |
-| [Car Trunk](https://freesound.org/people/jackthemurray/sounds/433591/) | jackthemurray | CC0 1.0 | Trunk_Open, Trunk_Close |
 | [Candle lighting.wav](https://freesound.org/people/mfearnley/sounds/434145/) | mfearnley | CC0 1.0 | Lighter |
-| [Rattling drawer box](https://freesound.org/people/draftcraft/sounds/434333/) | draftcraft | CC0 1.0 | Rummage_Metal |
 | [Scared Breathing 2.flac](https://freesound.org/people/TheCurlyOne/sounds/434548/) | TheCurlyOne | CC0 1.0 | Voice_Female_Flee |
+
+## ElevenLabs로 생성한 효과음 (386가지)
+
+2026년 12월에 ElevenLabs 효과음 생성(`eleven_text_to_sound_v3`, Creator 요금제)으로 만들었습니다. 받은 원본은 `SourceArt/Audio/_Raw/S_<이름>_rawNN.mp3`이고, 앞의 빈 시간을 자르고 크기를 맞춰 `SourceArt/Audio`에 넣었습니다. 생성 id는 `Tools/sounds_eleven.json`에 있습니다.
+
+사용 조건(2026-12-18자 [Creative Terms](https://elevenlabs.io/creative-terms) Exhibit 4와 [도움말](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)에서 확인):
+
+- 게임에 넣어 배포할 수 있습니다. "including by incorporating it into films, trailers, advertising, video, games, applications, and other productions". 상업적 이용은 "where your plan permits commercial use"이고, 유료 요금제는 상업 이용 허락을 포함합니다("All paid plans include a commercial license, provided you're not using Beta Services.").
+- 유료 요금제로 만든 것은 출처 표시를 요구하지 않습니다([효과음 안내](https://elevenlabs.io/sound-effects/game): "Our paid plans do not require attribution"). 도움말은 표시 의무가 계약에 따른다고 적습니다.
+- 소리 파일만 따로 팔거나 나눠 주거나, 효과음 묶음에 넣으면 안 됩니다("make Output available as isolated audio files or samples" 금지). 다른 것과 결합한 결과물 안에서만 씁니다. 원본 mp3와 `SourceArt/Audio`를 공개 저장소에 올리지 않습니다.
+- 유료 구독 중에 만든 것은 구독이 끝난 뒤에도 계속 쓸 수 있습니다("can be used commercially, and indefinitely").
+
+| 소리 | 보낸 글 | 조건 | 쓴 벌 |
+|---|---|---|---|
+| Shotgun_Shot | Single gunshot of a 12 gauge pump action shotgun fired right next to the listener, a huge deep wide boom that you feel in the chest, heavy low end, short gritty crack at the front. One shot only, outdoors, no echo tail. | 1.0초, 영향 0.5, 반복 끔 | 4 |
+| Shotgun_PumpBack | Pump action shotgun forend pulled back firmly, heavy metal and wood sliding, one solid clack. Close-up, dry recording, silent background. | 0.6초, 영향 0.5, 반복 끔 | 4 |
+| Revolver_Click | Revolver hammer falling on an empty chamber, one crisp metallic click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 4 |
+| Shotgun_Tail_Indoor | Reverberant tail of a single 12 gauge pump action shotgun shot inside a small concrete room, only the dense decaying echo without the first crack. | 1.5초, 영향 0.4, 반복 끔 | 4 |
+| Shotgun_Far | One 12 gauge pump action shotgun shot heard from very far away across a city, muffled and dull, with soft echoes. No other sounds. | 2.0초, 영향 0.5, 반복 끔 | 4 |
+| Revolver_Shot | Single gunshot of a .357 magnum revolver fired right next to the listener, a heavy barking blast with a short hiss from the cylinder gap and a brief metallic ring. One shot only, outdoors, no echo tail. | 1.0초, 영향 0.5, 반복 끔 | 4 |
+| Revolver_Tail_Indoor | Reverberant tail of a single .357 magnum revolver shot inside a small concrete room, only the dense decaying echo without the first crack. | 1.5초, 영향 0.4, 반복 끔 | 4 |
+| Revolver_Far | One .357 magnum revolver shot heard from very far away across a city, muffled and dull, with soft echoes. No other sounds. | 2.0초, 영향 0.5, 반복 끔 | 4 |
+| Rifle_Shot | Single gunshot of a high powered bolt action hunting rifle fired right next to the listener, an extremely sharp whip-like supersonic crack followed at once by a deep boom. One shot only, outdoors, no echo tail. | 1.0초, 영향 0.5, 반복 끔 | 4 |
+| Rifle_Tail_Indoor | Reverberant tail of a single high powered bolt action hunting rifle shot inside a small concrete room, only the dense decaying echo without the first crack. | 1.5초, 영향 0.4, 반복 끔 | 4 |
+| Rifle_Far | One high powered bolt action hunting rifle shot heard from very far away across a city, muffled and dull, with soft echoes. No other sounds. | 2.0초, 영향 0.5, 반복 끔 | 2 |
+| Army_Tail_Outdoor | Only the echo tail of one 5.56mm military assault rifle shot rolling back from buildings and hills, without the first crack. | 1.5초, 영향 0.4, 반복 끔 | 4 |
+| Army_Tail_Indoor | Reverberant tail of a single 5.56mm military assault rifle shot inside a small concrete room, only the dense decaying echo without the first crack. | 1.5초, 영향 0.4, 반복 끔 | 4 |
+| Army_Far | One 5.56mm military assault rifle shot heard from very far away across a city, muffled and dull, with soft echoes. No other sounds. | 1.0초, 영향 0.5, 반복 끔 | 4 |
+| Shotgun_PumpForward | Pump action shotgun forend pushed forward and locking into battery, short slide and a sharp heavy clack. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_ShellIn | Pushing one plastic shotgun shell into the tube magazine of a shotgun, soft slide and a click. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_PortLoad | A plastic shotgun shell placed into an open steel chamber, one dull hollow knock followed by one short metal click. No ringing, no tone. Close-up, dry recording, silent background. | 0.6초, 영향 0.7, 반복 끔 | 2 |
+| Shotgun_Rattle | A few shotgun shells rattling against each other in a jacket pocket as a hand grabs one, quiet. Close-up, dry recording, silent background. | 0.8초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_Dry | Dry fire of an empty pump shotgun, one dull hammer click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_Stuck | Shotgun action jamming halfway, a dull metallic crunch and scrape. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_Touch | Fingertip touching a plastic shotgun shell, a tiny soft tick. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Shotgun_Draw | Swinging a heavy shotgun off the back and gripping it, sling and cloth rustle, a wooden knock and light metal rattle. Close-up, dry recording, silent background. | 1.0초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Latch | Revolver cylinder release latch pressed, one tiny click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Open | Swinging out the cylinder of a revolver, a click and a smooth metal swing. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Close | Revolver cylinder snapped shut, one solid metallic clack with a short ring. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Eject | Revolver ejector rod pushed, six empty brass casings sliding out and clinking. Close-up, dry recording, silent background. | 1.0초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Pluck | Pulling one spent brass casing out of a revolver cylinder, tiny scrape and clink. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Pouch | Hand fishing loose revolver cartridges out of a pocket, cloth rustle and small brass clinks. Close-up, dry recording, silent background. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Revolver_RoundIn | Sliding one cartridge into a revolver chamber, short brass slide and a small click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_LoaderTouch | Fingertip touching a plastic revolver speedloader, a tiny plastic tick. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_LoaderOut | Taking a loaded speedloader out of a pocket, cloth rustle and cartridges clicking together. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_LoaderTurn | Seating six cartridges with a speedloader into a revolver and twisting the knob, several cartridges slide in and a click as they release. Close-up, dry recording, silent background. | 0.8초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_LoaderFill | Loading six cartridges one by one into a speedloader, six small separate clicks. Close-up, dry recording, silent background. | 1.2초, 영향 0.5, 반복 끔 | 3 |
+| Revolver_Draw | Drawing a revolver from a leather holster, leather slide and a small metallic tap. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_BoltUp | Lifting the bolt handle of a bolt action rifle, a stiff metallic click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_BoltDown | Closing down the bolt handle of a bolt action rifle, a solid lock-up click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_BoltBack | Bolt action rifle bolt drawn all the way back, long smooth steel slide ending in a stop clack. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_BoltFore | Bolt action rifle bolt pushed forward chambering a round, steel slide and clack. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_Draw | Swinging a hunting rifle off the shoulder and shouldering it, sling creak, cloth and a wooden stock knock. Close-up, dry recording, silent background. | 1.0초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_Dry | One single metallic click of a firing pin snapping on an empty rifle chamber. Very short, close-up, dry recording, silent background. | 0.5초, 영향 0.7, 반복 끔 | 4 |
+| Rifle_RoundIn | Pressing a long rifle cartridge down into an open bolt action magazine, brass clink and spring click. Close-up, dry recording, silent background. | 0.6초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_RoundTouch | Fingertip touching a long brass rifle cartridge, a tiny clink. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Rifle_Stuck | Bolt action rifle bolt jammed on a stuck casing, straining metal and a dull ringing knock. Close-up, dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 3 |
+| Army_BoltBack | Charging handle of a military assault rifle pulled back, sharp metal slide with a faint spring ring. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_BoltFore | Military rifle bolt released and slamming forward under spring tension, hard metallic clack with a short ping. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_Catch | Bolt catch button on an assault rifle pressed, one short click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_Dry | Dry fire of an empty assault rifle, a sharp hammer click with a faint spring ting. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_MagDraw | Pulling a polymer rifle magazine out of a tactical pouch, fabric scrape and a light knock. Close-up, dry recording, silent background. | 0.6초, 영향 0.5, 반복 끔 | 3 |
+| Army_MagStow | Putting a polymer rifle magazine back into a fabric pouch. Close-up, dry recording, silent background. | 0.6초, 영향 0.5, 반복 끔 | 3 |
+| Army_MagTouch | Fingertip tapping a polymer magazine, a tiny dull tick. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_MagIn | Inserting a full 30 round magazine into a military rifle and smacking it until it locks. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_MagOut | Pressing the magazine release and pulling an empty rifle magazine out. Close-up, dry recording, silent background. | 0.6초, 영향 0.5, 반복 끔 | 3 |
+| Army_RoundIn | Pushing one rifle cartridge into a magazine, a small spring click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_Selector | Assault rifle fire selector switch flipped, one crisp small click. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_Stuck | Assault rifle jam, the bolt stopping halfway with a metallic clunk and spring rattle. Close-up, dry recording, silent background. | 0.5초, 영향 0.5, 반복 끔 | 3 |
+| Army_Draw | Raising a military rifle on a sling, strap and cloth rustle with light metal and polymer rattle. Close-up, dry recording, silent background. | 0.8초, 영향 0.5, 반복 끔 | 3 |
+| Foot_Wood_Walk | One single walking footstep of a sneaker on an old wooden floor, a short soft thud with a faint creak. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Wood_Run | One single running footstep of a sneaker hitting an old wooden floor, a quick firm hollow thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Tile_Walk | One single walking footstep of a shoe on a ceramic tile floor, a short crisp tap. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Tile_Run | One single running footstep of a shoe slapping a ceramic tile floor, hard and quick. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Lino_Walk | One single walking footstep of a rubber sole on a linoleum floor, a soft muted pat. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Lino_Run | One single running footstep of a rubber sole on a linoleum floor, a quick dull slap. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Metal_Walk | One single walking footstep of a boot on a steel plate floor, a short metallic clank. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Metal_Run | One single running footstep of a boot on a steel grating, a hard ringing clang. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Carpet_Walk | One single walking footstep of a shoe on thick carpet, a very soft muffled thump. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Carpet_Run | One single running footstep on carpet, a soft muffled thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Glass_Walk | One single slow footstep on broken glass, shards grinding and crackling under a boot. Dry close-up recording, silent background, no voices, no music. Exactly one single event. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Glass_Run | One single fast running footstep smashing over broken glass shards, a sharp crunch. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Foot_Stair | One single footstep of a shoe on a concrete stair step, a short gritty tap. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Pick_Plastic | Picking up a small plastic object from a table, one light clack. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 1 |
+| Drop_Plastic | A small plastic object dropped on a hard floor, one bounce and settle. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Metal | Picking up a small metal tool, one short clink. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Metal | A small metal tool dropped on concrete, a bright clank and settle. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Paper | Picking up a few sheets of paper, one quick dry rustle. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 1 |
+| Drop_Paper | A small paper box dropped on a table, a soft flat slap. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Cloth | Grabbing a folded piece of clothing, one soft fabric rustle. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Cloth | A folded jacket dropped on the floor, a soft muffled flop. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Glass | Picking up a small glass bottle, one light glassy clink. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Glass | A thick glass bottle set down hard on a floor without breaking, one solid clink. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Wood | Picking up a small block of wood, one dry knock. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Wood | A short wooden stick dropped on concrete, a dry clatter. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 1 |
+| Pick_Stone | Picking up a fist sized rock from gravel, one short scrape and click. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Stone | A fist sized rock dropped on the ground, one dull heavy knock. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Heavy | Lifting a heavy object off the floor, a short scrape and weighty shift. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Drop_Heavy | A heavy sack set down on the floor, one deep dull thud. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Zip | A backpack zipper pulled quickly once. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. No background noise. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Bag_Open | A canvas backpack being opened, zipper and flap, fabric rustling. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 1 |
+| Wear_Cloth | Putting on a jacket, fabric swishing and rustling. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.5, 반복 끔 | 1 |
+| Door_Steel_Open | Heavy steel apartment fire door opening, lever handle pressed, latch clicks free, rubber seal releases, thick door swings quietly on its hinges. Close-up, clean dry recording, silent background. | 1.5초, 영향 0.5, 반복 끔 | 2 |
+| Door_Steel_Close | Heavy steel apartment fire door closing into its frame, deep solid thud cushioned by a rubber seal with one crisp latch click. Close-up, clean dry recording, silent background. | 1.5초, 영향 0.5, 반복 끔 | 2 |
+| Door_Steel_Slam | A heavy steel apartment fire door slammed shut hard, loud metallic bang and latch. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Door_Wood_Open | An interior wooden door opened, knob turns, latch clicks, door swings. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Wood_Close | An interior wooden door closed gently, soft thud and latch click. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 0.7초, 영향 0.5, 반복 끔 | 1 |
+| Door_Wood_Slam | An interior wooden door slammed shut hard, one loud bang. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Locked_Steel | A locked steel door handle rattled twice, the bolt knocking in the frame, door does not open. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Locked_Wood | A locked wooden door knob rattled twice, the door knocking in its frame. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Knock_Steel | Three knuckle knocks on a steel apartment door. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.5, 반복 끔 | 1 |
+| Door_Knock_Wood | Three knuckle knocks on a wooden door. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Knock_Glass | Three light knuckle knocks on a glass shop door, the pane rattling. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Break_Steel | Locked steel door forced open with a crowbar, one violent impact, metal frame bends and the lock breaks loose, small metal parts drop on concrete. Close-up, dry recording, silent background. | 2.0초, 영향 0.4, 반복 끔 | 2 |
+| Door_Break_Wood | A wooden door kicked in and breaking, wood splintering and the lock tearing out. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.4, 반복 끔 | 2 |
+| Door_Creak | A slow long creak of an old door hinge. Dry close-up recording, silent background, no voices, no music. | 2.1초, 영향 0.4, 반복 끔 | 1 |
+| Fridge_Open | A home refrigerator door opened, the rubber seal peeling apart. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Fridge_Close | A home refrigerator door closed, soft seal thump and bottles clinking. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Cooler_Open | Glass door of a convenience store drink cooler pulled open, magnetic rubber seal peels away, cold bottles tremble lightly on the wire shelf. Close-up, dry recording, silent background. | 1.5초, 영향 0.5, 반복 끔 | 1 |
+| Cooler_Close | Glass door of a convenience store drink cooler falling shut, soft magnetic rubber thump, thick glass shivers, bottles clink faintly. Close-up, dry recording, silent background. | 1.5초, 영향 0.5, 반복 끔 | 2 |
+| Cabinet_Open | A small kitchen cabinet door opened, magnetic catch click. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Drawer_Open | A wooden drawer pulled open, sliding and stopping. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.5, 반복 끔 | 2 |
+| Wardrobe_Open | A large wooden wardrobe door opened with a slight creak. Dry close-up recording, silent background, no voices, no music. | 1.1초, 영향 0.5, 반복 끔 | 2 |
+| Wardrobe_Close | A large wooden wardrobe door closed, a hollow thump. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Trunk_Open | A sedan car trunk latch popping and the lid lifting on gas struts. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.6, 반복 끔 | 3 |
+| Trunk_Close | A sedan car trunk lid slammed shut once, a solid muffled thud. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 4 |
+| Mailbox_Open | A thin steel apartment mailbox flap opened. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Mailbox_Close | A thin steel apartment mailbox flap clapping shut. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Rummage_Cloth | Hands searching through a pile of clothes, soft fabric rustling. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.4, 반복 끔 | 2 |
+| Rummage_Plastic | Hands searching through plastic bags and plastic containers, crinkling and clacking. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Rummage_Metal | Hands searching through a metal toolbox, tools clinking against each other. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.4, 반복 끔 | 2 |
+| Rummage_Paper | Hands flipping through loose papers and envelopes, dry rustling. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.4, 반복 끔 | 2 |
+| Keypad_Cover | Smooth plastic sliding cover of a digital door lock pushed up with one finger, soft short slide ending in a light plastic click. Close-up, clean dry recording, silent background. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 1.0초, 영향 0.4, 반복 끔 | 2 |
+| Keypad_Press | One single short electronic beep of a digital door lock keypad button. | 0.5초, 영향 0.7, 반복 끔 | 2 |
+| Keypad_Wrong | Three short flat electronic beeps from the small speaker of a door keypad, access denied, identical pitch, dry and plain. Close-up, silent background. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Keypad_Alarm | Loud piercing electronic burglar alarm from a small door lock speaker, two alternating high tones for three seconds, steady, then stops abruptly. Close-up, dry recording, no echo. | 3.0초, 영향 0.5, 반복 끔 | 2 |
+| Keypad_Motor | Tiny electric motor inside a digital door lock whirring for half a second with small gears, then a solid metal deadbolt clunks into place. Close-up, clean dry recording, silent background. | 1.5초, 영향 0.5, 반복 끔 | 2 |
+| Key_Insert | A metal key sliding into a lock cylinder. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Key_Turn | A key turning in a door lock, the cylinder clicking open. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Lock_Turn | A thumb turn lock rotated, one solid clunk. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Bolt_Slide | A metal slide bolt pushed across, scraping and clunking into place. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Pick_Click | One tiny click of a lock pin setting. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Padlock_Open | A small padlock shackle springing open, one click. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 1.4초, 영향 0.5, 반복 끔 | 2 |
+| Pry_Creak | A crowbar levering a door frame, metal and wood groaning under strain. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Pry_Snap | A lock giving way under a crowbar, one loud crack and clank. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Pistol_Shot | A single 9mm pistol shot, exactly one bang, sharp punchy crack, instant attack. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Pistol_Tail_Indoor | Reverberant tail of a single pistol shot in a small concrete room, only the dense decaying echo without the first crack, under one second. Clean recording, no other sounds. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Pistol_Dry | One single metallic click of a pistol firing pin on an empty chamber. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.7, 반복 끔 | 2 |
+| Pistol_MagOut | A pistol magazine released and sliding out of the grip. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Pistol_MagIn | A pistol magazine inserted into the grip and seating with one click. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Pistol_SlideBack | A pistol slide pulled back, one crisp metallic rack. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Pistol_SlideForward | A pistol slide released and snapping forward. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Pistol_Rattle | A pistol handled, small loose metal parts rattling once. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.5, 반복 끔 | 2 |
+| Pistol_Draw | A pistol drawn from a nylon holster. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Pistol_Holster | A pistol pushed back into a nylon holster. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Casing_Hard | One brass bullet casing dropping and bouncing on a concrete floor, bright tinkles. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Casing_Wood | One brass bullet casing dropping and bouncing on a wooden floor. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.6, 반복 끔 | 2 |
+| Casing_Soft | One brass bullet casing landing on carpet, a tiny soft tick. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Concrete | A bullet hitting a concrete wall, sharp smack and debris falling. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Metal | A bullet hitting a steel plate, one sharp ringing ping. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Wood | A bullet punching into wood, a dry splintering crack. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Glass | A bullet punching through a glass pane, sharp crack and small shards. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Dirt | A bullet hitting soft earth, a short puff and thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Body | A bullet hitting a body, a short dull wet smack, film foley. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Bullet_Whiz | Single bullet passing very close to the ear, one tiny sharp snap and a short airy hiss that drops in pitch, gone in a third of a second. Dry outdoor recording, silent background, no gunshot. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Ricochet | Bullet ricochet off concrete, a short hard tick and then a thin tumbling whine that fades into the distance within a second. Dry outdoor recording, silent background, no gunshot. | 1.2초, 영향 0.5, 반복 끔 | 2 |
+| Swing_Light | One quick whoosh of a small stick swung through the air. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Swing_Heavy | One deep whoosh of a heavy tool swung hard through the air. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Steel | One blunt weapon impact on a thick steel surface, a hard ringing clang. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Metal | One blunt weapon impact on thin sheet metal, a tinny bang. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Wood | One blunt weapon impact on solid wood, a dry crack and knock. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Glass | One blunt weapon impact on a thick glass pane that does not break. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Concrete | One metal tool striking a concrete wall, a sharp chip and grit falling. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Stone | One metal tool striking rock, a hard bright click. Dry close-up recording, silent background, no voices, no music. Loud and clear. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Plaster | One blow into a plasterboard wall, dull crunch and crumbs. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Dirt | One blunt impact into soft earth, a dull thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Cloth | One blunt impact on a cushion or thick clothing, a soft padded thump. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Hit_Body_Blunt | Single dull heavy thump of a wooden bat hitting a person through a thick winter jacket, muffled and short, no voice. Close-up, clean dry recording, silent background. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Hit_Body_Cut | One knife stab impact into a body, a short wet thud, film foley. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Can_Open | A tin can pull tab opened, metal cracking and peeling. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. The sound continues for most of the clip. | 1.7초, 영향 0.5, 반복 끔 | 1 |
+| Drink | A person drinking water from a plastic bottle, two quick natural swallows and a small breath, quiet and close to the mouth. Close-up, clean dry recording, silent background. | 1.2초, 영향 0.5, 반복 끔 | 2 |
+| Eat_Crunch | A person biting and chewing a crunchy cracker. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.5, 반복 끔 | 2 |
+| Slurp | A person slurping one mouthful of soup or noodles. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Eat_Soft | A person chewing soft food quietly. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Bandage | Cotton gauze bandage pulled from its roll and wrapped once around a forearm, soft dry fabric friction. Close-up, clean dry recording, silent background. | 1.2초, 영향 0.5, 반복 끔 | 2 |
+| Tape | Duct tape pulled off the roll with one long rip. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Pills | A plastic pill bottle shaken and pills rattling. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Bottle_Cap | A plastic bottle cap twisted open, seal cracking. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 1 |
+| Flashlight_Click | One click of a flashlight push button. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.7, 반복 끔 | 2 |
+| Water_Boil_Loop | A pot of water boiling steadily, bubbling, seamless loop. Dry close-up recording, silent background, no voices, no music. | 12.0초, 영향 0.3, 반복 켬 | 2 |
+| Fire_Loop | A small wood campfire burning steadily with gentle crackles, seamless loop. Dry close-up recording, silent background, no voices, no music. | 15.0초, 영향 0.3, 반복 켬 | 2 |
+| Splint | Tying a splint, wooden stick, cloth wrapping and a knot pulled tight. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 1.1초, 영향 0.4, 반복 끔 | 1 |
+| Axe_Wood | One axe chop biting into a tree trunk, a solid thock. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Chop | One hatchet chop on a log, a sharp dry chop. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Stick | Axe blade biting deep into a live tree trunk and getting stuck, one solid thunk, then a short wooden creak as it is wrenched free. Close-up, clean dry recording, silent background. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 1.5초, 영향 0.5, 반복 끔 | 1 |
+| Tree_Crack | A tree trunk cracking and splitting apart as it starts to fall, loud wooden snaps. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 1 |
+| Tree_Crash | A large tree crashing to the forest floor, heavy impact with branches snapping. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 4.0초, 영향 0.4, 반복 끔 | 1 |
+| Tree_Land | The settling after a felled tree lands, a deep ground thud, twigs and leaves dropping. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 3.5초, 영향 0.4, 반복 끔 | 1 |
+| Branch_Snap | One dry twig snapping underfoot. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 1 |
+| Tree_Limb | A thick tree branch breaking off and falling, crack and leafy thud. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 2.1초, 영향 0.5, 반복 끔 | 1 |
+| Wood_Split | A log splitting apart along the grain, a sharp woody crack. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Log_Split | An axe splitting a firewood log in two, the halves falling. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 1.9초, 영향 0.5, 반복 끔 | 1 |
+| Log_Drop | A heavy log dropped on the ground, one deep wooden thud. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Log_Lift | A heavy log lifted off the ground, bark scraping. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Wood_Drop | A few pieces of firewood dropped into a pile, hollow clatter. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Saw_Wood | One single stroke of a hand saw cutting wood. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.5, 반복 끔 | 1 |
+| Saw_Loop | A hand saw cutting wood with a steady back and forth rhythm, seamless loop. Dry close-up recording, silent background, no voices, no music. | 9.7초, 영향 0.4, 반복 켬 | 2 |
+| Pickaxe_Stone | One pickaxe strike on rock, a hard clink with chips. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Stone_Crack | A rock cracking under heavy blows, a sharp stony fracture. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Stone_Crumble | Broken rocks and gravel crumbling and tumbling down. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.4, 반복 끔 | 2 |
+| Stone_Split | Large granite boulder splitting in two, one deep sharp crack, then two heavy chunks of rock dropping onto hard soil and a few small stones rolling to a stop. Clean outdoor recording, no echo, no voices. | 1.8초, 영향 0.5, 반복 끔 | 2 |
+| Hammer_Nail | One hammer blow driving a nail into wood. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Plank_Place | A wooden plank set against a wall, one flat wooden knock. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Plank_Pry | Steel crowbar prying a nailed wooden plank, one tense wood creak and a short squeak of a nail pulling loose. Close-up, clean dry recording, silent background. | 1.2초, 영향 0.5, 반복 끔 | 2 |
+| Plank_Break | A wooden plank breaking in half, loud splintering crack. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.5, 반복 끔 | 2 |
+| Drag_Wood_Loop | A heavy wooden cabinet being dragged steadily across a floor, continuous scraping, seamless loop. Dry close-up recording, silent background, no voices, no music. | 7.6초, 영향 0.3, 반복 켬 | 2 |
+| Drag_Metal_Loop | Steel shelf dragged slowly and steadily across a concrete floor by one person, low scraping with a light rattle, constant effort. Close-up, clean dry recording, no echo. | 8.0초, 영향 0.5, 반복 켬 | 1 |
+| Furniture_Hit | One blunt blow against wooden furniture, a hollow knock. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Furniture_Break | Wooden furniture being smashed apart, cracking boards and pieces falling. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Door_Pound_Steel | Angry fists pounding repeatedly on a steel door, loud metallic booms. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Door_Pound_Wood | Angry fists pounding repeatedly on a wooden door, heavy thuds. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Door_Pound_Glass | Fists pounding repeatedly on a glass shop door, the pane and frame rattling hard. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.4, 반복 끔 | 2 |
+| Door_Kick_Steel | One hard kick against a steel door, a deep metallic boom. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Kick_Wood | One hard kick against a wooden door, a deep thud with a crack. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Kick_Glass | One hard kick against a glass shop door, a booming rattle, glass not breaking. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Hit_Steel | One blow of a metal pipe against a steel door, a sharp clang. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Door_Hit_Wood | One blow of a metal pipe against a wooden door, a hard crack and thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Door_Give_Steel | Locked steel door starting to give way under one violent shove, the metal frame groans and bends, screws tear loose, cement grit falls on the floor. Close-up, clean dry recording, silent background. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Door_Give_Wood | Wooden interior door starting to break under one violent shove, the door frame splits with a long dry crack, small splinters fall on the floor. Close-up, clean dry recording, silent background. | 1.5초, 영향 0.4, 반복 끔 | 2 |
+| Barricade_Jolt | Heavy wooden wardrobe blocking a door, shoved once from the other side, a dull knock, short scrape of wooden legs across a hard floor, things inside shift. Close-up, clean dry recording, silent background. | 1.0초, 영향 0.4, 반복 끔 | 2 |
+| Plank_Fall | A loose wooden plank falling and clattering on a floor. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.5, 반복 끔 | 1 |
+| Water_Tap_Loop | A kitchen tap running steadily into a steel sink, seamless loop. Dry close-up recording, silent background, no voices, no music. | 5.6초, 영향 0.4, 반복 켬 | 2 |
+| Water_Fill_Loop | Water running steadily into a bathtub that is slowly filling, seamless loop. Dry close-up recording, silent background, no voices, no music. | 22.0초, 영향 0.3, 반복 켬 | 2 |
+| Water_Drain_Loop | Water draining steadily out of a bathtub with soft gurgling, seamless loop. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.3, 반복 켬 | 2 |
+| Water_Spill_Loop | Water overflowing and spilling steadily onto a tiled floor, seamless loop. Dry close-up recording, silent background, no voices, no music. | 7.0초, 영향 0.3, 반복 켬 | 2 |
+| Water_Drain_End | The last of the water gurgling and sucking down a drain. Dry close-up recording, silent background, no voices, no music. | 2.6초, 영향 0.5, 반복 끔 | 2 |
+| Water_Drip | One single water drop falling into water. Dry close-up recording, silent background, no voices, no music. Exactly one single event. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Water_Slosh | Water sloshing inside a plastic jug. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.5, 반복 끔 | 2 |
+| Tap_Turn | A metal tap handle turned, a short squeak. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Stopper_Out | A rubber drain stopper pulled out with a small pop. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Stopper_In | A rubber drain stopper pushed into a drain. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Amb_Brook_Loop | A small shallow brook flowing over pebbles in a forest, seamless loop. Dry close-up recording, silent background, no voices, no music. | 14.0초, 영향 0.3, 반복 켬 | 2 |
+| Amb_Weir_Loop | Water rushing over a low concrete weir in a stream, seamless loop. Dry close-up recording, silent background, no voices, no music. | 16.0초, 영향 0.3, 반복 켬 | 2 |
+| Generator_Pull | A pull cord yanked on a small petrol generator that does not start. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 1.3초, 영향 0.5, 반복 끔 | 1 |
+| Generator_Start | A small petrol generator pull started, engine catching and settling into a steady run. Dry close-up recording, silent background, no voices, no music. | 4.1초, 영향 0.4, 반복 끔 | 2 |
+| Generator_Loop | A small petrol generator running steadily, seamless loop. Dry close-up recording, silent background, no voices, no music. | 14.0초, 영향 0.4, 반복 켬 | 2 |
+| Generator_Stop | A small petrol generator switched off, engine winding down and stopping. Dry close-up recording, silent background, no voices, no music. | 3.1초, 영향 0.4, 반복 끔 | 2 |
+| Pedal_Loop | A bicycle pedal generator turning steadily, chain and soft motor whir, seamless loop. Dry close-up recording, silent background, no voices, no music. | 4.0초, 영향 0.4, 반복 켬 | 2 |
+| Plug_In | An electric plug pushed into a wall socket, one click. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Plug_Out | An electric plug pulled out of a wall socket. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Breaker_Trip | A circuit breaker tripping with one loud snap. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Breaker_Reset | A circuit breaker lever pushed back on, one firm clack. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Screw_Turn | A screwdriver turning a screw, small metallic creaks. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Pour_Fuel | Fuel glugging from a jerry can into a tank. Dry close-up recording, silent background, no voices, no music. | 1.3초, 영향 0.5, 반복 끔 | 2 |
+| Pour_Water | Water poured from a plastic jug into a container. Dry close-up recording, silent background, no voices, no music. | 1.3초, 영향 0.5, 반복 끔 | 2 |
+| Water_Dump | A full basin of water dumped out, a big splash and runoff. Dry close-up recording, silent background, no voices, no music. | 3.0초, 영향 0.4, 반복 끔 | 2 |
+| Jug_Loop | Water pouring steadily into a plastic jug, seamless loop. Dry close-up recording, silent background, no voices, no music. | 8.8초, 영향 0.4, 반복 켬 | 2 |
+| Water_Cough | A tap sputtering and spitting out air and water as the supply runs dry, pipes knocking. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.5, 반복 끔 | 2 |
+| Fire_Catch | A small campfire catching, kindling starting to burn with a soft whoosh and crackle. Dry close-up recording, silent background, no voices, no music. | 1.7초, 영향 0.4, 반복 끔 | 1 |
+| Fire_Crackle | A few sharp crackles and pops of burning wood. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Fire_Hiss | Water poured on embers, a long hiss of steam. Dry close-up recording, silent background, no voices, no music. The sound continues for most of the clip. | 4.1초, 영향 0.4, 반복 끔 | 1 |
+| Wood_Shave | One stroke of a knife shaving a wooden stick. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Fire_Blow | A person blowing softly on glowing embers. Dry close-up recording, silent background, no voices, no music. | 1.3초, 영향 0.5, 반복 끔 | 2 |
+| Rope_Pull | A rope pulled tight, fibers creaking. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.5, 반복 끔 | 2 |
+| Glass_Break_Big | A large shop window smashed, loud shattering and many shards raining down. Dry close-up recording, silent background, no voices, no music. | 1.8초, 영향 0.5, 반복 끔 | 2 |
+| Glass_Break_Small | A small glass bottle smashing on the floor. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Amb_Room_Loop | Very quiet empty room tone inside a concrete building, faint air, seamless loop. Dry close-up recording, silent background, no voices, no music. Loud and clear. | 22.0초, 영향 0.3, 반복 켬 | 2 |
+| Amb_Tube_Loop | Old fluorescent ceiling tube humming steadily, thin 120 hertz electrical buzz with a faint dry crackle, very quiet room. Close-up, clean dry recording. | 10.0초, 영향 0.5, 반복 켬 | 2 |
+| Amb_Fridge_Loop | A home refrigerator compressor humming quietly, seamless loop. Dry close-up recording, silent background, no voices, no music. | 14.0초, 영향 0.4, 반복 켬 | 2 |
+| Amb_Drip_Loop | Slow irregular water drops dripping in an empty basement with a little echo, seamless loop. Dry close-up recording, silent background, no voices, no music. | 18.0초, 영향 0.3, 반복 켬 | 1 |
+| Far_Gunfire | Distant irregular gunfire across a ruined city, muffled pops and echoes, no voices. | 2.5초, 영향 0.4, 반복 끔 | 2 |
+| Far_Dog | A dog barking far away at night with a little echo between buildings. | 2.6초, 영향 0.4, 반복 끔 | 2 |
+| Door_Glass_Open | A shop glass door with an aluminum frame pushed open, hinge and soft rattle. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 1 |
+| Door_Glass_Close | Heavy frameless glass shop door swinging shut against a rubber strip, soft dull thud, the thick glass shivers briefly, metal pull handle rattles once. Close-up, dry recording, silent background. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Door_Glass_Slam | A shop glass door slammed shut, loud frame bang and glass rattle without breaking. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Alu_Open | A thin aluminum frame door opened, light latch and hinge. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Alu_Close | A thin aluminum frame door closed, light hollow metal clack. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.5, 반복 끔 | 2 |
+| Door_Alu_Slam | A thin aluminum frame door slammed, rattling hollow metal bang. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Door_Slide_Close | A wooden sliding door slid closed along its track, rolling then a knock. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.5, 반복 끔 | 2 |
+| Far_Metal | A distant sheet of metal banging and clanging in a ruined city, long echo. The sound continues for most of the clip. | 3.5초, 영향 0.4, 반복 끔 | 2 |
+| Far_Heli | Military helicopter passing far away beyond the buildings, muffled slow rotor thump swelling and fading over twenty seconds. No wind noise, no voices. | 20.0초, 영향 0.5, 반복 끔 | 2 |
+| Ui_Tick | One tiny soft user interface tick, very short, clean. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Ui_Move | One soft user interface blip for moving a menu selection, very short, muted and clean. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Ui_Drop | One soft user interface thunk for placing an item into an inventory slot, very short. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Ui_Open | A short soft user interface whoosh upward for opening a game inventory panel, subtle. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Ui_Close | A short soft user interface whoosh downward for closing a game inventory panel, subtle. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Ui_Error | A short low muted double buzz user interface error sound, subtle. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| City_Magpie | A magpie chattering briefly. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| City_Wings | A small flock of pigeons suddenly taking off, wings flapping. | 1.4초, 영향 0.5, 반복 끔 | 2 |
+| City_Shutter | A loose steel shop shutter rattling in the wind. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 2.2초, 영향 0.4, 반복 끔 | 1 |
+| City_Sign | A loose hanging metal sign creaking and squeaking in the wind. | 2.5초, 영향 0.4, 반복 끔 | 2 |
+| City_Flap | A torn plastic tarp flapping in the wind. | 1.7초, 영향 0.4, 반복 끔 | 1 |
+| City_Rubble | Small pieces of rubble and grit sliding and falling from a damaged building. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 2.2초, 영향 0.4, 반복 끔 | 1 |
+| Far_Barrage | Distant artillery barrage several kilometers away across a city, soft deep thuds at uneven intervals, each one rolling away as a low rumble. No close explosions, no debris, no voices. The sound continues for most of the clip. | 12.0초, 영향 0.5, 반복 끔 | 1 |
+| Far_Alarm | Car alarm far away down empty city streets, weak and muffled, the siren sags in pitch as its battery dies, then stutters and cuts off. No traffic, no voices. | 9.0초, 영향 0.4, 반복 끔 | 1 |
+| Far_Howl | A stray dog howling far away in an empty city at night. | 5.0초, 영향 0.4, 반복 끔 | 2 |
+| Far_Voice | A man shouting something unintelligible very far away, muffled and echoing, no words understandable. | 2.5초, 영향 0.4, 반복 끔 | 2 |
+| Ruin_Creak | A damaged building structure giving one short creak. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Ruin_Groan | Large damaged concrete building settling, one slow deep groan of bending steel, rising slightly then sinking away. Heard from inside an empty floor, close-up, dry, silent background. | 3.0초, 영향 0.4, 반복 끔 | 2 |
+| Ruin_Knock | One distant dull knock echoing inside an empty building. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 1.0초, 영향 0.5, 반복 끔 | 2 |
+| Ruin_Dust | Dust and fine debris trickling down from a cracked ceiling. Dry close-up recording, silent background, no voices, no music. The sound starts immediately at the very beginning with a sharp onset, no lead-in. | 0.9초, 영향 0.5, 반복 끔 | 2 |
+| Ruin_Door | A broken door swinging slowly in a draught, creaking and tapping its frame. Dry close-up recording, silent background, no voices, no music. | 2.7초, 영향 0.4, 반복 끔 | 2 |
+| Ruin_Beep | One single weak short electronic low battery beep from a distant device. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.7, 반복 끔 | 2 |
+| Ruin_Glass | A small loose piece of window glass falling and breaking in an empty building. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.5, 반복 끔 | 2 |
+| Air_Static_Loop | Old portable radio static noise between stations, soft hiss and crackle, seamless loop. Dry close-up recording, silent background, no voices, no music. | 9.0초, 영향 0.4, 반복 켬 | 2 |
+| Heartbeat_Loop | Slow low human heartbeat heard from inside the chest, soft double thump, about eighty beats per minute, steady, deep and muffled, no reverb, silent background. | 6.0초, 영향 0.5, 반복 켬 | 2 |
+| Body_Fall | A person's body collapsing onto a hard floor, clothing and a heavy thud, film foley. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.5, 반복 끔 | 2 |
+| Blade_Block | Two steel blades clashing once in a block, a bright hard clang with a brief scrape and ring. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.6, 반복 끔 | 2 |
+| Tailgate_Open | A pickup truck tailgate latch released and the steel flap dropping open with a clunk. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.6, 반복 끔 | 2 |
+| Tailgate_Close | A pickup truck tailgate lifted and slammed shut, a heavy steel clang with latch click. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Cargo_Load | A heavy cardboard box and a sack set down on a steel truck bed, two dull thumps. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.55, 반복 끔 | 2 |
+| Cargo_Strap | A ratchet cargo strap being cranked tight, quick ratchet clicks and webbing creak. Dry close-up recording, silent background, no voices, no music. | 1.8초, 영향 0.55, 반복 끔 | 2 |
+| Bench_Work_Loop | Continuous work at a wooden workbench, hand tools tapping, filing and small parts clinking at a steady pace. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.5, 반복 켬 | 1 |
+| Bench_Done | A finished tool set down on a wooden workbench with a firm knock and a small metal clink. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.55, 반복 끔 | 2 |
+| Rice_Pour | Dry rice grains poured from a paper sack into a metal pot, a dense hissing patter. Dry close-up recording, silent background, no voices, no music. | 2.0초, 영향 0.6, 반복 끔 | 2 |
+| Rice_Wash | A hand washing rice in water in a metal bowl, swishing grains and gentle splashes. Dry close-up recording, silent background, no voices, no music. | 2.5초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Stone | One steel axe blade striking a solid rock outdoors, a harsh high metallic clank with a short ringing edge and a few grit chips. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Concrete | One steel axe blade striking a concrete wall, a sharp dead crack with gritty crumbs falling, very little ring. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Dirt | One axe blade sinking into soft damp soil, a dull muffled chunk with a little loose earth. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.6, 반복 끔 | 2 |
+| Axe_Metal | One steel axe striking a thick steel plate, a loud hard clang with a short ringing tail. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Pickaxe_Wood | One pickaxe point punching into a thick wooden log, a deep woody knock with splinters cracking. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.6, 반복 끔 | 2 |
+| Pickaxe_Concrete | One heavy pickaxe blow breaking into a concrete slab, a hard punchy impact with chunks and grit crumbling. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.6, 반복 끔 | 2 |
+| Pickaxe_Dirt | One pickaxe point digging into hard packed earth and small pebbles, a heavy thud with gritty scrape. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.6, 반복 끔 | 2 |
+| Pickaxe_Metal | One pickaxe point striking a steel drum, a piercing metallic bang with hollow ringing. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Shovel_Dig | One shovel blade pushed into gritty soil and lifting a scoop, a crunchy slicing scrape then loose dirt. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.55, 반복 끔 | 2 |
+| Shovel_Stone | One shovel blade hitting a buried stone, a scraping metal clank with a short dull ring. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Rice_Boil_Loop | A lidded pot of rice simmering, thick bubbling and a lid rattling softly with steam. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.55, 반복 켬 | 1 |
+| Battery_In | A battery clicked into a plastic compartment with spring contacts and the cover snapping shut. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.65, 반복 끔 | 2 |
+| Eng_Truck_In | Inside the cab of a small one ton diesel truck, engine holding one constant speed around 1500 rpm, steady diesel clatter, no gear changes, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.6, 반복 켬 | 1 |
+| Eng_Truck_Out | Outside a small diesel delivery truck, engine holding one constant speed around 1500 rpm, clattering steady idle drone, no revving, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.6, 반복 켬 | 1 |
+| Eng_Ev_In | Inside a moving electric car, a steady soft high pitched electric motor whine at constant speed, seamless. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.6, 반복 켬 | 1 |
+| Eng_Ev_Out | An electric car motor humming with a steady futuristic low speed warning tone, constant pitch, seamless. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.6, 반복 켬 | 1 |
+| Horn_Sedan | One short honk of a mid size sedan car horn, two tone, outdoors. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.65, 반복 끔 | 2 |
+| Horn_Suv | One short honk of a large SUV horn, deeper two tone, outdoors. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.65, 반복 끔 | 2 |
+| Horn_Rally | Two quick sharp beeps of a sporty high pitched car horn. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.65, 반복 끔 | 2 |
+| Horn_Truck | One honk of a small truck horn, loud flat nasal single tone. Dry close-up recording, silent background, no voices, no music. | 1.5초, 영향 0.65, 반복 끔 | 2 |
+| Horn_Ev | One polite short beep of a modern electric car horn, clean and bright. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.65, 반복 끔 | 2 |
+| Horn_Moto | One thin short beep of a small motorcycle horn. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.65, 반복 끔 | 2 |
+| Bell_Bike | A bicycle handlebar bell rung twice with a thumb, bright ringing. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.65, 반복 끔 | 2 |
+| Car_Road_Loop | Car tyres rolling on smooth asphalt at steady speed, continuous low road roar only, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.55, 반복 켬 | 1 |
+| Car_Gravel_Loop | Car tyres driving over a loose gravel road at steady speed, continuous crunching and pebbles pinging, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.55, 반복 켬 | 1 |
+| Car_Grass_Loop | Car tyres rolling over grass and soft dirt at steady speed, continuous soft swishing rumble, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.55, 반복 켬 | 1 |
+| Car_Skid_Loop | Car tyres sliding sideways on loose gravel, continuous scrubbing spray of stones, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.6, 반복 켬 | 1 |
+| Car_Squeal_Loop | Continuous car tyre squeal on asphalt while cornering hard, steady pitch, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 5.0초, 영향 0.65, 반복 켬 | 1 |
+| Car_Wind_Loop | Steady wind rushing past a fast moving car heard from the driver seat, smooth airflow, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.55, 반복 켬 | 1 |
+| Car_Splash_Loop | Car tyres driving through shallow water, continuous spraying and splashing, no engine, seamless. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.55, 반복 켬 | 1 |
+| Car_Bump | A car suspension bottoming out hard over a pothole, a deep metal thunk with body rattle. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Bike_Chain_Loop | A bicycle being pedalled at steady pace, continuous chain running over sprockets and soft tyre hum, seamless. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.6, 반복 켬 | 1 |
+| Bike_Freewheel_Loop | A bicycle coasting, the rear freewheel ratchet ticking fast and evenly, seamless. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Water_Wade | One step wading through knee deep water, a slosh and small splash. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Water_Enter | A person stepping down into deep water, one heavy splash with rushing bubbles. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.6, 반복 끔 | 2 |
+| Water_Stream_Loop | A small shallow stream flowing over stones, gentle continuous babbling, no birds, seamless. Dry close-up recording, silent background, no voices, no music. | 15.0초, 영향 0.5, 반복 켬 | 1 |
+| Water_Lake_Loop | Small lake waves lapping softly against a stony shore, no birds, seamless. Dry close-up recording, silent background, no voices, no music. | 15.0초, 영향 0.5, 반복 켬 | 1 |
+| Tv_On | An old television switched on with a button click, a rising high whine and a soft static pop. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Punch_Swing | One quick bare fist swing through the air, a short soft whoosh of a jacket sleeve. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Punch_Hit | One bare fist punch landing on a clothed torso, a short meaty thud. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Kick_Swing | One fast leg kick swinging through the air, a heavier whoosh of trouser fabric. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Kick_Hit | One boot kick landing on a body, a heavy dull thump with cloth. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Shove | One hard two handed shove against a person in a jacket, a soft push impact with fabric rustle and a foot scuff. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.55, 반복 끔 | 2 |
+| Blade_Draw | One knife drawn out of a leather sheath, a smooth metal slide ending in a faint ring. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Dagger_Swing | One small knife slashing the air, a thin quick swish. Dry close-up recording, silent background, no voices, no music. | 0.5초, 영향 0.6, 반복 끔 | 2 |
+| Dagger_Hit | One short blade stabbing into a thick padded coat, a muffled sharp thrust, game sound effect. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.55, 반복 끔 | 2 |
+| Sword_Swing | One long sword cutting the air, a full bright blade whoosh. Dry close-up recording, silent background, no voices, no music. | 0.6초, 영향 0.6, 반복 끔 | 2 |
+| Sword_Hit | One sword blade chopping into a padded training dummy, a crisp cut and heavy thud. Dry close-up recording, silent background, no voices, no music. | 0.7초, 영향 0.55, 반복 끔 | 2 |
+| Tv_Off | An old television switched off, a button click and a quick falling electric zap. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 2 |
+| Tv_Channel | One television channel change, a click with a brief burst of white noise. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.6, 반복 끔 | 1 |
+| Tv_Static_Loop | Television white noise static hiss with faint crackles and a thin hum, seamless. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.6, 반복 켬 | 1 |
+| Tv_Alert | An emergency broadcast attention signal from a small television speaker, two electronic tones repeating. Dry close-up recording, silent background, no voices, no music. | 3.0초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Male_Hurt | One adult man, short pained grunt when struck, no words, natural close human voice. Silent background, no music. | 0.8초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Male_Warn | One adult man, single short aggressive wordless warning growl-shout, no words, natural close human voice. Silent background, no music. | 0.9초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Male_Flee | One adult man, frightened fast panting breaths while running away, no words, natural close human voice. Silent background, no music. | 1.8초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Male_Startle | One adult man, sudden short startled gasp, no words, natural close human voice. Silent background, no music. | 0.6초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Female_Hurt | One adult woman, short pained grunt when struck, no words, natural close human voice. Silent background, no music. | 0.8초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Female_Warn | One adult woman, single short aggressive wordless warning growl-shout, no words, natural close human voice. Silent background, no music. | 0.9초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Female_Flee | One adult woman, frightened fast panting breaths while running away, no words, natural close human voice. Silent background, no music. | 1.8초, 영향 0.55, 반복 끔 | 2 |
+| Voice_Female_Startle | One adult woman, sudden short startled gasp, no words, natural close human voice. Silent background, no music. | 0.6초, 영향 0.55, 반복 끔 | 2 |
+| Eng_Moto_In_Idle | A small 125cc single cylinder four stroke delivery motorcycle idling, heard by the rider sitting on the saddle, intake and engine case close up. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Moto_In_High | A small 125cc single cylinder four stroke delivery motorcycle running at high revs under load, heard by the rider sitting on the saddle, intake and engine case close up. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Moto_Out_Idle | A small 125cc single cylinder four stroke delivery motorcycle idling, heard from outside right behind the exhaust pipe. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Moto_Out_Mid | A small 125cc single cylinder four stroke delivery motorcycle cruising at medium revs, heard from outside right behind the exhaust pipe. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Naked_In_Idle | A large three cylinder naked sport motorcycle with a free flowing exhaust idling, heard by the rider sitting on the saddle, intake and engine case close up. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Naked_In_Mid | A large three cylinder naked sport motorcycle with a free flowing exhaust cruising at medium revs, heard by the rider sitting on the saddle, intake and engine case close up. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Naked_Out_Idle | A large three cylinder naked sport motorcycle with a free flowing exhaust idling, heard from outside right behind the exhaust pipe. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Eng_Naked_Out_High | A large three cylinder naked sport motorcycle with a free flowing exhaust running at high revs under load, heard from outside right behind the exhaust pipe. One steady constant engine speed, no revving, no gear changes, seamless loop. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.65, 반복 켬 | 1 |
+| Voice_Male_Grunt | One adult man, short effort grunt while lifting or swinging something heavy, no words, natural close human voice. Silent background, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Female_Grunt | One adult woman, short effort grunt while lifting or swinging something heavy, no words, natural close human voice. Silent background, no music. | 1.0초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Male_Shout | One adult man, single loud wordless alarm shout calling out to someone far away, no words, natural close human voice. Silent background, no music. | 1.2초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Female_Shout | One adult woman, single loud wordless alarm shout calling out to someone far away, no words, natural close human voice. Silent background, no music. | 1.2초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Male_Scream | One adult man, short terrified scream, no words, natural close human voice. Silent background, no music. | 1.6초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Female_Scream | One adult woman, short terrified scream, no words, natural close human voice. Silent background, no music. | 1.6초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Male_Cough | One adult man, dry coughing fit, two or three coughs, no words, natural close human voice. Silent background, no music. | 1.6초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Female_Cough | One adult woman, dry coughing fit, two or three coughs, no words, natural close human voice. Silent background, no music. | 1.6초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Male_Death | One adult man, last pained groan that fades out into a slow exhale, no words, natural close human voice. Silent background, no music. | 2.0초, 영향 0.6, 반복 끔 | 2 |
+| Voice_Female_Death | One adult woman, last pained groan that fades out into a slow exhale, no words, natural close human voice. Silent background, no music. | 2.0초, 영향 0.6, 반복 끔 | 2 |
+| Car_Crash | A car crashing into a tree or wall at moderate speed, one heavy metal crunch with small glass and plastic debris, heard from inside. Dry close-up recording, silent background, no voices, no music. | 1.2초, 영향 0.65, 반복 끔 | 2 |
+| Car_Wiper | One single stroke of a car windshield wiper across wet glass, soft rubber swish with a small motor, heard from inside the car. Dry close-up recording, silent background, no voices, no music. | 0.8초, 영향 0.65, 반복 끔 | 2 |
+| Bird_Forest | One small forest songbird chirping a short song in a quiet forest, a single bird, far enough to sound natural. Dry close-up recording, silent background, no voices, no music. | 2.0초, 영향 0.55, 반복 끔 | 4 |
+| Blanket_Cover | A thick quilt blanket pulled up over a person lying down, soft heavy fabric rustle. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.6, 반복 끔 | 2 |
+| Fry_Loop | Food sizzling steadily in a frying pan with a little oil, continuous, seamless. Dry close-up recording, silent background, no voices, no music. | 6.0초, 영향 0.6, 반복 켬 | 1 |
+| Wind_Leaves_Loop | Gentle wind moving through the leaves of a forest, soft continuous rustling, no birds, seamless. Dry close-up recording, silent background, no voices, no music. | 10.0초, 영향 0.5, 반복 켬 | 1 |
+
+만들었지만 쓰지 않은 것:
+
+- `Rifle_Tail_Outdoor`: 두 번 만들어도 야외 메아리가 1.1~1.4초로 지금 것(2.5~3.1초)보다 짧았다
+- `Army_Shot`: 두 번 만들었지만 깨끗한 한 발이 하나뿐이고 나머지는 여러 발이거나 솟는 데 60~100ms가 걸렸다(지금 것 0ms)
+- `Shotgun_Tail_Outdoor`: 두 번 만들어도 야외 메아리가 1.1~1.4초로 지금 것(2.5~3.1초)보다 짧았다
+- `Revolver_Tail_Outdoor`: 두 번 만들어도 야외 메아리가 1.1~1.4초로 지금 것(2.5~3.1초)보다 짧았다
+- `Revolver_RoundTouch`: 다시 만든 것도 네 벌 가운데 셋이 이어지는 잡음이었다
+- `Glass_Step`: 다듬은 뒤에도 지금 것보다 나빴다: 덩이 1>2
+- `Bag_Close`: 다듬은 뒤에도 지금 것보다 나빴다: 솟는 데 146>320ms
+- `Shutter_Open`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 523>2465ms
+- `Shutter_Close`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 657>1817ms
+- `Cabinet_Close`: 다듬은 뒤에도 지금 것보다 나빴다: 솟는 데 3>83ms
+- `Drawer_Close`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 0.82>0.32s
+- `Rummage`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 100>1000ms
+- `Keypad_Ok`: 두 벌 모두 지금 것보다 나빴다: 솟는 데 2>229ms
+- `Pick_Scrape`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 0.42>0.13s
+- `Pick_Break`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 0.60>0.10s
+- `Padlock_Close`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 0.24>0.08s
+- `Pistol_Far`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 1.43>0.39s
+- `Lighter`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 0.47>0.14s
+- `Axe_Branch`: 다듬은 뒤에도 지금 것보다 나빴다: 덩이 1>2
+- `Tree_Creak`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 113>411ms
+- `Tree_Fall`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 3.00>1.34s
+- `Shutter_Hit`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 4>581ms
+- `Far_Explosion`: 두 번 만든 것이 모두 지금 것보다 나빴다: 길이 3.79>1.32s
+- `Door_Slide_Open`: 다듬은 뒤에도 지금 것보다 나빴다: 솟는 데 382>680ms
+- `Door_Auto_Open`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 31>343ms
+- `Door_Auto_Close`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 81>639ms
+- `City_Crow`: 두 번 만든 것이 모두 지금 것보다 나빴다: 잡음 -41>-21dB
+- `City_Pigeon`: 다듬은 뒤에도 지금 것보다 나빴다: 솟는 데 62>142ms
+- `Ruin_Whistle`: 두 번 만든 것이 모두 지금 것보다 나빴다: 솟는 데 352>747ms
+- `Air_Chime`: 두 벌 모두 지금 것보다 나빴다: 솟는 데 1>245ms·잡음 -37>-19dB
+- `Voice_Whistle`: 두 벌 모두 지금 것보다 나빴다: 잡음 -94>-15dB
+- `Eng_Moto_In_Mid`: 만들었지만 음높이가 다른 고리와 겹치거나 속도가 고르지 않아 쓰지 않음
+- `Eng_Moto_Out_High`: 만들었지만 음높이가 다른 고리와 겹치거나 속도가 고르지 않아 쓰지 않음
+- `Eng_Naked_In_High`: 만들었지만 음높이가 다른 고리와 겹치거나 속도가 고르지 않아 쓰지 않음
+- `Eng_Naked_Out_Mid`: 만들었지만 음높이가 다른 고리와 겹치거나 속도가 고르지 않아 쓰지 않음
 
 
 ---
@@ -1284,7 +1239,7 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 
 | 모델 | 만든 사람 | 라이선스 | 쓴 곳 |
 |---|---|---|---|
-| [Volvo S90 Recharge (Free)](https://sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9) | lazercar | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 중형 세단의 바탕 |
+| [Volvo S90 Recharge (Free)](https://sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9) | lazercar | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 중형 세단의 바탕, 전기 세단의 문·시트·뼈대 |
 | [Generic SUV Snow covered wrecked](https://sketchfab.com/3d-models/80fa8ee8cb34490390bccd54659d90b3) | 1d_inc | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 중형 SUV의 바탕(함께 든 멀쩡한 차) |
 | [125cc Naked Motorcycle](https://sketchfab.com/3d-models/c8c2a4c00c464c99969b1fc7503b14d2) | drydoctoregg | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 배달용 오토바이의 바탕 |
 | [Three Cylinder Naked Street Bike](https://sketchfab.com/3d-models/0897a975845647919728095d117a6255) | jamie3d | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | 네이키드 오토바이의 바탕 |
@@ -1296,6 +1251,10 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 SUV에서 고친 것(`Tools/ride_suv.py`): 눈에 덮이고 부서진 차는 쓰지 않고 멀쩡한 차만 가져왔습니다. 상표와 엠블럼, 핸들의 표식을 지우고 가상 제조사(나래, 마루)의 것으로 바꿨습니다. 문 넷과 뒷문·보닛·핸들·와이퍼·바퀴를 움직이는 부품으로 나누고, 바늘 계기판과 화면, 공조 단추의 글자, 안전띠, 햇빛 가리개, 실내등, 뒷등의 켜지는 면을 새로 만들었습니다. 각진 테두리를 둥글게 다듬고, 시트 가운데에 천을 대고, 노멀과 정점에 굽는 차폐를 다시 계산했습니다. 재질은 모두 게임의 것입니다.
 
 두 바퀴에서 고친 것(`Tools/ride_two.py`): 상표와 글자를 지우고 가상 상표(오토바이 바람, 자전거 산들)로 바꿨습니다. 핸들·앞 포크·바퀴·뒤 팔·페달·받침다리를 움직이는 부품으로 나누고, 크기를 실제에 맞췄습니다. 체인, 계기판, 거울, 전조등 속, 받침다리, 번호판, 배달통, 바구니, 자전거의 등과 원판은 새로 만들었습니다. 노멀과 정점에 굽는 차폐를 다시 계산했고 재질은 모두 게임의 것으로 바꿨습니다.
+
+전기 세단(`Tools/ride_ev.py`)은 위 세단에서 문과 시트, 뼈대를 가져오고 앞뒤 얼굴과 등, 지붕, 바퀴, 대시보드와 가운데 화면을 새로 지었습니다. 상표는 가상(가온)입니다.
+
+1톤 트럭(`Tools/ride_truck.py`)은 받은 모델 없이 처음부터 지었습니다. 상표는 가상(한마루)입니다.
 
 ## 받아 두었지만 아직 게임에 없는 것
 
