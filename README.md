@@ -1,5 +1,7 @@
 # RainRally
 
+한국어 | [English](#rainrally-english)
+
 ![도심의 아침](shot.jpg)
 
 전쟁으로 정부가 사라진 도시에서 물자를 구하고, 거처를 막고, 버티는 1인칭 생존 게임입니다. 혼자서도, 방장까지 다섯 명이 함께도 할 수 있습니다. 만드는 중인 판이라 빠진 것과 고칠 것이 있습니다.
@@ -18,43 +20,48 @@
 
 > 윈도우 11에서 **스마트 앱 컨트롤**이 막았다고 나오면, 서명 없는 프로그램을 모두 막는 설정이 켜진 컴퓨터입니다. 그 설정이 켜져 있는 동안은 켤 수 없습니다.
 
-## 업데이트
-
-새 판이 나오면 게임의 첫 화면 맨 위에 노란 **업데이트**가 뜹니다. 누르면 게임이 꺼지고 바뀐 것만 받습니다. `RainRally.exe`를 켰을 때도 **업데이트가 있습니다**라고 물어봅니다. 저장한 세상은 그대로 남습니다.
-
-예전에 받아 둔 `RainRally.exe`를 그대로 켜면 됩니다. 2026년 12월 27일까지 받은 것은 켜질 때 스스로 새것으로 한 번 바뀐 다음 물어봅니다.
-
 ## 필요한 것
 
 - 윈도우 10이나 11 (64비트)
 - 다이렉트X 12가 되는 그래픽 카드: 엔비디아 GTX 10 시리즈나 AMD RX 5000 시리즈부터. 드라이버는 새것으로
 - 메모리 16GB, 빈 자리 8GB
 
-## 친구와 함께
-
-모두 같은 `RainRally.exe`로 켜면 판이 저절로 맞습니다.
-
-- **방장:** 첫 화면에서 **방 열기**를 누릅니다. 놀던 중이면 `Esc` → **친구와 함께** → **방 열기**입니다. 방화벽이 물으면 **허용**을 누릅니다. 몇 초 뒤 `K7QF-2M9X` 같은 초대 번호가 나오면 **초대 글 복사**를 눌러 메신저로 보냅니다.
-- **친구:** 첫 화면에서 **친구 방에 들어가기**를 누릅니다. 놀던 중이면 `Esc` → **친구와 함께**입니다. 받은 번호를 적고 `Enter`를 누릅니다. 초대 글을 통째로 복사해 `Ctrl+V`를 눌러도 됩니다.
-
-방장의 번호 아래에 **어디서든 들어올 수 있습니다**가 나오면 다른 집의 친구도 들어올 수 있습니다. 번호로 방장의 인터넷 주소를 알아낼 수 있으니 친구에게만 보내세요.
-
-**다른 집의 친구에게는 문을 열지 못했습니다**가 나오면 방장의 공유기가 길을 열어 주지 않은 것입니다. 하나씩 해 보세요.
-
-1. 다른 사람이 방장을 합니다. 가장 쉽습니다.
-2. 공유기 설정에서 **UPnP**를 켭니다. 5분 안에 게임이 저절로 다시 해 봅니다.
-3. 모두 같은 VPN에 들어온 뒤, 번호 대신 방장의 VPN 주소를 적습니다.
-
-'어디서든 들어올 수 있습니다'인데도 친구가 못 들어오면 방장의 방화벽이 막고 있을 수 있습니다. 윈도우 설정의 **방화벽을 통해 앱 허용**에서 RainRally의 개인과 공용을 모두 켭니다.
-
 ## 지우기
 
 `%LOCALAPPDATA%\RainRally` 폴더와 `RainRally.exe`를 지우면 모두 지워집니다. 받는 곳을 바꿨다면 그 폴더도 지웁니다.
 
-인터넷은 이 페이지에서 새 판이 있는지 보고 받을 때와 친구와 함께 놀 때만 씁니다. 친구와는 컴퓨터끼리 바로 주고받고, 가운데에 다른 서버가 없습니다. 방을 열면 방장의 공유기에 이 게임이 쓸 길 하나를 열어 달라고 하고, 방을 닫으면 지웁니다. 게임이 갑자기 꺼져도 두 시간 안에 저절로 닫힙니다. 원하지 않으면 설정 → 우리 게임에서 **공유기 저절로 열기**를 끕니다.
-
 ---
 
-쓰인 모델, 소리, 글꼴의 출처와 허락 조건은 [AssetCredits.md](AssetCredits.md)에 있습니다. 게임의 소스는 올리지 않습니다.
+# RainRally (English)
+
+[한국어](#rainrally) | English
+
+RainRally is a first-person survival game set in a city whose government has collapsed in a war. Scavenge for supplies, barricade a shelter and hold out, alone or in a group of up to five including the host. The game is still in development, so some things are missing and others need fixing. The game and its launcher are in Korean only for now.
+
+## Download
+
+### [⬇ Download RainRally.exe](https://github.com/PiePick/RainRally/releases/latest/download/RainRally.exe)
+
+This one file is all you need. Run it, and it downloads the game (6.7 GB) and starts it. After that, the same file opens the game right away. If the download is interrupted, it picks up where it left off.
+
+1. Run `RainRally.exe`. If **Windows protected your PC** appears, click **More info → Run anyway**. Windows shows this because RainRally is a personal project without a paid code-signing certificate.
+2. Click **받기** (Download). To install the game somewhere else, click **위치 바꾸기** (Change location) first.
+3. When the download finishes, click **시작하기** (Start). The first launch takes a minute or two while the game prepares for your graphics card.
+
+> If Chrome says **Virus detected**, the antivirus on your PC blocked the file. This can be a false alarm, because the program is unsigned and downloads the game for you. Don't turn your antivirus off. Instead, send the developer the detection name shown in your antivirus history.
+
+> If Windows 11 says **Smart App Control** blocked the file, your PC is set to block all unsigned programs. The game can't run while that setting is on.
+
+## Requirements
+
+- Windows 10 or 11 (64-bit)
+- A graphics card that supports DirectX 12: NVIDIA GTX 10 series, AMD RX 5000 series or newer, with up-to-date drivers
+- 16 GB of memory and 8 GB of free disk space
+
+## Uninstall
+
+Delete the `%LOCALAPPDATA%\RainRally` folder and `RainRally.exe`, and everything is removed. If you changed the install location, delete that folder too.
+
+---
 
 RainRally uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
