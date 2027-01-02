@@ -443,13 +443,13 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [Tearing_rotten_wood_4.wav](https://freesound.org/people/AlienXXX/sounds/132399/) | AlienXXX | CC BY 4.0 | Tree_Fall |
 | [Tearing_rotten_wood_6a.wav](https://freesound.org/people/AlienXXX/sounds/132408/) | AlienXXX | CC BY 4.0 | Tree_Fall |
 | [Tearing_rotten_wood_5a.wav](https://freesound.org/people/AlienXXX/sounds/132410/) | AlienXXX | CC BY 4.0 | Tree_Fall |
-| [Door-Garage_Door-Close-04.wav](https://freesound.org/people/DWOBoyle/sounds/144241/) | DWOBoyle | CC BY 4.0 | Shutter_Close, Shutter_Hit |
+| [Door-Garage_Door-Close-04.wav](https://freesound.org/people/DWOBoyle/sounds/144241/) | DWOBoyle | CC BY 4.0 | Shutter_Close, Shutter_Slam, Shutter_Land, Shutter_Hit |
 | [creaky 04.wav](https://freesound.org/people/tim.kahn/sounds/144445/) | tim.kahn | CC BY 4.0 | Tree_Creak, Tree_Fall |
 | [creaky 02.wav](https://freesound.org/people/tim.kahn/sounds/144447/) | tim.kahn | CC BY 4.0 | Tree_Creak, Tree_Fall |
 | [cabbage 02.wav](https://freesound.org/people/tim.kahn/sounds/151833/) | tim.kahn | CC BY 4.0 | Hit_Body_Cut, Sword_Hit, Blade_Stone, Blade_Wood, Blade_Block, Axe_Concrete |
 | [cabbage 06.wav](https://freesound.org/people/tim.kahn/sounds/151837/) | tim.kahn | CC BY 4.0 | Sword_Hit, Blade_Stone, Blade_Wood, Blade_Block, Axe_Concrete |
 | [Drawer-Wooden-Empty-Close-04.wav](https://freesound.org/people/DWOBoyle/sounds/152303/) | DWOBoyle | CC BY 4.0 | Drawer_Close |
-| [Garage door screeching.wav](https://freesound.org/people/KeyKrusher/sounds/152730/) | KeyKrusher | CC BY 4.0 | Shutter_Open, Shutter_Close, Shutter_Hit |
+| [Garage door screeching.wav](https://freesound.org/people/KeyKrusher/sounds/152730/) | KeyKrusher | CC BY 4.0 | Shutter_Open, Shutter_Close, Shutter_Roll_Loop, Shutter_Slow_Loop, Shutter_Shake, Shutter_Hit |
 | [Chopping Wood_02.wav](https://freesound.org/people/CGEffex/sounds/158972/) | CGEffex | CC BY 4.0 | Axe_Branch, Axe_Wood, Axe_Dirt, Pickaxe_Wood |
 | [Chopping Wood_01.wav](https://freesound.org/people/CGEffex/sounds/158973/) | CGEffex | CC BY 4.0 | Axe_Branch, Axe_Wood, Axe_Metal, Axe_Dirt, Pickaxe_Wood |
 | [Distant_gunfire_01.wav](https://freesound.org/people/CGEffex/sounds/158979/) | CGEffex | CC BY 4.0 | Pistol_Far |
@@ -472,7 +472,7 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [crow01.mp3](https://freesound.org/people/Taira%20Komori/sounds/213133/) | Taira Komori | CC BY 4.0 | City_Crow |
 | [crow03.mp3](https://freesound.org/people/Taira%20Komori/sounds/213137/) | Taira Komori | CC BY 4.0 | City_Crow |
 | [crow02.mp3](https://freesound.org/people/Taira%20Komori/sounds/213138/) | Taira Komori | CC BY 4.0 | City_Crow |
-| [Light Metal Gate Close](https://freesound.org/people/qubodup/sounds/219587/) | qubodup | CC BY 4.0 | Shutter_Close, Shutter_Hit |
+| [Light Metal Gate Close](https://freesound.org/people/qubodup/sounds/219587/) | qubodup | CC BY 4.0 | Shutter_Close, Shutter_Slam, Shutter_Land, Shutter_Hit |
 | [Out of Breath](https://freesound.org/people/Miniscozzie/sounds/231383/) | Miniscozzie | CC BY 3.0 | Voice_Male_Death |
 | [pain: ouch](https://freesound.org/people/AmeAngelofSin/sounds/234039/) | AmeAngelofSin | CC BY 4.0 | Voice_Female_Hurt |
 | [Disposable Lighter 1](https://freesound.org/people/Poyekhali/sounds/238853/) | Poyekhali | CC BY 3.0 | Lighter |
@@ -527,7 +527,7 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [Drawer opening and closing](https://freesound.org/people/dersuperanton/sounds/434458/) | dersuperanton | CC BY 4.0 | Drawer_Close |
 | [Sand Rattle](https://freesound.org/people/dersuperanton/sounds/434473/) | dersuperanton | CC BY 4.0 | Hit_Dirt, Axe_Dirt, Pickaxe_Dirt, Shovel_Dig |
 
-### 자유롭게 쓸 수 있는 녹음 (CC0, 117개)
+### 자유롭게 쓸 수 있는 녹음 (CC0, 118개)
 
 | 녹음 | 만든 사람 | 라이선스 | 쓴 소리 |
 |---|---|---|---|
@@ -588,6 +588,7 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [Big door creak.wav](https://freesound.org/people/jemburyturner/sounds/273466/) | jemburyturner | CC0 1.0 | Tree_Creak |
 | [Male Yawn Yawning Stretch Stretching Lifting Grunt](https://freesound.org/people/benniknop/sounds/317845/) | benniknop | CC0 1.0 | Voice_Male_Death |
 | [pigeon.wav](https://freesound.org/people/squashy555/sounds/319512/) | squashy555 | CC0 1.0 | City_Pigeon |
+| [Door of flat close int block of flats.wav](https://freesound.org/people/deleted_user_2104797/sounds/324503/) | deleted_user_2104797 | CC0 1.0 | Shutter_Shake |
 | [Wind_Heulen_Wind howling_2.mp3](https://freesound.org/people/Jeffreys2/sounds/327771/) | Jeffreys2 | CC0 1.0 | Ruin_Whistle |
 | [werderchile_tired-breath.wav](https://freesound.org/people/WerderChile/sounds/339182/) | WerderChile | CC0 1.0 | Voice_Male_Death |
 | [Steel_Sheet_Hitting.wav](https://freesound.org/people/mickyman5000/sounds/340494/) | mickyman5000 | CC0 1.0 | Hit_Steel, Blade_Block, Axe_Stone, Axe_Metal |
@@ -630,7 +631,7 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [paper - crumple 01.wav](https://freesound.org/people/Anthousai/sounds/398898/) | Anthousai | CC0 1.0 | Rummage |
 | [Male grunt.MP3](https://freesound.org/people/SoundsForHim/sounds/399626/) | SoundsForHim | CC0 1.0 | Voice_Male_Hurt, Voice_Male_Death |
 | [Wood panel small snap crack prise](https://freesound.org/people/LampEight/sounds/400653/) | LampEight | CC0 1.0 | Axe_Branch |
-| [Shutter_Open_Close.wav](https://freesound.org/people/LamaMakesMusic/sounds/403546/) | LamaMakesMusic | CC0 1.0 | Shutter_Open, Shutter_Close, Shutter_Hit |
+| [Shutter_Open_Close.wav](https://freesound.org/people/LamaMakesMusic/sounds/403546/) | LamaMakesMusic | CC0 1.0 | Shutter_Open, Shutter_Close, Shutter_Roll_Loop, Shutter_Slow_Loop, Shutter_Slam, Shutter_Hit |
 | [found matress hit.wav](https://freesound.org/people/apinasaundi/sounds/405705/) | apinasaundi | CC0 1.0 | Hit_Concrete, Hit_Steel, Hit_Cloth, Hit_Body_Blunt, Hit_Body_Cut, Dagger_Hit, Sword_Hit, Kick_Hit, Shove, Pickaxe_Dirt |
 | [door metal big heavy close kinda slam thud echo offmic.wav](https://freesound.org/people/kyles/sounds/406197/) | kyles | CC0 1.0 | Shutter_Hit |
 | [39.2.Crackling.wav](https://freesound.org/people/miguelab1998/sounds/408612/) | miguelab1998 | CC0 1.0 | Axe_Branch, Tree_Fall |
@@ -649,9 +650,9 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | [Candle lighting.wav](https://freesound.org/people/mfearnley/sounds/434145/) | mfearnley | CC0 1.0 | Lighter |
 | [Scared Breathing 2.flac](https://freesound.org/people/TheCurlyOne/sounds/434548/) | TheCurlyOne | CC0 1.0 | Voice_Female_Flee |
 
-## ElevenLabs로 생성한 효과음 (371가지)
+## ElevenLabs로 생성한 효과음 (390가지)
 
-2026년 12월에 ElevenLabs 효과음 생성(`eleven_text_to_sound_v3`, Creator 요금제)으로 만들었습니다. 받은 원본은 `SourceArt/Audio/_Raw/S_<이름>_rawNN.mp3`이고, 앞의 빈 시간을 자르고 크기를 맞춰 `SourceArt/Audio`에 넣었습니다. 생성 id는 `Tools/sounds_eleven.json`에 있습니다.
+2026년 12월부터 ElevenLabs 효과음 생성(`eleven_text_to_sound_v3`, Creator 요금제)으로 만들었습니다. 받은 원본은 `SourceArt/Audio/_Raw/S_<이름>_rawNN.mp3`이고, 앞의 빈 시간을 자르고 크기를 맞춰 `SourceArt/Audio`에 넣었습니다. 생성 id는 `Tools/sounds_eleven.json`에 있습니다.
 
 사용 조건(2026-12-18자 [Creative Terms](https://elevenlabs.io/creative-terms) Exhibit 4와 [도움말](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)에서 확인):
 
@@ -1033,6 +1034,25 @@ CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ , CC BY 4.0: https://cre
 | Sick_Lunge | One infected man, short savage snarl while lunging forward, raspy and wet, no words, close human voice. Silent background, no music. | 0.9초, 영향 0.6, 반복 끔 | 4 |
 | Sick_Hurt | One infected man, short hoarse grunt when struck, raspy and dull, no words, close human voice. Silent background, no music. | 0.7초, 영향 0.6, 반복 끔 | 4 |
 | Sick_Die | One infected man, last wet gurgling rattle fading out into nothing, no words, close human voice. Silent background, no music. | 1.8초, 영향 0.6, 반복 끔 | 4 |
+| Break_Onggi | One large thick earthenware storage jar dropped on a concrete floor and breaking, a deep hollow ceramic crack, then a few heavy clay shards tumbling and settling. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.6, 반복 끔 | 3 |
+| Break_China | One porcelain bowl dropped on a hard tile floor and shattering, a light bright ceramic crack, then small thin shards tinkling and settling. Dry close-up recording, silent background, no voices, no music. | 1.1초, 영향 0.6, 반복 끔 | 4 |
+| Shutter_Chain | One single firm hand pull on the steel chain hoist of a heavy roller shutter, metal links rattling quickly over the wheel, then stopping. Dry close-up recording, silent background, no voices, no music. | 1.0초, 영향 0.5, 반복 끔 | 4 |
+| Shutter_Motor_Loop | Steady electric tubular motor of an industrial roller shutter running, low gearbox hum with a slight mechanical whir, constant speed and constant loudness. Dry close-up recording, silent background, no voices, no music. | 4.0초, 영향 0.55, 반복 켬 | 2 |
+| Blower_Loop | A large centrifugal ventilation blower running in a small concrete room, deep steady rush of air through a steel duct with a low electric motor hum, constant level, seamless loop. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.45, 반복 켬 | 2 |
+| Geiger_Loop | A Geiger counter reading low background radiation, random crackling clicks arriving unpredictably, some close together in little bursts and then a long gap, tiny dry ticks from a small speaker. Dry close-up recording, silent background, no voices, no music. | 8.0초, 영향 0.7, 반복 켬 | 1 |
+| Prone_Down | A person in a thick jacket quickly lowering themselves flat onto rough asphalt: two palms touching down, then the padded chest and knees settling, soft cloth rustle and faint grit crunch, quiet. Dry close-up recording, silent background, no voices, no music. | 1.1초, 영향 0.55, 반복 끔 | 4 |
+| Prone_Crawl | One single slow crawling pull on rough asphalt: thick jacket sleeves and trousers dragging across gritty pavement for one short stroke, soft fabric scrape with a little sand, quiet. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.55, 반복 끔 | 4 |
+| Prone_Slide | A person in a thick jacket sliding sideways under a parked truck on rough asphalt: one continuous low fabric scrape with fine grit, slowing down and stopping, quiet. Dry close-up recording, silent background, no voices, no music. | 1.4초, 영향 0.55, 반복 끔 | 3 |
+| Grope_Ground | Bare human hands pawing and clawing at rough asphalt beneath a car: irregular fingernail scratches on gritty pavement and a few dull palm slaps, close. Dry close-up recording, silent background, no voices, no music. | 1.3초, 영향 0.55, 반복 끔 | 3 |
+| Voice_Male_Soak | One adult man sinking slowly into a very hot bath, one long low relieved groan turning into a satisfied sigh, no words, natural close human voice. Silent background, no music. | 1.8초, 영향 0.6, 반복 끔 | 4 |
+| Voice_Female_Soak | One adult woman sinking slowly into a very hot bath, one long soft relieved hum turning into a satisfied sigh, no words, natural close human voice. Silent background, no music. | 1.8초, 영향 0.6, 반복 끔 | 4 |
+| Water_Soak | A person slowly lowering their whole body into a full still hot bath, one soft deep swell of water, then a few gentle laps against the tiled edge. Dry close-up recording, silent background, no voices, no music. | 2.2초, 영향 0.6, 반복 끔 | 3 |
+| Water_Rise | A person standing up out of a full bath, water streaming off the body and falling back into the pool, then a few drips. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.6, 반복 끔 | 4 |
+| Water_Dip | One leg stepping down into a calm knee deep pool of water, a single soft round plunge with a small swirl. Dry close-up recording, silent background, no voices, no music. | 0.9초, 영향 0.6, 반복 끔 | 3 |
+| Oil_Crank | One full turn of the crank handle on an old cast iron rotary hand pump standing on a fuel drum, one dry metal squeak and one short gush of liquid through a rubber hose. Dry close-up recording, silent background, no voices, no music. | 2.0초, 영향 0.55, 반복 끔 | 4 |
+| Oil_Crank_Loop | Cranking an old cast iron rotary hand pump on a fuel drum at an even pace, rhythmic dry metal squeaks with liquid gurgling through a rubber hose into a half full jerry can. Dry close-up recording, silent background, no voices, no music. | 5.0초, 영향 0.55, 반복 켬 | 2 |
+| Oil_Pump | A fuel dispenser nozzle shutting off at a filling station, one firm mechanical click, a short thump in the hose and the electric pump motor winding down. Dry close-up recording, silent background, no voices, no music. | 1.6초, 영향 0.55, 반복 끔 | 3 |
+| Oil_Pump_Loop | A filling station fuel dispenser running, steady low electric pump hum with liquid rushing from the nozzle into a jerry can, constant loudness. Dry close-up recording, silent background, no voices, no music. | 5.0초, 영향 0.55, 반복 켬 | 1 |
 
 만들었지만 쓰지 않은 것:
 
