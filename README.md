@@ -12,7 +12,7 @@
 
 **지금은 초대받은 사람만 하는 베타입니다.** 만든 사람에게 받은 13자리 초대 코드가 있어야 게임을 받고 시작할 수 있습니다. 코드 하나는 컴퓨터 한 대에서만 됩니다.
 
-이 파일 하나만 있으면 됩니다. 켜면 게임(6.7GB)을 스스로 받아 시작합니다. 다음부터는 같은 파일을 켜면 바로 시작합니다. 받다가 끊겨도 이어 받습니다.
+이 파일 하나만 있으면 됩니다. 켜면 게임(8.2GB)을 스스로 받아 시작합니다. 다음부터는 같은 파일을 켜면 바로 시작합니다. 받다가 끊겨도 이어 받습니다.
 
 1. `RainRally.exe`를 켭니다. **'Windows의 PC 보호'** 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 서명을 사지 않은 개인 게임이라 뜨는 창입니다.
 2. **초대 코드**를 넣고 **확인**을 누릅니다.
@@ -27,7 +27,7 @@
 
 - 윈도우 10이나 11 (64비트)
 - 다이렉트X 12가 되는 그래픽 카드: 엔비디아 GTX 10 시리즈나 AMD RX 5000 시리즈부터. 드라이버는 새것으로
-- 메모리 16GB, 빈 자리 8GB
+- 메모리 16GB, 빈 자리 10GB
 - 인터넷: 시작할 때마다 초대 코드를 확인합니다
 
 ## 지우기
@@ -48,7 +48,7 @@ RainRally is a first-person survival game set in a city whose government has col
 
 **RainRally is in an invite-only beta.** You need a 13-character invite code from the developer to download and play the game. Each code works on one PC only.
 
-This one file is all you need. Run it, and it downloads the game (6.7 GB) and starts it. After that, the same file opens the game right away. If the download is interrupted, it picks up where it left off.
+This one file is all you need. Run it, and it downloads the game (8.2 GB) and starts it. After that, the same file opens the game right away. If the download is interrupted, it picks up where it left off.
 
 1. Run `RainRally.exe`. If **Windows protected your PC** appears, click **More info → Run anyway**. Windows shows this because RainRally is a personal project without a paid code-signing certificate.
 2. Enter your **invite code** and click **확인** (OK).
@@ -63,7 +63,7 @@ This one file is all you need. Run it, and it downloads the game (6.7 GB) and st
 
 - Windows 10 or 11 (64-bit)
 - A graphics card that supports DirectX 12: NVIDIA GTX 10 series, AMD RX 5000 series or newer, with up-to-date drivers
-- 16 GB of memory and 8 GB of free disk space
+- 16 GB of memory and 10 GB of free disk space
 - An internet connection: the game checks your invite code every time it starts
 
 ## Uninstall
